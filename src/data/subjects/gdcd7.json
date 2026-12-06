@@ -1,8 +1,8 @@
 {
-  "test_id": "gdcd_7_hk1",
-  "title": "Giáo dục công dân 7 - Ôn tập Học kỳ 1",
+  "test_id": "gdcd_7_hk1_giuaky",
+  "title": "Giáo dục công dân 7 - Ôn tập giữa HK1",
   "subject": "gdcd",
-  "term": "HK1_CuoiKy",
+  "term": "HK1_GiuaKy",
   "time_limit_minutes": 45,
   "is_active": true,
   "questions": [

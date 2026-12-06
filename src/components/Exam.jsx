@@ -21,10 +21,19 @@ const DEFAULT_EXAM_DURATION = 45 * 60;
 const PALETTE_LEGEND_ID = 'nv-palette-drawer';
 
 // examId: thi theo đúng 1 đề (Ngữ văn) — giữ nguyên thứ tự, không bốc ngẫu nhiên
-export default function Exam({ subjectId, part = 'all', examId = null, examTitle = '', durationMinutes = null }) {
+export default function Exam({
+  subjectId,
+  part = 'all',
+  term = 'all',
+  termLabel = '',
+  testId = null,
+  examId = null,
+  examTitle = '',
+  durationMinutes = null,
+}) {
   const [paletteOpen, setPaletteOpen] = useState(false);
   const EXAM_DURATION = durationMinutes ? durationMinutes * 60 : DEFAULT_EXAM_DURATION;
-  const allQuestions = getQuestionsForSubject(subjectId, part).filter((q) => !examId || q.examId === examId);
+  const allQuestions = getQuestionsForSubject(subjectId, part, term).filter((q) => !examId || q.examId === examId);
 
   const [examQuestions, setExamQuestions] = useState([]);
   const [answers, setAnswers] = useState({});
@@ -63,7 +72,7 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
         if (tf.allCorrect) {
           correct += 1;
         } else {
-          wrongs.push({ question: q, studentAnswer: answers[idx] || null });
+          wrongs.push({ question: q, studentAnswer: answers[idx] || null, testId: examId || q.examGroupId || testId || null });
           wrongIds.push(q.id);
         }
         return;
@@ -76,7 +85,11 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
         correct += 1;
         points += 1;
       } else {
-        wrongs.push({ question: q, studentAnswer: typeof answers[idx] === 'number' ? answers[idx] : -1 });
+        wrongs.push({
+          question: q,
+          studentAnswer: typeof answers[idx] === 'number' ? answers[idx] : -1,
+          testId: examId || q.examGroupId || testId || null,
+        });
         wrongIds.push(q.id);
       }
     });
@@ -97,7 +110,7 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
     if (isFirebaseConfigured) {
       try {
         const submissionId = await saveSubmission({
-          testId: examId,
+          testId: examId || testId || null,
           subject: subjectId,
           mode: 'exam',
           score: parseFloat(finalScore.toFixed(2)),
@@ -127,7 +140,7 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
         setAiLoading(false);
       }
     }
-  }, [submitted, examQuestions, answers, subjectId, startTime]);
+  }, [submitted, examQuestions, answers, subjectId, startTime, examId, testId]);
 
   // Timer
   useEffect(() => {
@@ -192,7 +205,9 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
     return (
       <div>
         <div className="card result-card">
-          <h2 style={{ marginBottom: 20 }}>Kết Quả Thi Thử</h2>
+          <h2 style={{ marginBottom: 20 }}>
+            Kết Quả Thi Thử{examTitle ? ` – ${examTitle}` : termLabel ? ` – ${termLabel}` : ''}
+          </h2>
 
           <div className={`score-circle ${pass ? 'pass' : 'fail'}`}>
             <span className="score-number">{score.toFixed(1)}</span>
@@ -253,6 +268,9 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
               <div key={question.id} style={{ marginBottom: 24, paddingBottom: 20, borderBottom: idx < Math.min(wrongDetails.length, 5) - 1 ? '1px solid var(--border)' : 'none' }}>
                 <div className="question-meta" style={{ marginBottom: 8 }}>
                   <span style={{ fontWeight: 700, color: 'var(--danger)' }}>Câu sai #{idx + 1}</span>
+                  {(question.category || termLabel) && (
+                    <span className="tag term">{question.category || termLabel}</span>
+                  )}
                   <span className="tag topic">{question.topic}</span>
                 </div>
                 {question.type === 'true_false' ? (
@@ -325,10 +343,11 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
     </>
   );
 
-  // ─── COMPACT LAYOUT (thi theo đề — Ngữ văn): topbar sticky + drawer danh sách câu ───
+  // ─── COMPACT LAYOUT (thi theo đề chuẩn — Ngữ văn, Toán, GDCD cuối HK1...): topbar sticky + drawer ───
   if (examId) {
     const doneCount = Object.keys(answers).length;
-    const isEssayQ = currentQuestion.type === 'short_essay' || !Array.isArray(currentQuestion.options);
+    const isTrueFalseQ = currentQuestion.type === 'true_false';
+    const isEssayQ = currentQuestion.type === 'short_essay' || (!isTrueFalseQ && !Array.isArray(currentQuestion.options));
     return (
       <div className="nv-exam">
         <div className="nv-topbar">
@@ -354,19 +373,69 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
             <span style={{ fontWeight: 700, color: 'var(--text-2)', fontSize: '0.88rem' }}>
               Câu {currentIdx + 1} / {examQuestions.length}
             </span>
-            <span className="tag topic">{currentQuestion.part}</span>
+            {(currentQuestion.category || termLabel) && (
+              <span className="tag term">{currentQuestion.category || termLabel}</span>
+            )}
+            {currentQuestion.part && (
+              <span className="tag">{currentQuestion.part}</span>
+            )}
+            {currentQuestion.topic && currentQuestion.topic !== currentQuestion.part && (
+              <span className="tag topic">{currentQuestion.topic}</span>
+            )}
           </div>
 
-          <SplitView passage={currentQuestion.passage}>
-            <p className="question-text">{currentQuestion.question}</p>
-            {isEssayQ ? (
+          <SplitView passage={isTrueFalseQ ? null : currentQuestion.passage}>
+            {!isTrueFalseQ && <p className="question-text">{currentQuestion.question}</p>}
+            {currentQuestion.image && (
+              <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
+            )}
+            {isTrueFalseQ ? (
+              <TrueFalseQuestion
+                key={currentQuestion.id}
+                question={currentQuestion}
+                subjectId={subjectId}
+                mode="exam"
+                value={answers[currentIdx]}
+                onChange={(val) => setAnswers((prev) => ({ ...prev, [currentIdx]: val }))}
+              />
+            ) : isEssayQ ? (
               <ShortEssayQuestion
                 key={currentQuestion.id}
                 question={currentQuestion}
                 subjectId={subjectId}
                 onAnswer={(val) => setAnswers((prev) => ({ ...prev, [currentIdx]: val }))}
               />
-            ) : null}
+            ) : (
+              <div className="options-list">
+                {currentQuestion.options.map((opt, idx) => {
+                  const hasLetterPrefix = /^[A-D]\.\s*/.test(opt);
+                  return (
+                    <button
+                      key={idx}
+                      id={`option-${idx}`}
+                      className={`option-btn ${answers[currentIdx] === idx ? 'correct' : ''}`}
+                      style={
+                        answers[currentIdx] === idx
+                          ? {
+                              background: 'var(--primary-light)',
+                              borderColor: 'var(--primary)',
+                              color: 'var(--primary-dark)',
+                            }
+                          : {}
+                      }
+                      onClick={() => setAnswers((prev) => ({ ...prev, [currentIdx]: idx }))}
+                    >
+                      {!hasLetterPrefix && (
+                        <span style={{ fontWeight: 700, marginRight: 8, color: 'var(--text-3)' }}>
+                          {['A', 'B', 'C', 'D'][idx]}.
+                        </span>
+                      )}
+                      {opt}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
             <div className="flex-between" style={{ marginTop: 24 }}>
               <button className="btn-outline" onClick={() => setCurrentIdx(Math.max(0, currentIdx - 1))} disabled={currentIdx === 0}>
                 ← Câu trước
@@ -424,7 +493,7 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
         </div>
 
         <div className="card-title">
-          <span>Thi Thử ({Math.ceil(EXAM_DURATION / 60)} Phút)</span>
+          <span>Thi Thử{termLabel ? ` – ${termLabel}` : ''} ({Math.ceil(EXAM_DURATION / 60)} Phút)</span>
           {/* Timer visible on mobile */}
           <div className={`${timerCls} md-hidden`} style={{ display: 'flex' }}>⏱ {formatTime(timeLeft)}</div>
         </div>
@@ -440,6 +509,9 @@ export default function Exam({ subjectId, part = 'all', examId = null, examTitle
           <span style={{ fontWeight: 700, color: 'var(--text-2)', fontSize: '0.88rem' }}>
             Câu {currentIdx + 1} / {examQuestions.length}
           </span>
+          {(currentQuestion.category || termLabel) && (
+            <span className="tag term">{currentQuestion.category || termLabel}</span>
+          )}
           <span className="tag topic">{currentQuestion.topic}</span>
         </div>
 

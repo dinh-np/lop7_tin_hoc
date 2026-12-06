@@ -1,0 +1,516 @@
+[
+  {
+    "test_id": "gdcd_7_hk1_cuoiky_de_01",
+    "title": "Ôn tập cuối HK1 - Đề 01",
+    "short_title": "Đề 01",
+    "subtitle": "Bài 4: Giữ chữ tín · Bài 5: Bảo tồn di sản văn hóa · Bài 6: Ứng phó với tâm lí căng thẳng",
+    "subject": "gdcd",
+    "term": "HK1_CuoiKy",
+    "category": "Ôn tập cuối HK1",
+    "exam_number": 1,
+    "isExamPaper": true,
+    "time_limit_minutes": 45,
+    "is_active": true,
+    "questions": [
+      {
+        "id": "gdcd7_ck1_de01_tn01",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Theo nội dung bài học, giữ chữ tín được hiểu là gì?",
+        "options": [
+          "A. Luôn đồng ý với mọi yêu cầu của người khác.",
+          "B. Coi trọng, giữ gìn niềm tin của mọi người đối với mình.",
+          "C. Chỉ giữ lời hứa với những người thân trong gia đình.",
+          "D. Luôn tin tưởng tuyệt đối vào lời nói của người lạ."
+        ],
+        "answer": 1,
+        "explanation": "Giữ chữ tín là coi trọng, giữ gìn niềm tin của mọi người đối với mình; biết trọng lời hứa và biết tin tưởng nhau."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn02",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Hành vi nào dưới đây không phải là biểu hiện của người biết giữ chữ tín?",
+        "options": [
+          "A. Thực hiện tốt chức trách, nhiệm vụ được giao.",
+          "B. Thống nhất giữa lời nói và việc làm.",
+          "C. Luôn đúng hẹn trong mọi cuộc gặp gỡ.",
+          "D. Hứa với bạn nhưng quên không thực hiện."
+        ],
+        "answer": 3,
+        "explanation": "Người biết giữ chữ tín luôn thực hiện tốt nhiệm vụ được giao, nói đi đôi với làm và đúng hẹn. Hứa với bạn nhưng quên không thực hiện là biểu hiện của việc không giữ chữ tín."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn03",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Người biết giữ chữ tín sẽ nhận được điều gì trong công việc và cuộc sống?",
+        "options": [
+          "A. Được mọi người tin tưởng, tôn trọng, hợp tác và dễ thành công hơn.",
+          "B. Luôn phải chịu nhiều thiệt thòi về vật chất và tinh thần.",
+          "C. Tránh được mọi khó khăn, thử thách trong học tập.",
+          "D. Không cần phải cố gắng rèn luyện thêm kỹ năng sống."
+        ],
+        "answer": 0,
+        "explanation": "Giữ chữ tín giúp mỗi người nhận được sự tin cậy, tôn trọng, sẵn sàng hợp tác từ mọi người xung quanh, từ đó xây dựng mối quan hệ tốt đẹp và dễ đạt được thành công."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn04",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Minh mượn cuốn sách tham khảo môn Toán của Lan và hẹn thứ Sáu sẽ trả. Đến thứ Năm, Minh chưa làm xong bài tập trong sách nhưng vì đã hứa với Lan nên Minh cố gắng hoàn thành trong tối thứ Năm để sáng thứ Sáu trả đúng hẹn. Việc làm của Minh thể hiện điều gì?",
+        "options": [
+          "A. Minh là người biết giữ chữ tín, coi trọng lời hứa với bạn.",
+          "B. Minh sợ Lan giận nên mới phải làm bài tập gấp.",
+          "C. Minh chưa biết cách sắp xếp thời gian học tập hợp lí.",
+          "D. Minh chỉ giữ chữ tín khi mượn đồ dùng học tập."
+        ],
+        "answer": 0,
+        "explanation": "Minh đã chủ động nỗ lực hoàn thành bài tập để trả sách đúng hẹn cho Lan, thể hiện sự coi trọng lời hứa và giữ chữ tín với bạn bè."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn05",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Di sản văn hóa nào dưới đây thuộc loại hình di sản văn hóa vật thể ở Việt Nam?",
+        "options": [
+          "A. Tín ngưỡng thờ cúng Hùng Vương.",
+          "B. Nghệ thuật Đờn ca tài tử Nam Bộ.",
+          "C. Thành nhà Hồ và Thánh địa Mỹ Sơn.",
+          "D. Mộc bản Triều Nguyễn."
+        ],
+        "answer": 2,
+        "explanation": "Thành nhà Hồ và Thánh địa Mỹ Sơn là các công trình kiến trúc – di tích lịch sử, thuộc loại hình di sản văn hóa vật thể. Tín ngưỡng thờ cúng Hùng Vương và Đờn ca tài tử Nam Bộ là di sản văn hóa phi vật thể; Mộc bản Triều Nguyễn là di sản tư liệu."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn06",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Quyền và nghĩa vụ cơ bản của tổ chức, cá nhân đối với việc bảo vệ di sản văn hóa được thể hiện trong văn bản pháp luật nào dưới đây?",
+        "options": [
+          "A. Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009).",
+          "B. Luật Bảo vệ môi trường năm 2020.",
+          "C. Luật Giao thông đường bộ năm 2008.",
+          "D. Luật Hôn nhân và Gia đình năm 2014."
+        ],
+        "answer": 0,
+        "explanation": "Quyền và nghĩa vụ của tổ chức, cá nhân trong bảo vệ và phát huy giá trị di sản văn hóa được quy định trực tiếp tại Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009)."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn07",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Việc bảo tồn di sản văn hóa có ý nghĩa như thế nào đối với con người và xã hội?",
+        "options": [
+          "A. Chỉ giúp địa phương thu hút khách du lịch trong nước.",
+          "B. Góp phần xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc và làm phong phú kho tàng di sản văn hóa thế giới.",
+          "C. Thay thế hoàn toàn các giá trị văn hóa hiện đại bằng văn hóa truyền thống.",
+          "D. Chỉ có tác dụng lưu giữ lịch sử mà không mang lại giá trị giáo dục."
+        ],
+        "answer": 1,
+        "explanation": "Bảo tồn di sản văn hóa góp phần giữ gìn bản sắc dân tộc, xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc và đóng góp vào kho tàng di sản văn hóa nhân loại."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn08",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Trong chuyến tham quan khu di tích lịch sử cùng lớp 7A, Nam thấy một số bạn đang dùng bút xóa viết tên mình lên bức tường cổ để làm kỉ niệm. Nếu là Nam, em nên làm gì để thể hiện trách nhiệm của học sinh?",
+        "options": [
+          "A. Hùa theo các bạn viết thêm tên lớp mình cho vui.",
+          "B. Làm ngơ đi chỗ khác để tránh mất lòng bạn bè.",
+          "C. Khuyên ngăn các bạn dừng lại vì hành động đó làm hư hại di sản và báo với thầy cô nếu cần.",
+          "D. Chụp ảnh lại rồi đăng lên mạng xã hội để trêu chọc các bạn."
+        ],
+        "answer": 2,
+        "explanation": "Học sinh có trách nhiệm giữ gìn, bảo vệ và đấu tranh, ngăn chặn hành vi xâm hại di sản văn hóa. Nam nên khuyên ngăn bạn dừng lại và báo thầy cô hoặc ban quản lí di tích nếu cần."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn09",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Tình huống nào dưới đây không phải là tình huống thường gây ra tâm lí căng thẳng cho học sinh?",
+        "options": [
+          "A. Bị bạn bè tẩy chay, bắt nạt.",
+          "B. Áp lực học tập, thi cử kéo dài.",
+          "C. Thay đổi chỗ ở hoặc sức khỏe có vấn đề.",
+          "D. Tham gia hoạt động vui chơi, thể thao lành mạnh cùng bạn bè."
+        ],
+        "answer": 3,
+        "explanation": "Vui chơi, vận động thể thao lành mạnh cùng bạn bè giúp giải tỏa áp lực và nâng cao tinh thần, không phải là tình huống gây căng thẳng tâm lí."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn10",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Đâu là những biểu hiện thường gặp của cơ thể khi bị căng thẳng tâm lí?",
+        "options": [
+          "A. Ngủ sâu giấc, ăn ngon miệng, tinh thần phấn chấn.",
+          "B. Mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, đổ mồ hôi.",
+          "C. Nhịp tim ổn định, đầu óc minh mẫn, tập trung cao độ.",
+          "D. Hay cười nói vui vẻ, hòa đồng với mọi người xung quanh."
+        ],
+        "answer": 1,
+        "explanation": "Khi bị căng thẳng tâm lí, cơ thể thường xuất hiện các biểu hiện như mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, đổ mồ hôi, giảm tập trung..."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn11",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Nguyên nhân nào sau đây xuất phát từ chính bản thân (nguyên nhân chủ quan) gây ra tâm lí căng thẳng?",
+        "options": [
+          "A. Tâm lí tự ti, suy nghĩ tiêu cực, lo lắng thái quá.",
+          "B. Sự kì vọng quá cao từ gia đình và thầy cô.",
+          "C. Mâu thuẫn, bất hòa trong các mối quan hệ bạn bè.",
+          "D. Khối lượng bài vở và lịch học thêm dày đặc."
+        ],
+        "answer": 0,
+        "explanation": "Tâm lí tự ti, suy nghĩ tiêu cực, lo lắng thái quá xuất phát từ bên trong chính bản thân học sinh (nguyên nhân chủ quan). Các phương án B, C, D là tác động từ bên ngoài (nguyên nhân khách quan)."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tn12",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Gần đến kì kiểm tra cuối kì I, Hoa cảm thấy hồi hộp, tim đập nhanh và lo lắng mình sẽ làm bài không tốt dù đã ôn tập kĩ. Cách ứng phó tích cực nào sau đây giúp Hoa bình tĩnh và tự tin hơn?",
+        "options": [
+          "A. Thức thâu đêm học nhồi nhét thêm kiến thức mới.",
+          "B. Bỏ ăn, tự trách bản thân kém cỏi và khóc một mình.",
+          "C. Hít thở sâu, tự nhủ bản thân đã chuẩn bị tốt, vận động nhẹ nhàng và chia sẻ với người thân hoặc bạn bè.",
+          "D. Từ bỏ việc ôn tập và chơi trò chơi điện tử suốt buổi tối để quên đi nỗi lo."
+        ],
+        "answer": 2,
+        "explanation": "Hít thở sâu để điều hòa cảm xúc, suy nghĩ tích cực, vận động nhẹ nhàng và chia sẻ với người thân hoặc bạn bè là những cách ứng phó tích cực giúp giảm căng thẳng hiệu quả."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tl01",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần II. Tự luận",
+        "type": "short_essay",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Câu 1 (1,5 điểm): Trình bày trách nhiệm của học sinh trong việc bảo tồn di sản văn hóa. Liên hệ bản thân em đã thực hiện những việc làm cụ thể nào để góp phần giữ gìn, bảo vệ di sản văn hóa ở địa phương hoặc nhà trường?",
+        "modelAnswer": "**1. Trách nhiệm của học sinh trong việc bảo tồn di sản văn hóa (0,75 điểm):**\n- Tìm hiểu, giới thiệu về các di sản văn hóa. *(0,25 điểm)*\n- Giữ gìn, bảo vệ các di sản văn hóa. *(0,25 điểm)*\n- Đấu tranh, ngăn chặn các hành vi vi phạm pháp luật về bảo tồn di sản văn hóa. *(0,25 điểm)*\n\n**2. Liên hệ thực tế bản thân (0,75 điểm — nêu được ít nhất 2 việc làm cụ thể, phù hợp):**\n- Tham gia dọn vệ sinh khu di tích tại địa phương.\n- Không viết, vẽ bậy hay xả rác tại nơi tham quan.\n- Tìm hiểu và giới thiệu các làn điệu dân ca, lễ hội truyền thống của quê hương với bạn bè.\n- Nhắc nhở bạn bè giữ gìn vệ sinh, trật tự khi đi tham quan di tích...",
+        "keyPoints": [
+          "(0,25đ) Tìm hiểu, giới thiệu về các di sản văn hóa.",
+          "(0,25đ) Giữ gìn, bảo vệ các di sản văn hóa.",
+          "(0,25đ) Đấu tranh, ngăn chặn các hành vi vi phạm pháp luật về bảo tồn di sản văn hóa.",
+          "(0,75đ) Liên hệ bản thân: nêu ít nhất 2 việc làm cụ thể, phù hợp tại địa phương hoặc nhà trường."
+        ],
+        "explanation": "Hướng dẫn chấm 1,5 điểm: Trình bày đủ 3 trách nhiệm cơ bản của học sinh (0,75đ) và liên hệ tối thiểu 2 việc làm cụ thể, thiết thực (0,75đ). Linh hoạt cho điểm tối đa nếu diễn đạt bằng ngôn từ riêng nhưng đúng bản chất."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tl02",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần II. Tự luận",
+        "type": "short_essay",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Câu 2 (2,0 điểm): Đọc tình huống sau và trả lời câu hỏi:\nAn và Bình là đôi bạn thân học cùng lớp 7B. Đầu tuần, An hứa với Bình rằng chiều thứ Bảy sẽ sang nhà hướng dẫn Bình ôn tập môn Toán để chuẩn bị cho kì kiểm tra cuối kì I. Tuy nhiên, đến trưa thứ Bảy, đội bóng của xóm rủ An đi đá giao hữu đúng vào khung giờ đã hẹn với Bình. Vì rất thích đá bóng nên An định nhắn tin nói dối Bình là mình bị ốm để đi đá bóng.\na) Em có đồng tình với ý định của An không? Vì sao?\nb) Nếu là An, em sẽ xử lí tình huống này như thế nào để vừa giữ được chữ tín, vừa phù hợp với hoàn cảnh?",
+        "modelAnswer": "**a) Quan điểm và giải thích (1,0 điểm):**\n- **Không đồng tình** với ý định nói dối của An. *(0,25 điểm)*\n- **Vì:** Việc tự ý bỏ hẹn và nói dối bạn để đi đá bóng là hành vi thiếu trung thực, không giữ chữ tín, không thống nhất giữa lời nói và việc làm. Điều này sẽ làm Bình thất vọng, mất niềm tin ở An và ảnh hưởng xấu đến tình bạn giữa hai người. *(0,75 điểm)*\n\n**b) Cách xử lí tình huống phù hợp (1,0 điểm):**\n- Nếu là An, em sẽ giữ đúng lời hứa: từ chối khéo lời rủ đi đá bóng (hoặc hẹn đội bóng dịp khác) để sang nhà ôn tập môn Toán cùng Bình đúng hẹn.\n- Trong trường hợp đặc biệt cần thiết phải thay đổi, An phải trao đổi thẳng thắn, trung thực xin lỗi Bình từ trước và chủ động hẹn một buổi khác gần nhất phù hợp cho cả hai, tuyệt đối không nói dối.",
+        "keyPoints": [
+          "(0,25đ) Nêu rõ quan điểm: Không đồng tình với ý định nói dối của An.",
+          "(0,75đ) Giải thích: hành vi thiếu trung thực, không giữ chữ tín, làm mất niềm tin và ảnh hưởng xấu đến tình bạn.",
+          "(1,0đ) Cách xử lí: ưu tiên giữ đúng lời hứa với Bình (từ chối khéo đi đá bóng); nếu buộc phải đổi lịch thì trao đổi thẳng thắn, xin lỗi và hẹn lại buổi khác, tuyệt đối không nói dối."
+        ],
+        "explanation": "Hướng dẫn chấm 2,0 điểm: Câu a gồm nêu quan điểm (0,25đ) + giải thích tác hại của việc không giữ chữ tín (0,75đ); Câu b nêu cách xử lí có trách nhiệm, trung thực và giữ lời hứa (1,0đ)."
+      },
+      {
+        "id": "gdcd7_ck1_de01_tl03",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần II. Tự luận",
+        "type": "short_essay",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Câu 3 (1,5 điểm): Đọc tình huống sau và trả lời câu hỏi:\nGần đến kì kiểm tra cuối kì I với rất nhiều môn học, K lại chịu áp lực từ sự kì vọng của bố mẹ phải đạt danh hiệu Học sinh Xuất sắc. Do lịch học thêm dày đặc và tự trách mình khi làm bài kiểm tra thử bị điểm kém, K thường xuyên cảm thấy mệt mỏi, chán ăn, khó ngủ, đau đầu, mất tập trung và dễ cáu gắt với người thân.\na) Hãy chỉ ra những biểu hiện của cơ thể, tâm lí khi bị căng thẳng ở K và xác định nguyên nhân gây ra tình trạng đó.\nb) Nếu là bạn thân của K, em sẽ khuyên K những cách ứng phó tích cực nào để vượt qua tâm lí căng thẳng hiện tại?",
+        "modelAnswer": "**a) Biểu hiện và nguyên nhân căng thẳng ở K (0,75 điểm):**\n- **Biểu hiện:** Mệt mỏi, chán ăn, khó ngủ, đau đầu, mất tập trung, dễ cáu gắt với người thân. *(0,25 điểm)*\n- **Nguyên nhân:**\n  + *Tác động bên ngoài:* Áp lực học tập, thi cử (lịch học dày đặc) và sự kì vọng lớn từ bố mẹ. *(0,25 điểm)*\n  + *Từ chính bản thân:* Suy nghĩ tiêu cực, tự trách bản thân khi điểm kém. *(0,25 điểm)*\n\n**b) Lời khuyên cách ứng phó tích cực cho K (0,75 điểm):**\n- Đối mặt và suy nghĩ tích cực (xem điểm kém là bài học để rút kinh nghiệm, không tự trách mình thái quá). *(0,25 điểm)*\n- Thực hành tập trung vào hơi thở để giữ bình tĩnh, vận động thể chất hợp lí, yêu thương bản thân và sắp xếp thời gian nghỉ ngơi. *(0,25 điểm)*\n- Chia sẻ, tâm sự và tìm kiếm sự hỗ trợ từ bố mẹ, thầy cô hoặc bạn bè để giảm bớt áp lực. *(0,25 điểm)*",
+        "keyPoints": [
+          "(0,25đ) Biểu hiện: mệt mỏi, chán ăn, khó ngủ, đau đầu, mất tập trung, dễ cáu gắt.",
+          "(0,25đ) Nguyên nhân bên ngoài: áp lực học tập, thi cử, lịch học dày đặc, kì vọng từ bố mẹ.",
+          "(0,25đ) Nguyên nhân từ bản thân: suy nghĩ tiêu cực, tự trách mình khi điểm kém.",
+          "(0,25đ) Ứng phó tích cực 1: đối mặt, suy nghĩ tích cực, rút kinh nghiệm thay vì tự trách.",
+          "(0,25đ) Ứng phó tích cực 2: tập trung hơi thở, vận động thể chất hợp lí, sắp xếp nghỉ ngơi.",
+          "(0,25đ) Ứng phó tích cực 3: chia sẻ, tâm sự và tìm sự hỗ trợ từ bố mẹ, thầy cô, bạn bè."
+        ],
+        "explanation": "Hướng dẫn chấm 1,5 điểm: Gồm 6 ý nhỏ, mỗi ý 0,25 điểm (3 ý câu a + 3 nhóm cách ứng phó tích cực câu b). Linh hoạt cho điểm tối đa nếu học sinh diễn đạt đúng bản chất bằng lời văn riêng."
+      }
+    ]
+  },
+  {
+    "test_id": "gdcd_7_hk1_cuoiky_de_02",
+    "title": "Ôn tập cuối HK1 - Đề 02",
+    "short_title": "Đề 02",
+    "subtitle": "Bài 4: Giữ chữ tín · Bài 5: Bảo tồn di sản văn hóa · Bài 6: Ứng phó với tâm lí căng thẳng",
+    "subject": "gdcd",
+    "term": "HK1_CuoiKy",
+    "category": "Ôn tập cuối HK1",
+    "exam_number": 2,
+    "isExamPaper": true,
+    "time_limit_minutes": 45,
+    "is_active": true,
+    "questions": [
+      {
+        "id": "gdcd7_ck1_de02_tn01",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Câu thành ngữ, tục ngữ nào dưới đây nói về tầm quan trọng của việc giữ chữ tín?",
+        "options": [
+          "A. Một lần bất tín, vạn lần bất tin.",
+          "B. Có công mài sắt, có ngày nên kim.",
+          "C. Thương người như thể thương thân.",
+          "D. Học thầy không tày học bạn."
+        ],
+        "answer": 0,
+        "explanation": "\"Một lần bất tín, vạn lần bất tin\" nhắc nhở rằng chỉ cần một lần thất hứa, mất uy tín thì về sau sẽ rất khó lấy lại niềm tin của mọi người — nhấn mạnh tầm quan trọng của việc giữ chữ tín."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn02",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Trong buổi lao động trồng cây của lớp 7C, thấy bạn K định để nguyên bọc ni lông cho vào hố đất để trồng cho nhanh vì nghĩ \"lấp đất rồi không ai biết đâu\", bạn M đã nhắc nhở K phải tháo bọc ni lông ra để cây không bị chết úng. Hành động định làm tắt của K thể hiện điều gì?",
+        "options": [
+          "A. Biết tiết kiệm thời gian và công sức lao động.",
+          "B. Thiếu trung thực, không giữ chữ tín trong công việc được giao.",
+          "C. Sáng tạo trong cách trồng và chăm sóc cây xanh.",
+          "D. Có tinh thần hợp tác và giúp đỡ bạn bè."
+        ],
+        "answer": 1,
+        "explanation": "Làm qua loa, gian dối khi thực hiện nhiệm vụ được giao (vì nghĩ không ai thấy) là biểu hiện của sự thiếu trung thực, thiếu trách nhiệm và không giữ chữ tín."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn03",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Một công ty ở Nhật Bản dù gặp sự cố thiết bị vẫn quyết định thuê máy bay vận chuyển (chi phí cao gấp nhiều lần) để giao 3 triệu chiếc dao, nĩa cho đối tác ở Mỹ đúng hạn cam kết. Quyết định này mang lại ý nghĩa gì cho công ty?",
+        "options": [
+          "A. Giúp công ty thu lợi nhuận cao ngay trong chuyến hàng đó.",
+          "B. Tạo được niềm tin vững chắc, giữ được khách hàng thân thiết và đối tác đặt hàng nhiều hơn về sau.",
+          "C. Khiến đối tác ở Mỹ cảm thấy ngại ngùng và không dám đặt hàng nữa.",
+          "D. Giúp công ty không cần phải kiểm tra chất lượng sản phẩm."
+        ],
+        "answer": 1,
+        "explanation": "Chấp nhận chịu thiệt trước mắt để giữ đúng cam kết giao hàng thể hiện uy tín lớn, giúp công ty tạo dựng niềm tin vững chắc, giữ chân khách hàng và nhận được nhiều đơn hàng lâu dài."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn04",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "T mượn của C một quyển truyện tranh và hứa một tuần sau sẽ trả. Đến hẹn, vì bận tập văn nghệ nên T chưa đọc xong và định giữ lại đọc nốt rồi mới trả vì nghĩ \"Chắc C đã đọc xong rồi\". Nếu là bạn của T, em nên khuyên T như thế nào?",
+        "options": [
+          "A. Cứ giữ lại đọc cho xong rồi trả sau cũng không sao.",
+          "B. Nên trả truyện cho C đúng hẹn, nếu muốn đọc tiếp thì xin phép C cho mượn thêm vài ngày.",
+          "C. Giấu luôn quyển truyện và nói với C là mình đã làm mất.",
+          "D. Đợi khi nào C hỏi đòi thì mới mang đến trả."
+        ],
+        "answer": 1,
+        "explanation": "Người biết giữ chữ tín cần thực hiện đúng lời hứa. T nên mang trả truyện cho C đúng hẹn; nếu muốn đọc tiếp thì cần hỏi ý kiến và được sự đồng ý của C."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn05",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Trong các địa danh và loại hình sau đây ở Việt Nam: Hồ Gươm, Cầu Cần Thơ, Nhã nhạc cung đình Huế, Vịnh Hạ Long, công trình nào không phải là di sản văn hóa?",
+        "options": [
+          "A. Hồ Gươm (Hà Nội).",
+          "B. Nhã nhạc cung đình Huế (Thừa Thiên Huế).",
+          "C. Cầu Cần Thơ (thành phố Cần Thơ).",
+          "D. Vịnh Hạ Long (Quảng Ninh)."
+        ],
+        "answer": 2,
+        "explanation": "Cầu Cần Thơ là công trình giao thông hiện đại, không phải di sản văn hóa. Hồ Gươm (di tích lịch sử – danh lam thắng cảnh), Nhã nhạc cung đình Huế (di sản phi vật thể) và Vịnh Hạ Long (di sản thiên nhiên thế giới) đều là di sản văn hóa."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn06",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Loại hình nào dưới đây là di sản văn hóa phi vật thể của Việt Nam?",
+        "options": [
+          "A. Tháp Chăm (Ninh Thuận).",
+          "B. Phố cổ Hội An (Quảng Nam).",
+          "C. Không gian văn hóa Cồng chiêng Tây Nguyên.",
+          "D. Thành nhà Hồ (Thanh Hóa)."
+        ],
+        "answer": 2,
+        "explanation": "Không gian văn hóa Cồng chiêng Tây Nguyên là sản phẩm tinh thần gắn với cộng đồng, thuộc loại hình di sản văn hóa phi vật thể. Tháp Chăm, Phố cổ Hội An và Thành nhà Hồ là các di sản văn hóa vật thể."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn07",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Theo quy định tại Điều 14 Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009), khi cá nhân tình cờ phát hiện được di vật, cổ vật hoặc bảo vật quốc gia, người đó có nghĩa vụ gì?",
+        "options": [
+          "A. Tự do giữ làm tài sản riêng hoặc bán cho người sưu tầm đồ cổ.",
+          "B. Thông báo kịp thời địa điểm phát hiện và giao nộp cho cơ quan nhà nước có thẩm quyền nơi gần nhất.",
+          "C. Chỉ cần chụp ảnh đăng lên mạng xã hội để mọi người cùng biết.",
+          "D. Chờ khi nào chính quyền địa phương đến hỏi mới giao nộp."
+        ],
+        "answer": 1,
+        "explanation": "Theo Điều 14 Luật Di sản văn hóa, tổ chức, cá nhân có nghĩa vụ thông báo kịp thời địa điểm phát hiện di vật, cổ vật, bảo vật quốc gia và giao nộp cho cơ quan nhà nước có thẩm quyền nơi gần nhất."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn08",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Trong dịp lễ hội ở trường, Hồng muốn chọn làn điệu dân ca Ví, Giặm Nghệ Tĩnh để biểu diễn nhưng một số bạn trong lớp chê lỗi thời và muốn hát nhạc hiện đại. Việc Hồng kiên trì giải thích ý nghĩa để giữ tiết mục dân ca Ví, Giặm thể hiện điều gì?",
+        "options": [
+          "A. Hồng là người bảo thủ, không chịu tiếp thu cái mới.",
+          "B. Hồng có ý thức giữ gìn, trân trọng và quảng bá di sản văn hóa phi vật thể của quê hương.",
+          "C. Hồng muốn chứng tỏ mình hát hay hơn các bạn khác trong lớp.",
+          "D. Hồng không tôn trọng sở thích âm nhạc của bạn bè."
+        ],
+        "answer": 1,
+        "explanation": "Dân ca Ví, Giặm Nghệ Tĩnh là di sản văn hóa phi vật thể đại diện của nhân loại. Việc Hồng kiên trì giải thích ý nghĩa và biểu diễn thể hiện ý thức trân trọng, giữ gìn và quảng bá di sản quê hương."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn09",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Tình huống nào dưới đây dễ dẫn đến tâm lí căng thẳng cho học sinh?",
+        "options": [
+          "A. Được thầy cô và bạn bè động viên khi gặp khó khăn.",
+          "B. Sắp xếp thời gian học tập và nghỉ ngơi khoa học.",
+          "C. Bị bạn bè đe dọa, bắt nạt hoặc gia đình thường xuyên xảy ra bất hòa.",
+          "D. Tham gia câu lạc bộ thể thao yêu thích vào cuối tuần."
+        ],
+        "answer": 2,
+        "explanation": "Bị bạn bè đe dọa, bắt nạt hoặc gia đình thường xuyên bất hòa là những tác động tiêu cực mạnh từ môi trường xung quanh, rất dễ gây ra tâm lí lo âu, căng thẳng cho học sinh."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn10",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Tâm lí căng thẳng kéo dài gây ra ảnh hưởng tiêu cực nào đối với học sinh?",
+        "options": [
+          "A. Giúp tăng cường trí nhớ và khả năng tập trung cao hơn.",
+          "B. Kết quả học tập giảm sút, suy giảm trí nhớ, dễ cáu gắt hoặc có hành vi bạo lực.",
+          "C. Giúp cơ thể phát triển khỏe mạnh và ngủ ngon hơn.",
+          "D. Làm cho các mối quan hệ với bố mẹ, bạn bè trở nên gắn bó hơn."
+        ],
+        "answer": 1,
+        "explanation": "Căng thẳng kéo dài làm suy giảm sức khỏe thể chất lẫn tinh thần: học sinh dễ giảm trí nhớ, mất tập trung, kết quả học tập đi xuống, dễ cáu gắt hoặc mất kiểm soát cảm xúc."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn11",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Khi làm mất chiếc đồng hồ đeo tay và lo sợ bị bố mẹ trách phạt, Mai cảm thấy rất căng thẳng. Để bình tĩnh lại trước khi về nhà nhận lỗi với bố mẹ, Mai đã chọn cách chạy bộ một lúc quanh khu nhà. Cách làm của Mai thuộc nhóm cách ứng phó tích cực nào?",
+        "options": [
+          "A. Né tránh thực tế và trốn tránh trách nhiệm.",
+          "B. Vận động thể chất để giải tỏa căng thẳng, lấy lại sự bình tĩnh.",
+          "C. Đổ lỗi cho hoàn cảnh bên ngoài để giảm nhẹ tội.",
+          "D. Tự trách bản thân một cách tiêu cực."
+        ],
+        "answer": 1,
+        "explanation": "Chạy bộ là hình thức vận động thể chất lành mạnh giúp cơ thể giải tỏa lo âu, ổn định cảm xúc để Mai đủ bình tĩnh đối diện và trung thực nhận lỗi với bố mẹ."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tn12",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần I. Trắc nghiệm",
+        "type": "multiple_choice",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Khi nhận kết quả bài kiểm tra không như ý muốn, suy nghĩ tích cực nào dưới đây giúp học sinh ứng phó tốt với tâm lí căng thẳng?",
+        "options": [
+          "A. \"Mình làm gì cũng thất bại, mình thật kém cỏi.\"",
+          "B. \"Chắc chắn kì thi tới mình cũng sẽ trượt mất thôi.\"",
+          "C. \"Ai cũng có lúc mắc sai lầm, mình sẽ xem lại lỗi sai để lần sau làm tốt hơn.\"",
+          "D. \"Chẳng ai quan tâm đến mình cả, có cố gắng cũng vô ích.\""
+        ],
+        "answer": 2,
+        "explanation": "Xem sai lầm là cơ hội học hỏi và rút kinh nghiệm thể hiện tư duy tích cực, giúp giảm áp lực và tạo động lực tiến bộ; các phương án còn lại đều là suy nghĩ tiêu cực làm tăng căng thẳng."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tl01",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần II. Tự luận",
+        "type": "short_essay",
+        "topic": "Bài 4: Giữ chữ tín",
+        "question": "Câu 1 (1,5 điểm): Thế nào là giữ chữ tín? Nêu các biểu hiện của giữ chữ tín và giải thích vì sao trong học tập và cuộc sống, học sinh cần phải rèn luyện đức tính giữ chữ tín?",
+        "modelAnswer": "**1. Khái niệm (0,50 điểm):**\n- Chữ tín là niềm tin của con người đối với nhau. Giữ chữ tín là coi trọng, giữ gìn niềm tin của mọi người đối với mình.\n\n**2. Biểu hiện của giữ chữ tín (0,50 điểm):**\n- Biết trọng lời hứa, đúng hẹn. *(0,25 điểm)*\n- Thực hiện tốt chức trách, nhiệm vụ của bản thân; trung thực, thống nhất giữa lời nói và việc làm. *(0,25 điểm)*\n\n**3. Vì sao học sinh cần rèn luyện giữ chữ tín (0,50 điểm):**\n- Người biết giữ chữ tín sẽ được thầy cô, bạn bè và mọi người tin tưởng, tôn trọng, sẵn sàng hợp tác. *(0,25 điểm)*\n- Giúp bản thân dễ thành công hơn trong học tập, cuộc sống và góp phần làm cho các mối quan hệ xã hội trở nên tốt đẹp hơn. *(0,25 điểm)*",
+        "keyPoints": [
+          "(0,50đ) Khái niệm: Chữ tín là niềm tin giữa con người với nhau; giữ chữ tín là coi trọng, giữ gìn niềm tin của mọi người đối với mình.",
+          "(0,25đ) Biểu hiện 1: Biết trọng lời hứa, đúng hẹn.",
+          "(0,25đ) Biểu hiện 2: Thực hiện tốt chức trách, nhiệm vụ; trung thực, thống nhất lời nói và việc làm.",
+          "(0,25đ) Ý nghĩa 1: Được thầy cô, bạn bè và mọi người tin tưởng, tôn trọng, hợp tác.",
+          "(0,25đ) Ý nghĩa 2: Giúp dễ thành công hơn trong học tập, cuộc sống và xây dựng quan hệ xã hội tốt đẹp."
+        ],
+        "explanation": "Hướng dẫn chấm 1,5 điểm: Khái niệm (0,50đ), 2 nhóm biểu hiện (0,50đ) và 2 ý giải thích ý nghĩa/tầm quan trọng đối với học sinh (0,50đ). Linh hoạt cho điểm tối đa nếu diễn đạt bằng ngôn từ riêng nhưng đúng bản chất."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tl02",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần II. Tự luận",
+        "type": "short_essay",
+        "topic": "Bài 5: Bảo tồn di sản văn hóa",
+        "question": "Câu 2 (2,0 điểm): Đọc tình huống sau và trả lời câu hỏi:\nTrên đường đi học về ngang qua ngôi đình cổ của làng (di tích lịch sử – văn hóa đã được xếp hạng), Hùng và Dũng phát hiện hai người lạ mặt đang lén lút khiêng một bức tượng cổ và lư hương bằng đồng ra ngoài để mang đi. Hùng vội rủ Dũng chạy đi báo ngay cho công an xã hoặc người lớn gần đó, nhưng Dũng lại ngăn cản: \"Thôi đừng xen vào, việc đó nguy hiểm lắm, nhỡ họ biết mình tố cáo sẽ trả thù đấy!\".\na) Hành vi của hai người lạ mặt đã vi phạm quy định nào của Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009)? Em có đồng tình với suy nghĩ của Dũng không? Vì sao?\nb) Nếu là Hùng, em sẽ thuyết phục Dũng và xử lí tình huống này như thế nào để vừa bảo vệ được di sản văn hóa, vừa đảm bảo an toàn cho bản thân?",
+        "modelAnswer": "**a) Xác định vi phạm và nêu quan điểm (1,0 điểm):**\n- Hai người lạ mặt đã vi phạm quy định tại **Điều 14 Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009)**: có hành vi chiếm đoạt, xâm phạm trái phép di vật, cổ vật thuộc di tích lịch sử – văn hóa. *(0,50 điểm)*\n- **Không đồng tình** với suy nghĩ của Dũng. *(0,25 điểm)*\n- **Vì:** Bảo vệ di sản văn hóa và đấu tranh ngăn chặn các hành vi vi phạm pháp luật về bảo tồn di sản là nghĩa vụ của công dân và trách nhiệm của học sinh; nếu làm ngơ sẽ khiến di sản của quê hương bị mất mát. *(0,25 điểm)*\n\n**b) Thuyết phục bạn và cách xử lí an toàn (1,0 điểm):**\n- **Thuyết phục Dũng (0,50 điểm):** Giải thích cho Dũng hiểu việc báo cho cơ quan chức năng là hành động đúng đắn, có trách nhiệm và lực lượng công an sẽ bảo vệ sự an toàn, giữ bí mật cho người tố giác.\n- **Cách xử lí an toàn (0,50 điểm):** Không trực tiếp đối đầu hay ngăn cản hai người lạ mặt (vì có thể gặp nguy hiểm); nhanh chóng di chuyển đến nơi an toàn, nhờ người lớn tin cậy hoặc gọi điện/chạy đến báo ngay cho công an xã, ban quản lí di tích hoặc thầy cô giáo để kịp thời ngăn chặn.",
+        "keyPoints": [
+          "(0,50đ) Nêu đúng vi phạm Điều 14 Luật Di sản văn hóa 2001 (sửa đổi, bổ sung 2009): chiếm đoạt, xâm phạm trái phép di vật, cổ vật.",
+          "(0,25đ) Nêu quan điểm: Không đồng tình với suy nghĩ của Dũng.",
+          "(0,25đ) Giải thích: Bảo vệ di sản và ngăn chặn vi phạm là nghĩa vụ công dân, trách nhiệm học sinh; làm ngơ sẽ gây mất mát di sản.",
+          "(0,50đ) Thuyết phục Dũng: giải thích đây là việc làm đúng đắn, công an sẽ bảo vệ an toàn và giữ bí mật cho người tố giác.",
+          "(0,50đ) Xử lí an toàn: không tự đối đầu, di chuyển đến nơi an toàn và báo ngay cho người lớn tin cậy / công an xã / ban quản lí di tích / thầy cô."
+        ],
+        "explanation": "Hướng dẫn chấm 2,0 điểm: Câu a gồm xác định vi phạm (0,50đ), quan điểm (0,25đ), giải thích (0,25đ); Câu b gồm thuyết phục bạn (0,50đ) và cách xử lí bảo đảm an toàn (0,50đ). Linh hoạt cho điểm tối đa khi lập luận hợp lí."
+      },
+      {
+        "id": "gdcd7_ck1_de02_tl03",
+        "subject_part": "Giáo dục công dân",
+        "part": "Phần II. Tự luận",
+        "type": "short_essay",
+        "topic": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "question": "Câu 3 (1,5 điểm): Đọc tình huống sau và trả lời câu hỏi:\nNam là học sinh học tốt môn Ngữ văn của lớp 7A. Trong giờ kiểm tra vừa qua, một bạn ngồi bàn trên đòi xem bài của Nam nhưng Nam kiên quyết từ chối vì đó là vi phạm quy chế kiểm tra. Sau giờ học, bạn đó cùng một nhóm học sinh khác chặn đường dọa nạt nếu lần sau Nam không cho chép bài sẽ đánh. Từ hôm đó, Nam thường xuyên cảm thấy tim đập nhanh, đau bụng, khó ngủ, hay giật mình và rất sợ hãi mỗi khi phải đến trường.\na) Chỉ ra những biểu hiện của cơ thể, tâm lí khi bị căng thẳng ở Nam và xác định nguyên nhân gây ra tình trạng đó.\nb) Để ứng phó tích cực với tâm lí căng thẳng và giải quyết an toàn tình huống trên, Nam nên thực hiện những cách nào?",
+        "modelAnswer": "**a) Biểu hiện và nguyên nhân căng thẳng ở Nam (0,75 điểm):**\n- **Biểu hiện:** Tim đập nhanh, đau bụng, khó ngủ, hay giật mình và sợ hãi khi đến trường. *(0,35 điểm)*\n- **Nguyên nhân:** Tác động tiêu cực từ bên ngoài — bị bạn cùng lớp và nhóm học sinh khác đe dọa, bắt nạt vì Nam kiên quyết giữ trung thực trong kiểm tra. *(0,40 điểm)*\n\n**b) Cách ứng phó tích cực và giải quyết an toàn (0,75 điểm):**\n- Giữ bình tĩnh, thực hành tập trung vào hơi thở để ổn định nhịp tim và giảm cảm giác sợ hãi. *(0,25 điểm)*\n- Không âm thầm chịu đựng hay tự giải quyết một mình; cần chủ động chia sẻ ngay sự việc với bố mẹ, thầy cô giáo chủ nhiệm hoặc phòng tư vấn tâm lí học đường để được hỗ trợ và bảo vệ an toàn. *(0,25 điểm)*\n- Tránh đi một mình ở những đoạn đường vắng; suy nghĩ tích cực rằng việc không cho chép bài là hành động đúng đắn, trung thực. *(0,25 điểm)*",
+        "keyPoints": [
+          "(0,35đ) Biểu hiện: tim đập nhanh, đau bụng, khó ngủ, hay giật mình, sợ hãi khi đến trường.",
+          "(0,40đ) Nguyên nhân: tác động bên ngoài — bị bạn cùng lớp và nhóm học sinh khác đe dọa, bắt nạt vì từ chối cho chép bài.",
+          "(0,25đ) Cách ứng phó 1: giữ bình tĩnh, tập trung vào hơi thở để ổn định nhịp tim, giảm sợ hãi.",
+          "(0,25đ) Cách ứng phó 2: chủ động chia sẻ ngay với bố mẹ, thầy cô chủ nhiệm hoặc phòng tư vấn tâm lí học đường để được hỗ trợ và bảo vệ.",
+          "(0,25đ) Cách ứng phó 3: tránh đi một mình đoạn đường vắng; suy nghĩ tích cực rằng giữ trung thực là hành động đúng đắn."
+        ],
+        "explanation": "Hướng dẫn chấm 1,5 điểm: Câu a gồm biểu hiện (0,35đ) và nguyên nhân (0,40đ); Câu b gồm 3 nhóm giải pháp ứng phó tích cực và bảo đảm an toàn (3 × 0,25đ). Linh hoạt cho điểm tối đa nếu diễn đạt bằng lời văn riêng nhưng đúng bản chất."
+      }
+    ]
+  }
+]

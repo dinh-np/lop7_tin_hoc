@@ -1,5 +1,6 @@
 // Master Question Bank - aggregates all subjects
 import { fetchSubjectDataFromFirestore } from '../lib/firebase';
+import { getTermInfo, getTermOrder } from './terms';
 import { tinHocQuestions } from './tinHocQuestions';
 import { petB1Questions } from './petB1Questions';
 import { lichSuDiaLiQuestions } from './lichSuDiaLiQuestions';
@@ -40,13 +41,39 @@ export const questionsBySubject = {
   pet_b1: petB1Questions,
 };
 
-// Get questions for a specific subject
-export const getQuestionsForSubject = (subjectId, part = 'all') => {
-  const list = questionsBySubject[subjectId] || [];
+// Get questions for a specific subject (optional filter by part and term)
+export const getQuestionsForSubject = (subjectId, part = 'all', term = 'all') => {
+  let list = questionsBySubject[subjectId] || [];
+  if (term && term !== 'all') {
+    list = list.filter((q) => q.term === term);
+  }
   if (part === 'essay') return list.filter((q) => q.type === 'short_essay');
   if (part === 'tf') return list.filter((q) => q.type === 'true_false');
   if (part === 'mcq') return list.filter((q) => q.type !== 'short_essay' && q.type !== 'true_false');
   return list;
+};
+
+// Danh sách các kỳ ôn tập hiện có của một môn (sắp xếp theo thứ tự thời gian)
+export const getTermsForSubject = (subjectId) => {
+  const list = questionsBySubject[subjectId] || [];
+  const map = new Map();
+  list.forEach((q) => {
+    if (!q.term) return;
+    const existing = map.get(q.term);
+    if (existing) {
+      existing.count += 1;
+    } else {
+      const info = getTermInfo(q.term);
+      map.set(q.term, {
+        id: q.term,
+        label: q.category || info.label,
+        shortLabel: info.shortLabel,
+        count: 1,
+        examGroupId: q.examGroupId || null,
+      });
+    }
+  });
+  return Array.from(map.values()).sort((a, b) => getTermOrder(a.id) - getTermOrder(b.id));
 };
 
 // Đồng bộ dữ liệu mới nhất từ Firestore
@@ -86,14 +113,14 @@ export const syncSubjectData = async (subjectId) => {
   return false;
 };
 
-// Môn có cả trắc nghiệm lẫn tự luận → hiện 2 tab riêng
-export const hasEssayQuestions = (subjectId) => {
-  const list = questionsBySubject[subjectId] || [];
+// Môn có cả trắc nghiệm lẫn tự luận → hiện 2 tab riêng (tính theo kỳ đang chọn nếu có)
+export const hasEssayQuestions = (subjectId, term = 'all') => {
+  const list = getQuestionsForSubject(subjectId, 'all', term);
   return list.some((q) => q.type === 'short_essay');
 };
 
-export const hasTrueFalseQuestions = (subjectId) => {
-  const list = questionsBySubject[subjectId] || [];
+export const hasTrueFalseQuestions = (subjectId, term = 'all') => {
+  const list = getQuestionsForSubject(subjectId, 'all', term);
   return list.some((q) => q.type === 'true_false');
 };
 

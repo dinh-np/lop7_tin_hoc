@@ -4,11 +4,22 @@ import { ShortEssayQuestion } from './QuestionRenderer';
 import TrueFalseQuestion from './TrueFalseQuestion';
 import SplitView from './SplitView';
 
-export default function Quiz({ subjectId, part = 'all' }) {
-  const questions = getQuestionsForSubject(subjectId, part);
-  const topics = useMemo(
-    () => ['Tất cả', ...new Set(questions.map((q) => q.topic))],
+export default function Quiz({ subjectId, part = 'all', term = 'all', termLabel = '' }) {
+  const questions = getQuestionsForSubject(subjectId, part, term);
+  const examTitles = useMemo(
+    () => [...new Set(questions.map((q) => q.examTitle).filter(Boolean))],
     [questions]
+  );
+  const [selectedExam, setSelectedExam] = useState('Tất cả');
+
+  const examFilteredQuestions = useMemo(() => {
+    if (selectedExam === 'Tất cả') return questions;
+    return questions.filter((q) => q.examTitle === selectedExam);
+  }, [selectedExam, questions]);
+
+  const topics = useMemo(
+    () => ['Tất cả', ...new Set(examFilteredQuestions.map((q) => q.topic))],
+    [examFilteredQuestions]
   );
 
   const [selectedTopic, setSelectedTopic] = useState('Tất cả');
@@ -16,11 +27,18 @@ export default function Quiz({ subjectId, part = 'all' }) {
   const [selectedAnswer, setSelectedAnswer] = useState(null);
 
   const filteredQuestions = useMemo(() => {
-    if (selectedTopic === 'Tất cả') return questions;
-    return questions.filter((q) => q.topic === selectedTopic);
-  }, [selectedTopic, questions]);
+    if (selectedTopic === 'Tất cả') return examFilteredQuestions;
+    return examFilteredQuestions.filter((q) => q.topic === selectedTopic);
+  }, [selectedTopic, examFilteredQuestions]);
 
   const currentQuestion = filteredQuestions[currentIdx];
+
+  const handleExamChange = (e) => {
+    setSelectedExam(e.target.value);
+    setSelectedTopic('Tất cả');
+    setCurrentIdx(0);
+    setSelectedAnswer(null);
+  };
 
   const handleTopicChange = (e) => {
     setSelectedTopic(e.target.value);
@@ -73,15 +91,29 @@ export default function Quiz({ subjectId, part = 'all' }) {
   return (
     <div className="card">
       {/* Header */}
-      <div className="card-title">
-        <span>Luyện Tập</span>
-        <select value={selectedTopic} onChange={handleTopicChange}>
-          {topics.map((t) => (
-            <option key={t} value={t}>
-              {t}
-            </option>
-          ))}
-        </select>
+      <div className="card-title" style={{ flexWrap: 'wrap' }}>
+        <span>
+          Luyện Tập{examTitles.length === 1 ? ` · ${examTitles[0]}` : ''}
+        </span>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          {examTitles.length > 1 && (
+            <select value={selectedExam} onChange={handleExamChange} aria-label="Chọn đề">
+              <option value="Tất cả">Tất cả đề ({examTitles.length})</option>
+              {examTitles.map((ex) => (
+                <option key={ex} value={ex}>
+                  {ex}
+                </option>
+              ))}
+            </select>
+          )}
+          <select value={selectedTopic} onChange={handleTopicChange} aria-label="Chọn chủ đề">
+            {topics.map((t) => (
+              <option key={t} value={t}>
+                {t}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
       {/* Progress */}
@@ -94,6 +126,14 @@ export default function Quiz({ subjectId, part = 'all' }) {
         <span style={{ fontWeight: 600, color: 'var(--text-2)', fontSize: '0.88rem' }}>
           Câu {currentIdx + 1} / {filteredQuestions.length}
         </span>
+        {(currentQuestion.category || termLabel) && (
+          <span className="tag term">{currentQuestion.category || termLabel}</span>
+        )}
+        {currentQuestion.examTitle && (
+          <span className="tag exam-paper" title={currentQuestion.examTitle}>
+            {currentQuestion.examShortTitle || currentQuestion.examTitle}
+          </span>
+        )}
         <span className="tag topic">{currentQuestion.topic}</span>
         {currentQuestion.skill && (
           <span className="tag skill">{currentQuestion.skill}</span>

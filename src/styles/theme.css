@@ -355,8 +355,85 @@ input, textarea, select {
 
 .tag.skill { background: #f3e8ff; color: #7c3aed; }
 .tag.topic { background: var(--info-light); color: var(--info); }
+.tag.term { background: #fce7f3; color: #be185d; }
+.tag.exam-paper { background: #ede9fe; color: #5b21b6; }
 .tag.type-calc { background: #fef3c7; color: #92400e; }
 .tag.type-essay { background: #f0fdf4; color: #166534; }
+
+.gdcd-exam-subtitle {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--text-2);
+  line-height: 1.45;
+}
+
+/* ─── TERM SELECTOR / BANNER (Phân loại theo kỳ ôn tập) ─────────────────── */
+.term-banner,
+.term-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.term-bar-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.term-banner-count {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-3);
+  margin-left: auto;
+}
+
+.term-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: 1;
+}
+
+.term-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 48px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface2);
+  color: var(--text-2);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.term-pill:hover {
+  border-color: #be185d;
+  color: #be185d;
+}
+
+.term-pill.active {
+  background: #be185d;
+  border-color: #be185d;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(190, 24, 93, 0.25);
+}
+
+.term-pill-count {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
 
 .question-text {
   font-size: 1.05rem;

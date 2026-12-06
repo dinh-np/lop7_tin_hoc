@@ -4,16 +4,25 @@ import Quiz from './components/Quiz';
 import Exam from './components/Exam';
 import NguVanExam from './components/NguVanExam';
 import ToanExam from './components/ToanExam';
+import GdcdExam from './components/GdcdExam';
 import Review from './components/Review';
 import { getSubject } from './data/subjects';
-import { hasEssayQuestions, hasTrueFalseQuestions, syncSubjectData } from './data/questionBank';
+import {
+  getQuestionsForSubject,
+  getTermsForSubject,
+  hasEssayQuestions,
+  hasTrueFalseQuestions,
+  syncSubjectData,
+} from './data/questionBank';
+import { gdcdTestMeta } from './data/gdcdQuestions';
 import { enablePersistentStorage } from './lib/storagePersist';
 import './styles/theme.css';
 
 function App() {
   const [selectedSubject, setSelectedSubject] = useState(null);
+  const [selectedTerm, setSelectedTerm] = useState('all');
   const [mode, setMode] = useState('practice'); // practice | exam | review
-  const [partChoice, setPartChoice] = useState('mcq'); // mcq | essay
+  const [partChoice, setPartChoice] = useState('mcq'); // mcq | tf | essay
   const [installPrompt, setInstallPrompt] = useState(null);
   const [syncing, setSyncing] = useState(false);
   const [refreshKey, setRefreshKey] = useState(0);
@@ -50,7 +59,9 @@ function App() {
   };
 
   const handleSelectSubject = (subjectId) => {
+    const terms = getTermsForSubject(subjectId);
     setSelectedSubject(subjectId);
+    setSelectedTerm(terms.length > 0 ? terms[terms.length - 1].id : 'all');
     setMode('practice');
     setPartChoice('mcq');
   };
@@ -75,8 +86,34 @@ function App() {
   };
 
   const subjectInfo = selectedSubject ? getSubject(selectedSubject) : null;
-  const splitParts = selectedSubject ? hasEssayQuestions(selectedSubject) : false;
-  const part = splitParts ? partChoice : 'all';
+  const subjectTerms = selectedSubject ? getTermsForSubject(selectedSubject) : [];
+  const activeTerm =
+    subjectTerms.length > 0
+      ? subjectTerms.some((t) => t.id === selectedTerm)
+        ? selectedTerm
+        : subjectTerms[subjectTerms.length - 1].id
+      : 'all';
+  const activeTermInfo = subjectTerms.find((t) => t.id === activeTerm) || null;
+
+  const splitParts = selectedSubject ? hasEssayQuestions(selectedSubject, activeTerm) : false;
+  const hasTF = selectedSubject ? hasTrueFalseQuestions(selectedSubject, activeTerm) : false;
+  const hasGdcdExamPapers =
+    selectedSubject === 'gdcd' &&
+    gdcdTestMeta.some((m) => m.isExamPaper && (activeTerm === 'all' || m.term === activeTerm));
+  const usesExamPicker =
+    mode === 'exam' &&
+    (selectedSubject === 'ngu_van' || selectedSubject === 'toan' || hasGdcdExamPapers);
+  const effectivePartChoice =
+    partChoice === 'essay' && !splitParts
+      ? 'mcq'
+      : partChoice === 'tf' && !hasTF
+      ? 'mcq'
+      : partChoice;
+  const part = splitParts || hasTF ? effectivePartChoice : 'all';
+
+  const mcqCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'mcq', activeTerm).length : 0;
+  const tfCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'tf', activeTerm).length : 0;
+  const essayCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'essay', activeTerm).length : 0;
 
   return (
     <div className="app">
@@ -123,6 +160,32 @@ function App() {
               </span>
             </div>
 
+            {/* Nhãn / Bộ chọn kỳ ôn tập (hiển thị rõ để tránh nhầm giữa các kỳ) */}
+            {subjectTerms.length === 1 && (
+              <div className="term-banner">
+                <span className="term-bar-label">📌 Kỳ ôn tập:</span>
+                <span className="tag term">{subjectTerms[0].label}</span>
+                <span className="term-banner-count">{subjectTerms[0].count} câu</span>
+              </div>
+            )}
+            {subjectTerms.length > 1 && (
+              <div className="term-bar" role="group" aria-label="Chọn kỳ ôn tập">
+                <span className="term-bar-label">📌 Kỳ ôn tập:</span>
+                <div className="term-pills">
+                  {subjectTerms.map((t) => (
+                    <button
+                      key={t.id}
+                      type="button"
+                      className={`term-pill no-select ${activeTerm === t.id ? 'active' : ''}`}
+                      onClick={() => setSelectedTerm(t.id)}
+                    >
+                      {t.label} <span className="term-pill-count">({t.count})</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {/* Mode tabs */}
             <nav className="nav">
               <button
@@ -145,45 +208,79 @@ function App() {
               </button>
             </nav>
 
-            {/* Tách riêng Trắc nghiệm / Tự luận (chỉ khi môn có cả hai) */}
-            {(splitParts || hasTrueFalseQuestions(selectedSubject)) && (
+            {/* Tách riêng Trắc nghiệm / Tự luận (ẩn khi đang ở màn hình chọn đề thi trọn vẹn) */}
+            {!usesExamPicker && (splitParts || hasTF) && (
               <nav className="nav" style={{ marginBottom: 12 }}>
                 <button
-                  className={`nav-btn ${partChoice === 'mcq' ? 'active' : ''}`}
+                  className={`nav-btn ${effectivePartChoice === 'mcq' ? 'active' : ''}`}
                   onClick={() => setPartChoice('mcq')}
                 >
-                  🔘 Phần Trắc nghiệm
+                  🔘 Phần Trắc nghiệm ({mcqCount})
                 </button>
-                {hasTrueFalseQuestions(selectedSubject) && (
+                {hasTF && (
                   <button
-                    className={`nav-btn ${partChoice === 'tf' ? 'active' : ''}`}
+                    className={`nav-btn ${effectivePartChoice === 'tf' ? 'active' : ''}`}
                     onClick={() => setPartChoice('tf')}
                   >
-                    ⚖️ Đúng / Sai
+                    ⚖️ Đúng / Sai ({tfCount})
                   </button>
                 )}
                 {splitParts && (
                   <button
-                    className={`nav-btn ${partChoice === 'essay' ? 'active' : ''}`}
+                    className={`nav-btn ${effectivePartChoice === 'essay' ? 'active' : ''}`}
                     onClick={() => setPartChoice('essay')}
                   >
-                    ✍️ Phần Tự luận
+                    ✍️ Phần Tự luận ({essayCount})
                   </button>
                 )}
               </nav>
             )}
 
-            {/* Mode content — key theo phần để reset state khi đổi phần */}
+            {/* Mode content — key theo kỳ & phần để reset state khi chuyển đổi */}
             <main>
-              {mode === 'practice' && <Quiz key={`quiz-${selectedSubject}-${part}-${refreshKey}`} subjectId={selectedSubject} part={part} />}
+              {mode === 'practice' && (
+                <Quiz
+                  key={`quiz-${selectedSubject}-${activeTerm}-${part}-${refreshKey}`}
+                  subjectId={selectedSubject}
+                  part={part}
+                  term={activeTerm}
+                  termLabel={activeTermInfo?.label || ''}
+                />
+              )}
               {mode === 'exam' && (
                 selectedSubject === 'ngu_van'
                   ? <NguVanExam key={`exam-${selectedSubject}-${refreshKey}`} subjectId={selectedSubject} />
                   : selectedSubject === 'toan'
                   ? <ToanExam key={`exam-${selectedSubject}-${refreshKey}`} subjectId={selectedSubject} />
-                  : <Exam key={`exam-${selectedSubject}-${part}-${refreshKey}`} subjectId={selectedSubject} part={part} />
+                  : hasGdcdExamPapers
+                  ? (
+                    <GdcdExam
+                      key={`exam-${selectedSubject}-${activeTerm}-${refreshKey}`}
+                      subjectId={selectedSubject}
+                      term={activeTerm}
+                      termLabel={activeTermInfo?.label || ''}
+                    />
+                  )
+                  : (
+                    <Exam
+                      key={`exam-${selectedSubject}-${activeTerm}-${part}-${refreshKey}`}
+                      subjectId={selectedSubject}
+                      part={part}
+                      term={activeTerm}
+                      termLabel={activeTermInfo?.label || ''}
+                      testId={activeTermInfo?.examGroupId || null}
+                    />
+                  )
               )}
-              {mode === 'review' && <Review key={`review-${selectedSubject}-${part}-${refreshKey}`} subjectId={selectedSubject} part={part} />}
+              {mode === 'review' && (
+                <Review
+                  key={`review-${selectedSubject}-${activeTerm}-${part}-${refreshKey}`}
+                  subjectId={selectedSubject}
+                  part={part}
+                  term={activeTerm}
+                  termLabel={activeTermInfo?.label || ''}
+                />
+              )}
             </main>
           </div>
         )}

@@ -4,8 +4,8 @@ import { ShortEssayQuestion } from './QuestionRenderer';
 import TrueFalseQuestion from './TrueFalseQuestion';
 import SplitView from './SplitView';
 
-export default function Review({ subjectId, part = 'all' }) {
-  const allQuestions = getQuestionsForSubject(subjectId, part);
+export default function Review({ subjectId, part = 'all', term = 'all', termLabel = '' }) {
+  const allQuestions = getQuestionsForSubject(subjectId, part, term);
   const storageKey = `wrongQ_${subjectId}`;
 
   const [incorrectIds, setIncorrectIds] = useState([]);
@@ -50,9 +50,13 @@ export default function Review({ subjectId, part = 'all' }) {
   };
 
   const clearAll = () => {
-    if (window.confirm('Xóa toàn bộ danh sách câu hỏi cần ôn?')) {
-      localStorage.setItem(storageKey, '[]');
-      setIncorrectIds([]);
+    const scopeLabel = termLabel ? ` (${termLabel})` : '';
+    if (window.confirm(`Xóa danh sách câu hỏi cần ôn${scopeLabel}?`)) {
+      const visibleIds = new Set(reviewQuestions.map((q) => q.id));
+      const remaining = incorrectIds.filter((id) => !visibleIds.has(id));
+      localStorage.setItem(storageKey, JSON.stringify(remaining));
+      setIncorrectIds(remaining);
+      setCurrentIdx(0);
     }
   };
 
@@ -98,6 +102,14 @@ export default function Review({ subjectId, part = 'all' }) {
         <span style={{ fontWeight: 600, color: 'var(--text-2)', fontSize: '0.88rem' }}>
           Câu {currentIdx + 1} / {reviewQuestions.length}
         </span>
+        {(currentQuestion.category || termLabel) && (
+          <span className="tag term">{currentQuestion.category || termLabel}</span>
+        )}
+        {currentQuestion.examTitle && (
+          <span className="tag exam-paper" title={currentQuestion.examTitle}>
+            {currentQuestion.examShortTitle || currentQuestion.examTitle}
+          </span>
+        )}
         <span className="tag topic">{currentQuestion.topic}</span>
       </div>
 
