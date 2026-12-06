@@ -12,6 +12,11 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 **Cập nhật 2026-10-06**: Tích hợp môn Công nghệ 7 (Giữa kỳ 1) với dữ liệu lấy từ Firestore. Bổ sung hỗ trợ dạng bài Đúng/Sai (`TrueFalseQuestion`) và giao diện chia 3 tab (Trắc nghiệm, Đúng / Sai, Tự luận) trên Dashboard.
 **Cập nhật 2026-10-07**: Kích hoạt môn Tiếng Anh 7 (Giữa kỳ 1) trên Dashboard. Sử dụng data placeholder để kích hoạt UI "Sẵn sàng" ban đầu (114 câu), sau đó tự động tải mảng `questions` thực tế từ Firestore (`tienganh7_gki`) qua hàm `syncSubjectData` khi người dùng chọn môn.
 **Cập nhật 2026-10-15**: Nâng cấp dạng Đúng/Sai. Fix lỗi tab "Đúng / Sai" hiện textarea tự luận (Quiz/Exam/Review rơi vào nhánh "không có options"). Tạo component riêng `TrueFalseQuestion.jsx/.css` + helper `lib/trueFalse.js`; cập nhật 4 câu Đ/S Công nghệ (`cn7_tf_01..04`, có `topic`, `context`, `key`, `explanation` từng ý).
+**Cập nhật 2026-12-06**:
+- Xây dựng hệ thống phân loại theo 4 kỳ học (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`) kèm bộ lọc kỳ trong `questionBank.js` (`getQuestionsForSubject(id, part, term)`, `getTermsForSubject(id)`) và thanh chọn kỳ trên `App.jsx` (mặc định mở kỳ mới nhất, tuyệt đối không trộn câu giữa các kỳ).
+- Chuẩn hóa 46 câu GDCD cũ (`gdcd7.json`) về kỳ `HK1_GiuaKy` (*Ôn tập giữa HK1*), giữ nguyên 100% nội dung và ID cũ (`gdcd7_tn01..40`, `gdcd7_tl01..06`).
+- Nạp **Đề 01** và **Đề 02** môn GDCD 7 kỳ **Ôn tập cuối HK1** (Bài 4: Giữ chữ tín, Bài 5: Bảo tồn di sản văn hóa, Bài 6: Ứng phó với tâm lí căng thẳng) tại `src/data/subjects/gdcd7_cuoi_hk1.json` (mỗi đề 12 TN + 3 TL, 45 phút → 30 câu Cuối HK1, tổng GDCD = 76 câu).
+- Tạo `GdcdExam.jsx` (chọn đề thi thử theo kỳ), nâng cấp chế độ thi theo đề (`Exam.jsx` nhánh `examId`) hỗ trợ đầy đủ Trắc nghiệm + Đúng/Sai + Tự luận; bổ sung bộ lọc theo đề trong `Quiz.jsx` và cơ chế `clearAll` theo phạm vi kỳ/phần đang xem trong `Review.jsx`. Commit `d7dab32` đã push lên `main`.
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
@@ -30,22 +35,26 @@ src/
 │   │                            (có examId → layout compact: topbar sticky + drawer danh sách câu, KHÔNG shuffle)
 │   ├── NguVanExam.jsx        ← Ngữ văn: màn chọn 1 trong 6 đề → render <Exam examId=.../>
 │   ├── ToanExam.jsx          ← Toán: màn chọn 1 trong 6 đề → render <Exam examId=.../>
-│   ├── NguVanExamPicker.css  ← CSS thẻ chọn đề + topbar/drawer/split 39/61 khi thi Ngữ văn
-│   ├── Review.jsx            ← sổ tay câu sai (per-subject localStorage)
+│   ├── GdcdExam.jsx          ← GDCD: chọn đề thi thử theo kỳ (Cuối HK1: Đề 01, Đề 02...) → render <Exam examId=.../>
+│   ├── NguVanExamPicker.css  ← CSS thẻ chọn đề + topbar/drawer/split 39/61 khi thi theo đề
+│   ├── Review.jsx            ← sổ tay câu sai (per-subject localStorage, lọc theo kỳ & phần)
 │   ├── QuestionRenderer.jsx  ← multiple_choice / calculation / short_essay (+ hiện keyPoints)
+│   ├── TrueFalseQuestion.jsx ← dạng câu Đúng/Sai độc lập (2 cột responsive)
 │   ├── SplitView.jsx         ← bọc nội dung làm bài; nếu có `passage` → 2 cột (≥768px)
 │   └── PassagePanel.jsx/.css ← khung văn bản đọc hiểu (sticky, thu gọn/mở rộng trên mobile)
 ├── data/
 │   ├── subjects.js           ← SUBJECTS array (10 môn + PET B1)
-│   ├── questionBank.js       ← index, getQuestionsForSubject(id, part), hasEssayQuestions()
+│   ├── terms.js              ← Chuẩn 4 kỳ học: HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy
+│   ├── questionBank.js       ← index, getQuestionsForSubject(id, part, term), getTermsForSubject(), hasEssayQuestions(), hasTrueFalseQuestions()
 │   ├── tinHocQuestions.js    ← 70 câu
 │   ├── petB1Questions.js     ← 20 câu mẫu
 │   ├── khoaHocTuNhienQuestions.js ← từ subjects/khtn7.json (64 câu)
 │   ├── lichSuDiaLiQuestions.js    ← từ subjects/ls_dl7.json (55 câu)
-│   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 câu)
+│   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (30 Cuối HK1 / 2 đề) = 76 câu
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 câu tự luận, 6 đề)
 │   ├── toanQuestions.js           ← từ subjects/toan7.js (102 câu, 6 đề)
-│   └── subjects/             ← file JSON nguồn (gdcd7, khtn7, ls_dl7, nguvan7, toan7)
+│   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 câu: 40 TN + 4 Đ/S + 2 TL)
+│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7, nguvan7, toan7, congnghe7)
 ├── lib/
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
 │   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
@@ -71,7 +80,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | pet_b1 | PET B1 English | 🎓 | 20 câu mẫu |
 | khoa_hoc_tu_nhien | KHTN | 🔬 | 64 câu |
 | lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 55 câu (50 TN + 5 TL) |
-| gdcd | GDCD | 🏛️ | 46 câu (40 TN + 6 TL) |
+| gdcd | GDCD | 🏛️ | 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
 | ngu_van | Ngữ văn | 📖 | 53 câu tự luận / 6 đề giữa kì I |
 | toan | Toán | 📐 | 102 câu (72 TN + 30 TL) / 6 đề |
 | tieng_anh | Tiếng Anh | 🇬🇧 | 114 câu (tải từ Firestore) |
@@ -115,6 +124,17 @@ JSON nguồn `src/data/subjects/nguvan7.json` = mảng 6 đề:
 `{ id:'van7_de_01', title, subject, term, time_limit_minutes:90, reading_passage, questions:[{id, part, type:'short_essay', question, modelAnswer, keyPoints}] }`.
 `nguVanQuestions.js` flatten và gắn vào mỗi câu: `subject:'ngu_van'`, `topic = exam.title`, `examId = exam.id`, `passage = reading_passage`.
 Đề 1–5 có 9 câu, đề 6 có 8 câu (tổng 53).
+
+## Phân loại theo kỳ học (Term) — GDCD & mở rộng đa môn
+- Danh mục chuẩn tại `src/data/terms.js`: `HK1_GiuaKy` (*Ôn tập giữa HK1*), `HK1_CuoiKy` (*Ôn tập cuối HK1*), `HK2_GiuaKy` (*Ôn tập giữa HK2*), `HK2_CuoiKy` (*Ôn tập cuối HK2*).
+- Mỗi câu hỏi GDCD sau chuẩn hóa trong `gdcdQuestions.js` có: `term`, `category`, `examGroupId`; các đề thi chuẩn (`isExamPaper: true`) có thêm `examId`, `examTitle`, `examShortTitle`.
+- **GDCD hiện tại**:
+  - `src/data/subjects/gdcd7.json` → `HK1_GiuaKy` (*Ôn tập giữa HK1*, 46 câu = 40 TN + 6 TL, ID `gdcd7_tn01..40`, `gdcd7_tl01..06` — giữ nguyên 100%).
+  - `src/data/subjects/gdcd7_cuoi_hk1.json` → mảng các đề `HK1_CuoiKy` (*Ôn tập cuối HK1*, mỗi đề 12 TN + 3 TL, 45'):
+    - Đề 01 (`gdcd_7_hk1_cuoiky_de_01`, ID `gdcd7_ck1_de01_tn01..12`, `tl01..03`)
+    - Đề 02 (`gdcd_7_hk1_cuoiky_de_02`, ID `gdcd7_ck1_de02_tn01..12`, `tl01..03`)
+  - Thêm Đề 03+ Cuối HK1: nối thêm object vào mảng `gdcd7_cuoi_hk1.json`. Thêm Giữa HK2 / Cuối HK2: tạo file JSON riêng (`gdcd7_giua_hk2.json`, `gdcd7_cuoi_hk2.json`) rồi thêm vào `gdcdSources` trong `gdcdQuestions.js`.
+- **Giao diện**: Khi môn có ≥2 kỳ, `App.jsx` hiện thanh chọn kỳ (`min-height: 48px`) và tự mặc định mở kỳ mới nhất; `Exam` / `GdcdExam` / `Quiz` / `Review` chỉ lọc trong kỳ đang chọn, gửi kèm `test_id` lên Firestore.
 
 ## Phân tách Trắc nghiệm / Tự luận
 - `hasEssayQuestions(subjectId)` = môn có CẢ hai loại → App hiện 2 tab "Phần Trắc nghiệm / Phần Tự luận".

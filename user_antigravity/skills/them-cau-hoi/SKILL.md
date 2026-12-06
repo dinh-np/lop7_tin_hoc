@@ -137,9 +137,38 @@ Dữ liệu lớn đặt tại `src/data/subjects/[ten].json` hoặc `.js`, load
 import data from './subjects/gdcd7.json';
 export const gdcdQuestions = data.questions.map((q) => ({ ...q, subject: 'gdcd' }));
 ```
-Môn theo đề (Ngữ văn, Toán): JSON/JS là mảng N đề → `flatMap` và gắn `topic`, `examId`, `passage` (xem `nguVanQuestions.js`, `toanQuestions.js`).
+Môn theo đề (Ngữ văn, Toán, GDCD Cuối HK1): JSON/JS là mảng N đề → `flatMap` và gắn `topic`, `examId`, `passage` (xem `nguVanQuestions.js`, `toanQuestions.js`, `gdcdQuestions.js`).
 
-Môn có cả trắc nghiệm lẫn tự luận sẽ tự hiện 2 tab Trắc nghiệm / Tự luận (`hasEssayQuestions`). Môn thi theo đề sẽ dùng màn hình `ExamPicker` (như `ToanExam`, `NguVanExam`).
+### Phân loại theo kỳ học (`term`) — Chuẩn cho Cuối HK1 / Giữa HK2 / Cuối HK2
+Sử dụng 4 mã kỳ chuẩn trong `src/data/terms.js`:
+- `HK1_GiuaKy` → `"Ôn tập giữa HK1"`
+- `HK1_CuoiKy` → `"Ôn tập cuối HK1"`
+- `HK2_GiuaKy` → `"Ôn tập giữa HK2"`
+- `HK2_CuoiKy` → `"Ôn tập cuối HK2"`
+
+Mẫu 1 đề thi chuẩn (ví dụ thêm Đề 03 vào mảng `src/data/subjects/gdcd7_cuoi_hk1.json`):
+```json
+{
+  "test_id": "gdcd_7_hk1_cuoiky_de_03",
+  "title": "Ôn tập cuối HK1 - Đề 03",
+  "short_title": "Đề 03",
+  "subtitle": "Bài 4: ... · Bài 5: ... · Bài 6: ...",
+  "subject": "gdcd",
+  "term": "HK1_CuoiKy",
+  "category": "Ôn tập cuối HK1",
+  "exam_number": 3,
+  "isExamPaper": true,
+  "time_limit_minutes": 45,
+  "is_active": true,
+  "questions": [
+    { "id": "gdcd7_ck1_de03_tn01", "part": "Phần I. Trắc nghiệm", "type": "multiple_choice", ... },
+    { "id": "gdcd7_ck1_de03_tl01", "part": "Phần II. Tự luận", "type": "short_essay", ... }
+  ]
+}
+```
+Khi thêm kỳ mới (VD: `gdcd7_giua_hk2.json`), tạo file JSON riêng rồi thêm vào mảng `gdcdSources` trong `src/data/gdcdQuestions.js` — không sửa câu hỏi hay ID cũ để giữ nguyên Sổ Tay Sai (`wrongQ_${subjectId}`).
+
+Môn có cả trắc nghiệm lẫn tự luận sẽ tự hiện 2 tab Trắc nghiệm / Tự luận (`hasEssayQuestions`). Môn thi theo đề sẽ dùng màn hình `ExamPicker` (như `ToanExam`, `NguVanExam`, `GdcdExam`).
 
 ## Bước 4 – Đăng ký vào questionBank.js
 

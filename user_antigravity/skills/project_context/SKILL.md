@@ -16,7 +16,8 @@ questionBank.js (index)
   ├── petB1Questions.js          → 'pet_b1'
   ├── khoaHocTuNhienQuestions.js → 'khoa_hoc_tu_nhien' (subjects/khtn7.json)
   ├── lichSuDiaLiQuestions.js    → 'lich_su_dia_li'    (subjects/ls_dl7.json)
-  ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json)
+  ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json [46 Giữa HK1] + subjects/gdcd7_cuoi_hk1.json [30 Cuối HK1 / 2 đề])
+  ├── terms.js                   → chuẩn 4 kỳ học (HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy)
   ├── nguVanQuestions.js         → 'ngu_van'           (subjects/nguvan7.json, flatten 6 đề,
   │                                  mỗi câu có examId + passage)
   ├── toanQuestions.js           → 'toan'              (subjects/toan7.js, 102 câu / 6 đề)
@@ -24,18 +25,20 @@ questionBank.js (index)
   ├── congNgheQuestions.js       → 'cong_nghe'         (subjects/congnghe7.json: 40 TN + 4 Đ/S + 2 TL)
   └── gdDiaPhuongQuestions       → placeholder []
 
-getQuestionsForSubject(subjectId, part='all'|'mcq'|'essay'|'tf') → Question[]
-hasEssayQuestions(subjectId) → true nếu có tự luận
-hasTrueFalseQuestions(subjectId) → true nếu có câu đúng/sai
+getQuestionsForSubject(subjectId, part='all'|'mcq'|'essay'|'tf', term='all') → Question[]
+getTermsForSubject(subjectId) → { id, label, shortLabel, count, examGroupId }[]
+hasEssayQuestions(subjectId, term='all') → true nếu có tự luận trong kỳ
+hasTrueFalseQuestions(subjectId, term='all') → true nếu có câu đúng/sai trong kỳ
 
 App.jsx
-  └── selectedSubject state
+  └── selectedSubject + selectedTerm state (tự mặc định mở kỳ mới nhất khi môn có term)
       ├── null → <SubjectPicker onSelect={...} />
       └── subjectId
-          ├── tabs: "🔘 Phần Trắc nghiệm" | "⚖️ Đúng / Sai" | "✍️ Phần Tự luận" (nếu môn hỗ trợ)
-          ├── <Quiz subjectId part />
-          ├── mode 'exam': subjectId==='ngu_van' ? <NguVanExam/> : subjectId==='toan' ? <ToanExam/> : <Exam subjectId part />
-          └── <Review subjectId part />
+          ├── thanh chọn kỳ (nếu môn có term, VD: GDCD: Ôn tập giữa HK1 | Ôn tập cuối HK1)
+          ├── tabs: "🔘 Phần Trắc nghiệm (N)" | "⚖️ Đúng / Sai (N)" | "✍️ Phần Tự luận (N)" (ẩn khi đang chọn đề thi trọn vẹn)
+          ├── <Quiz subjectId part term termLabel />
+          ├── mode 'exam': NguVanExam | ToanExam | GdcdExam (nếu kỳ có đề chuẩn) | <Exam subjectId part term termLabel testId />
+          └── <Review subjectId part term termLabel />
 
 Quiz / Review / Exam:
   - Câu Đúng/Sai: render bằng <TrueFalseQuestion mode="..." />
@@ -82,18 +85,24 @@ data?.candidates?.[0]?.content?.parts?.[0]?.text
 
 ## Component Props
 
-### `<Quiz subjectId part />`
-- Đọc questions từ `getQuestionsForSubject(subjectId, part)`
-- Lọc theo `topic` (dropdown; Ngữ văn: topic = tên đề)
+### `<Quiz subjectId part term termLabel />`
+- Đọc questions từ `getQuestionsForSubject(subjectId, part, term)`
+- Nếu kỳ có ≥2 đề chuẩn (`examTitle`), hiện dropdown lọc theo đề trước khi lọc theo `topic`
+- Hiện badge `.tag.term` (kỳ ôn tập), `.tag.exam-paper` (số đề nếu có), `.tag.topic`
 - Lưu sai vào `wrongQ_${subjectId}`
 - Câu có `passage` → hiện bài đọc qua `SplitView`
 
-### `<Exam subjectId part examId? examTitle? durationMinutes? />`
-- Không `examId`: random 30 câu, timer 45 phút (đỏ <1', vàng <5')
-- Có `examId` (Ngữ văn): lọc đúng đề, giữ thứ tự, timer `durationMinutes`,
-  layout compact (topbar sticky + drawer danh sách câu, không sidebar)
-- Sau nộp: `saveSubmission()` + `saveWrongAnswers()` + `batchDiagnose()` (chỉ câu TN)
+### `<Exam subjectId part term? termLabel? testId? examId? examTitle? durationMinutes? />`
+- Không `examId`: random 30 câu trong đúng kỳ đang chọn, timer 45 phút (đỏ <1', vàng <5')
+- Có `examId` (Ngữ văn / Toán / GDCD Cuối HK1): lọc đúng đề, giữ thứ tự, timer `durationMinutes`,
+  layout compact (topbar sticky + drawer danh sách câu); hỗ trợ đủ cả 3 dạng câu hỏi (Trắc nghiệm, Đúng/Sai, Tự luận) và không lặp tiền tố `A.` nếu option đã có sẵn
+- Sau nộp: `saveSubmission()` (gửi kèm `testId: examId || testId`) + `saveWrongAnswers()` + `batchDiagnose()` (chỉ câu TN)
 - Tự luận tính đúng khi HS bấm "Tôi đã nắm được"
+
+### `<GdcdExam subjectId term termLabel />`
+- Hiển thị danh sách đề thi chuẩn của GDCD theo kỳ (`gdcdTestMeta.filter(m => m.isExamPaper && m.term === term)`)
+- Hiện badge số đề, tên đề (`Ôn tập cuối HK1 - Đề 01`, `Đề 02`...), số câu (`12 TN + 3 TL`), thời gian (45'), và phạm vi bài học
+- Click thẻ → render `<Exam examId=... examTitle=... durationMinutes=45 term=... termLabel=... testId=... />`
 
 ### `<NguVanExam subjectId />`
 - 6 thẻ chọn đề (tên, thời gian, số câu từ `nguVanTestMeta`)
@@ -116,10 +125,11 @@ data?.candidates?.[0]?.content?.parts?.[0]?.text
 - ≥768px: grid 2 cột, bài thơ sticky bên trái
 - <768px: bài thơ ở trên, nút Thu gọn/Mở rộng
 
-### `<Review subjectId part />`
-- Đọc `wrongQ_${subjectId}` từ localStorage
+### `<Review subjectId part term termLabel />`
+- Đọc `wrongQ_${subjectId}` từ localStorage, lọc hiển thị theo `part` và `term`
+- Hiện badge `.tag.term` và `.tag.exam-paper` trên mỗi câu sai
 - Trả lời đúng → xóa khỏi danh sách
-- Nút "Xóa tất cả" có confirm dialog
+- Nút "Xóa tất cả" có confirm dialog và chỉ xóa các câu đang hiển thị (không xóa nhầm câu sai của kỳ/phần khác)
 
 ### `<SubjectPicker onSelect={fn} />`
 - Hiển thị SUBJECTS array từ subjects.js
@@ -149,6 +159,8 @@ data?.candidates?.[0]?.content?.parts?.[0]?.text
 - `.score-circle.pass` / `.fail` — kết quả thi
 - `.palette-btn.answered` — câu trong palette đã trả lời
 - `.timer.warning` / `.danger` — đồng hồ đổi màu
+- `.term-banner` / `.term-bar` / `.term-pill(.active)` — thanh chọn kỳ ôn tập (`min-height: 48px`)
+- `.tag.term` / `.tag.exam-paper` — badge kỳ ôn tập & số đề thi
 
 ## Package.json dependencies (chính)
 ```json
