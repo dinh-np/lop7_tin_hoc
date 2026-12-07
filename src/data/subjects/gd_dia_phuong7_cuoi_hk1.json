@@ -1,0 +1,376 @@
+{
+  "test_id": "gd_dia_phuong_7_hk1_cuoiky",
+  "title": "Giáo dục địa phương 7 - Ôn tập cuối HK1",
+  "subject": "gd_dia_phuong",
+  "term": "HK1_CuoiKy",
+  "category": "Ôn tập cuối HK1",
+  "grade": 7,
+  "time_limit_minutes": 45,
+  "is_active": true,
+  "questions": [
+    {
+      "id": "gddp7_ck1_tn01",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Từ thế kỉ X đến thế kỉ XIII, vùng đất Nam Bộ (trong đó có TP.HCM ngày nay) chủ yếu do những cư dân bản địa nào sinh sống?",
+      "options": [
+        "A. Người Kinh, người Hoa, người Chăm",
+        "B. Người Mạ, Stiêng, Khmer...",
+        "C. Người Tày, Nùng, Thái",
+        "D. Người Gia Rai, Ê Đê, Ba Na"
+      ],
+      "answer": 1,
+      "explanation": "Từ thế kỉ X–XIII, cư dân bản địa gồm người Mạ, Stiêng, Khmer... lập làng xóm nhỏ, sống bằng nông nghiệp và đánh bắt thủy sản."
+    },
+    {
+      "id": "gddp7_ck1_tn02",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Đến thế kỉ XIV–XV, vùng đất TP.HCM cũ thuộc địa bàn quản lý của vương quốc/vùng nào và có vai trò gì?",
+      "options": [
+        "A. Thuộc Chân Lạp, trở thành nơi giao lưu buôn bán với thương nhân bên ngoài",
+        "B. Thuộc Đại Việt, trở thành kinh đô mới",
+        "C. Thuộc Chăm-pa, chuyên nghề khai thác lâm sản",
+        "D. Hoàn toàn hoang vu, chưa có hoạt động trao đổi hàng hóa"
+      ],
+      "answer": 0,
+      "explanation": "Thế kỉ XIV–XV, vùng đất này thuộc địa bàn quản lý của Chân Lạp, là nơi giao lưu buôn bán giữa cư dân bản địa và thương nhân bên ngoài."
+    },
+    {
+      "id": "gddp7_ck1_tn03",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Sự kiện quan trọng nào diễn ra vào thế kỉ XVI đã từng bước hình thành nên nền tảng của TP.HCM hiện nay?",
+      "options": [
+        "A. Người Pháp bắt đầu xây dựng thương cảng Sài Gòn",
+        "B. Xuất hiện người Việt đến sinh sống, khai khẩn đất đai và mở rộng giao lưu",
+        "C. Hình thành các khu công nghiệp dệt may đầu tiên",
+        "D. Mở rộng biên giới sang tận miền Trung"
+      ],
+      "answer": 1,
+      "explanation": "Thế kỉ XVI, sự giao lưu mở rộng và có sự xuất hiện của người Việt đến sinh sống, khai khẩn đất đai, đặt nền móng cho TP.HCM hiện nay."
+    },
+    {
+      "id": "gddp7_ck1_tn04",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Trong giai đoạn thế kỉ XIII–XV, vùng đất Bình Dương có đặc điểm gì nổi bật?",
+      "options": [
+        "A. Đã trở thành đô thị sầm uất nhất Nam Bộ",
+        "B. Gần như hoang vu, nhiều đất bỏ hoang; dân bản địa là tộc người Stiêng",
+        "C. Chủ yếu là người Việt gốc Hoa sinh sống",
+        "D. Là trung tâm đóng thuyền lớn nhất cả nước"
+      ],
+      "answer": 1,
+      "explanation": "Thế kỉ XIII Bình Dương gần như hoang vu với tộc người bản địa là Stiêng, và đến thế kỉ XV vẫn là vùng đất hoang hóa."
+    },
+    {
+      "id": "gddp7_ck1_tn05",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Từ thế kỉ X đến thế kỉ XVI, tình hình vùng đất Bà Rịa – Vũng Tàu như thế nào?",
+      "options": [
+        "A. Rừng rậm đã bị đốn hạ hoàn toàn để trồng lúa nước",
+        "B. Cộng đồng dân cư tiếp tục khai phá nhưng vẫn còn hoang vu, rừng rậm che phủ, ngập mặn, sình lầy",
+        "C. Đã hình thành mạng lưới đường sắt ven biển",
+        "D. Không có bất kỳ cư dân nào sinh sống"
+      ],
+      "answer": 1,
+      "explanation": "Dù cộng đồng dân cư tiếp tục khai phá để sinh sống, Bà Rịa – Vũng Tàu giai đoạn X–XVI vẫn còn hoang vu, nhiều rừng rậm, ngập mặn và sình lầy."
+    },
+    {
+      "id": "gddp7_ck1_tn06",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Về vị trí địa lí, TP.HCM nằm ở hạ lưu và tiếp giáp với hai con sông nào?",
+      "options": [
+        "A. Sông Tiền và sông Hậu",
+        "B. Hạ lưu sông Đồng Nai và giáp sông Sài Gòn",
+        "C. Sông Hồng và sông Đà",
+        "D. Sông Hương và sông Thu Bồn"
+      ],
+      "answer": 1,
+      "explanation": "TP.HCM nằm ở hạ lưu sông Đồng Nai, tiếp giáp sông Sài Gòn với hệ thống kênh rạch chằng chịt, thuận lợi cho giao thông đường thủy và nông nghiệp."
+    },
+    {
+      "id": "gddp7_ck1_tn07",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Vị trí của TP.HCM đóng vai trò cầu nối giao thương như thế nào?",
+      "options": [
+        "A. Nối liền miền Bắc với miền Trung",
+        "B. Cửa ngõ nối liền miền Đông với miền Tây Nam Bộ, đồng thời thông thương với Biển Đông",
+        "C. Chỉ kết nối nội bộ vùng núi Tây Nguyên",
+        "D. Nằm sâu trong đất liền, tách biệt với biển"
+      ],
+      "answer": 1,
+      "explanation": "TP.HCM là cửa ngõ nối liền miền Đông với miền Tây Nam Bộ và thông thương với Biển Đông, trở thành điểm trung chuyển quan trọng."
+    },
+    {
+      "id": "gddp7_ck1_tn08",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Sau khi sáp nhập Bình Dương, TP.HCM và Bà Rịa – Vũng Tàu, vùng đất TP.HCM mở rộng tiếp giáp với những tỉnh và vùng biển nào?",
+      "options": [
+        "A. Đồng Nai, Đồng Tháp, Lâm Đồng, Tây Ninh và Biển Đông",
+        "B. An Giang, Cần Thơ, Cà Mau và Biển Đông",
+        "C. Bình Thuận, Khánh Hòa, Đắk Lắk và Biển Đông",
+        "D. Long An, Tiền Giang, Bến Tre và Biển Đông"
+      ],
+      "answer": 0,
+      "explanation": "Sau sáp nhập, TP.HCM mở rộng tiếp giáp với 4 tỉnh là Đồng Nai, Đồng Tháp, Lâm Đồng, Tây Ninh và Biển Đông."
+    },
+    {
+      "id": "gddp7_ck1_tn09",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Từ thế kỉ X đến XVI, hoạt động sản xuất nông nghiệp chủ yếu của cư dân gồm những gì?",
+      "options": [
+        "A. Trồng cà phê, cao su và tiêu xuất khẩu",
+        "B. Trồng lúa nước, hoa màu, cây ăn trái và khai thác nguồn lợi sông ngòi",
+        "C. Chỉ săn bắt thú rừng",
+        "D. Nuôi trồng thủy sản công nghệ cao"
+      ],
+      "answer": 1,
+      "explanation": "Giai đoạn X–XVI, nông nghiệp giữ vai trò chủ đạo với các hoạt động trồng lúa nước, hoa màu, cây ăn trái và khai thác nguồn lợi sông ngòi."
+    },
+    {
+      "id": "gddp7_ck1_tn10",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Sau sáp nhập năm 2025, nông nghiệp của TP.HCM mở rộng phát triển theo hướng nào?",
+      "options": [
+        "A. Thu hẹp toàn bộ đất nông nghiệp để làm nhà ở",
+        "B. Mở rộng vùng chuyên canh cùng Bình Dương, Bà Rịa – Vũng Tàu; phát triển nông nghiệp đô thị và công nghệ cao",
+        "C. Quay lại hình thức du canh du cư",
+        "D. Chỉ tập trung đánh bắt xa bờ"
+      ],
+      "answer": 1,
+      "explanation": "Sau sáp nhập 2025, TP.HCM mở rộng các vùng chuyên canh nông nghiệp cùng Bình Dương, Bà Rịa – Vũng Tàu và phát triển nông nghiệp đô thị, công nghệ cao."
+    },
+    {
+      "id": "gddp7_ck1_tn11",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Các nghề thủ công nghiệp chính của cư dân giai đoạn thế kỉ X–XVI là gì?",
+      "options": [
+        "A. Chế tạo máy móc và luyện kim hiện đại",
+        "B. Nghề gốm, rèn, dệt và làm đồ trang sức",
+        "C. Sản xuất linh kiện điện tử",
+        "D. Chế biến thủy tinh công nghiệp"
+      ],
+      "answer": 1,
+      "explanation": "Thủ công nghiệp thế kỉ X–XVI gồm nghề gốm, rèn, dệt, làm đồ trang sức gắn với đời sống hằng ngày của cư dân."
+    },
+    {
+      "id": "gddp7_ck1_tn12",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Trong chuỗi liên kết kinh tế vùng sau sáp nhập 2025, thế mạnh nổi bật của Bình Dương, Bà Rịa – Vũng Tàu và TP.HCM lần lượt là gì?",
+      "options": [
+        "A. Bình Dương (gốm, sơn mài, nông sản) – Bà Rịa – Vũng Tàu (hải sản, đóng thuyền) – TP.HCM (thương cảng)",
+        "B. Bình Dương (đóng thuyền) – Bà Rịa – Vũng Tàu (sơn mài) – TP.HCM (trồng cao su)",
+        "C. Bình Dương (thương cảng) – Bà Rịa – Vũng Tàu (nông sản) – TP.HCM (nghề rèn)",
+        "D. Cả ba vùng đều chỉ làm nghề gốm"
+      ],
+      "answer": 0,
+      "explanation": "Bình Dương có thế mạnh gốm, sơn mài, nông sản; Bà Rịa – Vũng Tàu mạnh về hải sản, đóng thuyền; TP.HCM giữ vai trò thương cảng."
+    },
+    {
+      "id": "gddp7_ck1_tn13",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Hoạt động thương nghiệp chủ yếu trong giai đoạn thế kỉ X–XVI diễn ra qua hình thức nào?",
+      "options": [
+        "A. Siêu thị và sàn thương mại điện tử",
+        "B. Giao thương đường thủy, chợ và các bến cảng nhỏ",
+        "C. Hệ thống đường cao tốc xuyên vùng",
+        "D. Giao dịch ngân hàng quốc tế"
+      ],
+      "answer": 1,
+      "explanation": "Thương nghiệp thế kỉ X–XVI chủ yếu là giao thương đường thủy, chợ, bến cảng nhỏ buôn bán với các vùng lân cận."
+    },
+    {
+      "id": "gddp7_ck1_tn14",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Tín ngưỡng và lễ hội truyền thống của cư dân vùng đất này trong thế kỉ X–XVI gồm những nét tiêu biểu nào?",
+      "options": [
+        "A. Thờ thần tự nhiên (núi, sông, biển), thờ Thành Hoàng, tín ngưỡng phồn thực; lễ hội cầu mưa, cầu mùa, Nghinh Ông",
+        "B. Chỉ tổ chức các lễ hội thể thao hiện đại",
+        "C. Không có tín ngưỡng dân gian",
+        "D. Chỉ thờ các vị thần phương Tây"
+      ],
+      "answer": 0,
+      "explanation": "Cư dân thờ thần tự nhiên, Thành Hoàng, tín ngưỡng phồn thực và tổ chức lễ hội cầu mưa, cầu mùa, Nghinh Ông gắn với sản xuất và đoàn kết cộng đồng."
+    },
+    {
+      "id": "gddp7_ck1_tn15",
+      "type": "multiple_choice",
+      "topic": "Lịch sử TP.HCM từ thế kỉ X đến thế kỉ XVI",
+      "question": "Đời sống tôn giáo và lễ hội của TP.HCM mở rộng hiện nay có đặc điểm gì?",
+      "options": [
+        "A. Chỉ duy nhất một tôn giáo được phép hoạt động",
+        "B. Đa dạng tôn giáo (Phật giáo, Thiên Chúa giáo, Cao Đài, Hòa Hảo...) cùng tín ngưỡng dân gian và các lễ hội truyền thống, du lịch hiện đại",
+        "C. Đã xóa bỏ hoàn toàn các lễ hội truyền thống như Lái Thiêu, Nghinh Ông",
+        "D. Không có sự giao lưu văn hóa – xã hội"
+      ],
+      "answer": 1,
+      "explanation": "Vùng đất có sự đa dạng tôn giáo (Phật giáo, Thiên Chúa giáo, Cao Đài, Hòa Hảo...) cùng các lễ hội truyền thống (Lái Thiêu, Nghinh Ông) và lễ hội văn hóa – du lịch hiện đại."
+    },
+    {
+      "id": "gddp7_ck1_tn16",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Di tích khảo cổ Cù lao Rùa (Tân Uyên, Bình Dương) do ai phát hiện?",
+      "options": [
+        "A. Nhà khảo cổ người Pháp E.Cartailhac",
+        "B. Nhà thám hiểm người Anh James Cook",
+        "C. Nhà sử học người Việt Ngô Sĩ Liên",
+        "D. Nhà địa lí người Bồ Đào Nha"
+      ],
+      "answer": 0,
+      "explanation": "Di tích khảo cổ Cù lao Rùa được phát hiện bởi nhà khảo cổ người Pháp E.Cartailhac."
+    },
+    {
+      "id": "gddp7_ck1_tn17",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Di tích khảo cổ Cù lao Rùa được xếp hạng di tích khảo cổ cấp Quốc gia vào năm nào?",
+      "options": [
+        "A. Năm 1999",
+        "B. Năm 2005",
+        "C. Năm 2009",
+        "D. Năm 2019"
+      ],
+      "answer": 2,
+      "explanation": "Di tích Cù lao Rùa được xếp hạng di tích khảo cổ cấp Quốc gia năm 2009."
+    },
+    {
+      "id": "gddp7_ck1_tn18",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Tổng chiều dài và cấu trúc tầng của Địa đạo Củ Chi (TP.HCM) là bao nhiêu?",
+      "options": [
+        "A. Dài khoảng 50 km, chia 2 tầng",
+        "B. Dài khoảng 250 km, chia 3 tầng sâu khác nhau",
+        "C. Dài khoảng 500 km, chỉ có 1 tầng",
+        "D. Dài khoảng 100 km, chia 5 tầng"
+      ],
+      "answer": 1,
+      "explanation": "Toàn bộ Địa đạo Củ Chi có tổng chiều dài khoảng 250 km, chia thành 3 tầng sâu khác nhau."
+    },
+    {
+      "id": "gddp7_ck1_tn19",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Địa đạo Củ Chi được xây dựng trong giai đoạn nào và do quân dân hai xã nào thực hiện?",
+      "options": [
+        "A. Kháng chiến chống Pháp (1946–1948), do quân và dân xã Tân Phú Trung và xã Phước Vĩnh An thực hiện",
+        "B. Kháng chiến chống Pháp (1954–1960), do quân dân Bình Dương thực hiện",
+        "C. Thời kì Chân Lạp (thế kỉ XIV), do thương nhân nước ngoài xây dựng",
+        "D. Giai đoạn 1975–1980, để phục vụ du lịch"
+      ],
+      "answer": 0,
+      "explanation": "Địa đạo là căn cứ chiến lược trong kháng chiến chống Pháp (1946–1948), do quân và dân xã Tân Phú Trung và xã Phước Vĩnh An cùng thực hiện."
+    },
+    {
+      "id": "gddp7_ck1_tn20",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Địa đạo Củ Chi hiện nay giữ những danh hiệu quốc tế và khu vực nào?",
+      "options": [
+        "A. Kỳ quan thiên nhiên thế giới mới",
+        "B. Top 6 công trình nhân tạo nổi tiếng trên thế giới và top 7 điểm đến kỳ lạ nhất Đông Nam Á",
+        "C. Top 10 cảng biển lớn nhất châu Á",
+        "D. Di sản văn hóa phi vật thể của nhân loại"
+      ],
+      "answer": 1,
+      "explanation": "Khu di tích Địa đạo Củ Chi thuộc top 6 công trình nhân tạo nổi tiếng thế giới và top 7 điểm đến kỳ lạ nhất Đông Nam Á."
+    },
+    {
+      "id": "gddp7_ck1_tn21",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Nhà tù Côn Đảo (Bà Rịa – Vũng Tàu) được thành lập vào năm nào, do ai lập ra và có biệt danh là gì?",
+      "options": [
+        "A. Năm 1862, do người Pháp thành lập, mệnh danh là \"Địa ngục trần gian\"",
+        "B. Năm 1945, do người Nhật thành lập, mệnh danh là \"Đảo ngọc\"",
+        "C. Năm 1954, do người Mỹ thành lập, mệnh danh là \"Pháo đài thép\"",
+        "D. Năm 1802, do triều Nguyễn thành lập, mệnh danh là \"Cửa biển\""
+      ],
+      "answer": 0,
+      "explanation": "Nhà tù Côn Đảo do người Pháp thành lập năm 1862, được mệnh danh là \"Địa ngục trần gian\"."
+    },
+    {
+      "id": "gddp7_ck1_tn22",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Những cái tên nào sau đây thuộc hệ thống các trại giam kiên cố tại Nhà tù Côn Đảo?",
+      "options": [
+        "A. Trại Phú Hải, Trại Bác Ái, Trại Phú Sơn",
+        "B. Trại Tân Phú Trung, Trại Phước Vĩnh An",
+        "C. Trại Cù lao Rùa, Trại Thắng Tam",
+        "D. Trại Lái Thiêu, Trại Cần Giờ"
+      ],
+      "answer": 0,
+      "explanation": "Hệ thống Nhà tù Côn Đảo gồm các trại giam kiên cố như Trại Phú Hải, Trại Bác Ái, Trại Phú Sơn..."
+    },
+    {
+      "id": "gddp7_ck1_tn23",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Di sản văn hóa phi vật thể Đờn ca tài tử Nam Bộ có nguồn gốc từ đâu và gắn bó với cộng đồng nào?",
+      "options": [
+        "A. Bắt nguồn từ văn hóa miền Bắc, chỉ biểu diễn trong cung đình",
+        "B. Bắt nguồn từ truyền thống văn hóa đa dạng của miền Trung và miền Nam, được cư dân vùng miệt vườn sông nước Nam Bộ đón nhận và sáng tạo",
+        "C. Du nhập từ phương Tây vào thế kỉ XX",
+        "D. Chỉ dành riêng cho ngư dân vùng biển Vũng Tàu"
+      ],
+      "answer": 1,
+      "explanation": "Đờn ca tài tử bắt nguồn từ truyền thống văn hóa đa dạng của miền Trung và miền Nam, được cộng đồng vùng miệt vườn, sông nước Nam Bộ thực hành và sáng tạo."
+    },
+    {
+      "id": "gddp7_ck1_tn24",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Lễ hội Nghinh Ông Đình Thắng Tam (Vũng Tàu) được tổ chức vào thời gian nào hằng năm?",
+      "options": [
+        "A. Từ mùng 1 đến mùng 3 tháng Giêng âm lịch",
+        "B. Từ 15/8 đến 18/8 âm lịch hằng năm",
+        "C. Ngày 10/3 âm lịch hằng năm",
+        "D. Ngày 2/9 dương lịch hằng năm"
+      ],
+      "answer": 1,
+      "explanation": "Lễ hội Nghinh Ông Đình Thắng Tam là lễ hội lâu đời rất quan trọng với ngư dân Vũng Tàu, diễn ra từ 15/8 đến 18/8 âm lịch hằng năm."
+    },
+    {
+      "id": "gddp7_ck1_tn25",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Nghệ thuật Lân Sư Rồng tại TP.HCM là nét văn hóa đặc trưng của cộng đồng nào và hiện đạt danh hiệu gì?",
+      "options": [
+        "A. Của cộng đồng người Việt gốc Hoa tại TP.HCM, đã được đưa vào Danh mục Di sản văn hóa phi vật thể quốc gia",
+        "B. Của người Khmer vùng biên giới, chưa được công nhận di sản",
+        "C. Của người Pháp để lại từ thế kỉ XIX",
+        "D. Chỉ biểu diễn trong các bảo tàng lịch sử"
+      ],
+      "answer": 0,
+      "explanation": "Nghệ thuật Lân Sư Rồng là hình thức trình diễn đặc trưng của người Việt gốc Hoa tại TP.HCM (thường diễn dịp Tết, lễ hội) và đã được đưa vào Danh mục Di sản văn hóa phi vật thể quốc gia."
+    },
+    {
+      "id": "gddp7_ck1_tn26",
+      "type": "multiple_choice",
+      "topic": "Bảo tồn di sản văn hóa của TP.HCM",
+      "question": "Để tăng cường bảo tồn và phát huy giá trị các di sản văn hóa, cần tập trung vào hai nhóm giải pháp chính nào?",
+      "options": [
+        "A. Đóng cửa hoàn toàn các di tích và cấm khách tham quan",
+        "B. Tuyên truyền, giáo dục ý thức bảo tồn di sản (nâng cao nhận thức, trách nhiệm) và đầu tư cho cơ sở vật chất (nghiên cứu, khảo sát về di sản...)",
+        "C. Thay thế toàn bộ di tích cũ bằng công trình mới hiện đại",
+        "D. Chỉ giao cho học sinh tự quản lý di tích"
+      ],
+      "answer": 1,
+      "explanation": "Hai nhóm giải pháp trọng tâm là tuyên truyền, giáo dục ý thức trách nhiệm bảo vệ di sản cho cá nhân, cộng đồng và đầu tư cơ sở vật chất cho nghiên cứu, khảo sát di sản."
+    }
+  ]
+}

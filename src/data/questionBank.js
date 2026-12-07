@@ -25,7 +25,8 @@ export const tiengAnhQuestions = Array.from({ length: 114 }, (_, i) => ({
 // gdcdQuestions — imported above from ./gdcdQuestions.js
 import { congNgheQuestions } from './congNgheQuestions';
 export { congNgheQuestions };
-export const gdDiaPhuongQuestions = [];
+import { gdDiaPhuongQuestions } from './gdDiaPhuongQuestions';
+export { gdDiaPhuongQuestions };
 
 // Map subject id => question array
 export const questionsBySubject = {

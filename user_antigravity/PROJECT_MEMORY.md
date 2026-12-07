@@ -20,6 +20,7 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 **Cập nhật 2026-12-07**:
 - Thay thế dữ liệu Giữa HK1 cũ (`ls_dl7.json`) của môn **Lịch sử & Địa lí 7** bằng bộ đề cương **Ôn tập cuối HK1 (2026–2027)** tại `src/data/subjects/ls_dl7_cuoi_hk1.json` (**49 câu**: 44 TN [22 LS + 22 ĐL] + 1 Đúng/Sai + 4 Tự luận, đối chiếu chuẩn SGK KNTT).
 - Chuẩn hóa `lichSuDiaLiQuestions.js` theo mẫu phân loại kỳ `terms.js` (`HK1_CuoiKy` / `"Ôn tập cuối HK1"`), loại bỏ nhánh sync doc cũ `ls_dl_7_gki` trong `questionBank.js` để tránh Firestore ghi đè dữ liệu mới.
+- Nạp trọn bộ **26 câu trắc nghiệm** môn **Giáo dục địa phương 7 – Ôn tập cuối HK1** (`gd_dia_phuong7_cuoi_hk1.json` + loader `gdDiaPhuongQuestions.js`, 2 chuyên đề: *Lịch sử TP.HCM X–XVI* [15 câu] và *Bảo tồn di sản văn hóa TP.HCM* [11 câu], ID `gddp7_ck1_tn01..26`) → hoàn thiện **10/10 môn sẵn sàng**.
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
@@ -57,7 +58,8 @@ src/
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 câu tự luận, 6 đề)
 │   ├── toanQuestions.js           ← từ subjects/toan7.js (102 câu, 6 đề)
 │   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 câu: 40 TN + 4 Đ/S + 2 TL)
-│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7_cuoi_hk1, nguvan7, toan7, congnghe7)
+│   ├── gdDiaPhuongQuestions.js    ← từ subjects/gd_dia_phuong7_cuoi_hk1.json (26 câu Cuối HK1)
+│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, toan7, congnghe7)
 ├── lib/
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
 │   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
@@ -88,7 +90,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | toan | Toán | 📐 | 102 câu (72 TN + 30 TL) / 6 đề |
 | tieng_anh | Tiếng Anh | 🇬🇧 | 114 câu (tải từ Firestore) |
 | cong_nghe | Công nghệ | ⚙️ | 46 câu (40 TN + 4 Đ/S + 2 TL) |
-| gd_dia_phuong | GD địa phương | 🏠 | 0 |
+| gd_dia_phuong | GD địa phương | 🏠 | 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |
 
 ## Cấu trúc câu hỏi chuẩn
 ```js
