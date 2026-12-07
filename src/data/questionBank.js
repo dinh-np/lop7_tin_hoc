@@ -88,17 +88,8 @@ export const syncSubjectData = async (subjectId) => {
       return true;
     }
   }
-  if (subjectId === 'lich_su_dia_li') {
-    const questionsFromDb = await fetchSubjectDataFromFirestore('ls_dl_7_gki');
-    if (questionsFromDb && Array.isArray(questionsFromDb) && questionsFromDb.length > 0) {
-      // THAY THẾ HOÀN TOÀN MẢNG TRONG BỘ NHỚ
-      questionsBySubject[subjectId] = questionsFromDb.map((q) => ({
-        ...q,
-        subject: subjectId,
-      }));
-      return true;
-    }
-  }
+  // Lịch sử & Địa lí 7 hiện dùng bộ đề cương Cuối HK1 tại src/data/subjects/ls_dl7_cuoi_hk1.json
+  // Không tải doc cũ 'ls_dl_7_gki' từ Firestore để tránh ghi đè mất dữ liệu Ôn tập cuối HK1.
   if (subjectId === 'cong_nghe') {
     const questionsFromDb = await fetchSubjectDataFromFirestore('congnghe_7_hk1');
     if (questionsFromDb && questionsFromDb.multiple_choice) {

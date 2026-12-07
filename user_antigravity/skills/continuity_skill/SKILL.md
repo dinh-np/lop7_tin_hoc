@@ -36,13 +36,14 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 | Deploy | `git push` lên `main` → Vercel tự deploy |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 06/12/2026)
+## Những gì đã hoàn thành (tính đến 07/12/2026)
 - [x] Tái cấu trúc app thành cổng đa môn (10 môn + PET B1)
 - [x] SubjectPicker, Quiz, Exam, Review — hỗ trợ `subjectId` (+ `part` mcq/essay/tf + `term` theo kỳ học)
 - [x] Migrate Supabase → Firebase Firestore (Offline-First)
 - [x] Gemini AI integration (post-exam analysis, chỉ câu TN)
 - [x] Dữ liệu hoàn thiện 9/10 môn:
-  - Tin học (70), PET B1 (20), KHTN (64), LS&ĐL (55), Ngữ văn (53 câu / 6 đề)
+  - Tin học (70), PET B1 (20), KHTN (64), Ngữ văn (53 câu / 6 đề)
+  - Lịch sử & Địa lí (49 câu *Ôn tập cuối HK1*: 44 TN + 1 Đ/S + 4 TL tại `ls_dl7_cuoi_hk1.json`)
   - GDCD (76 câu: 46 câu *Ôn tập giữa HK1* + 30 câu *Ôn tập cuối HK1* gồm Đề 01 & Đề 02 qua `GdcdExam`)
   - Toán (102 câu: 72 TN + 30 TL / 6 đề thi qua `ToanExam`)
   - Tiếng Anh (114 câu tải qua Firestore SDK `tienganh7_gki`)

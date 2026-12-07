@@ -17,6 +17,9 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Chuẩn hóa 46 câu GDCD cũ (`gdcd7.json`) về kỳ `HK1_GiuaKy` (*Ôn tập giữa HK1*), giữ nguyên 100% nội dung và ID cũ (`gdcd7_tn01..40`, `gdcd7_tl01..06`).
 - Nạp **Đề 01** và **Đề 02** môn GDCD 7 kỳ **Ôn tập cuối HK1** (Bài 4: Giữ chữ tín, Bài 5: Bảo tồn di sản văn hóa, Bài 6: Ứng phó với tâm lí căng thẳng) tại `src/data/subjects/gdcd7_cuoi_hk1.json` (mỗi đề 12 TN + 3 TL, 45 phút → 30 câu Cuối HK1, tổng GDCD = 76 câu).
 - Tạo `GdcdExam.jsx` (chọn đề thi thử theo kỳ), nâng cấp chế độ thi theo đề (`Exam.jsx` nhánh `examId`) hỗ trợ đầy đủ Trắc nghiệm + Đúng/Sai + Tự luận; bổ sung bộ lọc theo đề trong `Quiz.jsx` và cơ chế `clearAll` theo phạm vi kỳ/phần đang xem trong `Review.jsx`. Commit `d7dab32` đã push lên `main`.
+**Cập nhật 2026-12-07**:
+- Thay thế dữ liệu Giữa HK1 cũ (`ls_dl7.json`) của môn **Lịch sử & Địa lí 7** bằng bộ đề cương **Ôn tập cuối HK1 (2026–2027)** tại `src/data/subjects/ls_dl7_cuoi_hk1.json` (**49 câu**: 44 TN [22 LS + 22 ĐL] + 1 Đúng/Sai + 4 Tự luận, đối chiếu chuẩn SGK KNTT).
+- Chuẩn hóa `lichSuDiaLiQuestions.js` theo mẫu phân loại kỳ `terms.js` (`HK1_CuoiKy` / `"Ôn tập cuối HK1"`), loại bỏ nhánh sync doc cũ `ls_dl_7_gki` trong `questionBank.js` để tránh Firestore ghi đè dữ liệu mới.
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
@@ -49,12 +52,12 @@ src/
 │   ├── tinHocQuestions.js    ← 70 câu
 │   ├── petB1Questions.js     ← 20 câu mẫu
 │   ├── khoaHocTuNhienQuestions.js ← từ subjects/khtn7.json (64 câu)
-│   ├── lichSuDiaLiQuestions.js    ← từ subjects/ls_dl7.json (55 câu)
+│   ├── lichSuDiaLiQuestions.js    ← từ subjects/ls_dl7_cuoi_hk1.json (49 câu Cuối HK1: 44 TN + 1 Đ/S + 4 TL)
 │   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (30 Cuối HK1 / 2 đề) = 76 câu
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 câu tự luận, 6 đề)
 │   ├── toanQuestions.js           ← từ subjects/toan7.js (102 câu, 6 đề)
 │   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 câu: 40 TN + 4 Đ/S + 2 TL)
-│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7, nguvan7, toan7, congnghe7)
+│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7_cuoi_hk1, nguvan7, toan7, congnghe7)
 ├── lib/
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
 │   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
@@ -79,7 +82,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | tin_hoc | Tin học | 💻 | 70 câu |
 | pet_b1 | PET B1 English | 🎓 | 20 câu mẫu |
 | khoa_hoc_tu_nhien | KHTN | 🔬 | 64 câu |
-| lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 55 câu (50 TN + 5 TL) |
+| lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | gdcd | GDCD | 🏛️ | 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
 | ngu_van | Ngữ văn | 📖 | 53 câu tự luận / 6 đề giữa kì I |
 | toan | Toán | 📐 | 102 câu (72 TN + 30 TL) / 6 đề |

@@ -1,0 +1,814 @@
+{
+  "test_id": "ls_dl_7_hk1_cuoiky",
+  "title": "Lịch sử và Địa lí 7 - Ôn tập cuối HK1",
+  "subject": "lich_su_dia_li",
+  "term": "HK1_CuoiKy",
+  "category": "Ôn tập cuối HK1",
+  "grade": 7,
+  "time_limit_minutes": 45,
+  "is_active": true,
+  "questions": [
+    {
+      "id": "lsdl7_ck1_ls_tn01",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 5: Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX",
+      "question": "Trong lịch sử trung đại Ấn Độ, vương triều nào được xem là giai đoạn thống nhất và thịnh vượng nhất?",
+      "options": [
+        "A. Vương triều Mô-gôn.",
+        "B. Vương triều Hồi giáo Đê-li.",
+        "C. Vương triều Gup-ta.",
+        "D. Vương triều Mác-sa."
+      ],
+      "answer": 2,
+      "explanation": "Trang 30 SGK Lịch sử và Địa lí 7 (KNTT, Bài 5): Đầu thế kỉ IV, San-đra Gúp-ta I lên ngôi, thống nhất đất nước, lập ra Vương triều Gúp-ta. Đời sống người dân ổn định, sung túc hơn tất cả các thời trước đó, được gọi là thời hoàng kim."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn02",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 5: Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX",
+      "question": "Lịch sử của Ấn Độ thời phong kiến chịu tác động bởi",
+      "options": [
+        "A. sự màu mỡ của sông Hằng và sông Ấn.",
+        "B. sự khắc nghiệt của điều kiện tự nhiên.",
+        "C. sự xâm lược từ bên ngoài.",
+        "D. sự đa dạng về điều kiện tự nhiên."
+      ],
+      "answer": 3,
+      "explanation": "Trang 30 SGK (Bài 5): Ấn Độ có đồng bằng Ấn – Hằng, cao nguyên Đê-can rộng lớn, khí hậu rất đa dạng; đó là những điều kiện tự nhiên nổi bật tác động trực tiếp tới sự phát triển kinh tế và lịch sử của Ấn Độ thời phong kiến."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn03",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 5: Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX",
+      "question": "Vương triều Hồi giáo đầu tiên ở Ấn Độ do",
+      "options": [
+        "A. người Hồi giáo gốc Ấn Độ đã lập nên.",
+        "B. người Hồi giáo gốc Thổ Nhĩ Kỳ lập nên.",
+        "C. người Hồi giáo gốc Mông Cổ lập nên.",
+        "D. người Hồi giáo gốc phương Tây lập nên."
+      ],
+      "answer": 1,
+      "explanation": "Trang 30 SGK (Bài 5): Từ cuối thế kỉ XII, người Hồi giáo gốc Thổ Nhĩ Kỳ đã xâm nhập, chiếm miền Bắc Ấn Độ và lập nên Vương triều Hồi giáo Đê-li (năm 1206)."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn04",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 5: Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX",
+      "question": "Vương triều Hồi giáo Mô-gôn là vương triều của",
+      "options": [
+        "A. người Hồi giáo gốc Mông Cổ.",
+        "B. người Hồi giáo gốc Thổ Nhĩ Kỳ.",
+        "C. người Ấn Độ bản địa theo đạo Hồi.",
+        "D. người Hồi giáo gốc Lưỡng Hà."
+      ],
+      "answer": 0,
+      "explanation": "Trang 31 SGK (Bài 5): Đầu thế kỉ XVI, người Hồi giáo tự nhận là dòng dõi Mông Cổ ở Ấn Độ đã lật đổ Vương triều Đê-li, lập ra Vương triều Mô-gôn."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn05",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 5: Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX",
+      "question": "(TH) Điều nào chứng tỏ trình độ phát triển cao của nghề luyện kim dưới vương triều Gup-ta?",
+      "options": [
+        "A. Đúc được cột sắt không rỉ, tượng phật bằng đồng cao 2m",
+        "B. Đúc được cột sắt, đúc tượng phật bằng sắt cao 2m",
+        "C. Nghề khai mỏ phát triển, khai thác sắt, đồng, vàng",
+        "D. Đúc một cột sắt cao 7,25m nặng 6500 kg"
+      ],
+      "answer": 0,
+      "explanation": "Trang 30 SGK (Bài 5, Hình 2): Dưới thời Gúp-ta, nghề luyện kim phát triển rất cao, tiêu biểu là việc đúc được cột sắt không gỉ (thế kỉ V, thực tế cao khoảng 7,25m nặng hơn 6 tấn) và tượng Phật bằng đồng cao 2m — phương án A khớp đúng thuật ngữ và đầy đủ dẫn chứng trong SGK."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn06",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 5: Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX",
+      "question": "Sự giống nhau giữa vương quốc Hồi giáo Đê-li và vương quốc Mô-gôn là gì?",
+      "options": [
+        "A. Cùng theo đạo Phật.",
+        "B. Cùng theo đạo Hồi.",
+        "C. Đều là vương triều của người nước ngoài.",
+        "D. Đều là dân cư nguồn gốc từ Thổ Nhĩ Kì."
+      ],
+      "answer": 1,
+      "explanation": "Trang 30–31 SGK (Bài 5): Vương triều Hồi giáo Đê-li và Vương triều Mô-gôn đều do người theo đạo Hồi lập nên và lấy đạo Hồi làm nền tảng tôn giáo của vương triều."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn07",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Đầu thế kỉ XV, vương quốc phát triển thịnh vượng ở Đông Nam Á là?",
+      "options": [
+        "A. Ma-lắc-ca.",
+        "B. Pa-gan.",
+        "C. Su-khô-thay.",
+        "D. Mô-giô-pa-hit."
+      ],
+      "answer": 0,
+      "explanation": "Trang 36–37 SGK (Bài 6): Đầu thế kỉ XV, Vương quốc Ma-lắc-ca được thành lập và ngày càng hưng thịnh, trở thành trung tâm buôn bán sầm uất bậc nhất khu vực nối liền Trung Quốc, Ấn Độ, Tây Á và châu Âu."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn08",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Vương quốc Su-khô-thay là tiền thân của quốc gia nào hiện nay?",
+      "options": [
+        "A. Ma-lai-xi-a.",
+        "B. Thái Lan.",
+        "C. Mi-an-ma.",
+        "D. In-đô-nê-xi-a."
+      ],
+      "answer": 1,
+      "explanation": "Trang 36 SGK (Bài 6): Người Thái lập ra các vương quốc Su-khô-thay và A-út-thay-a; sau đó A-út-thay-a chinh phục Su-khô-thay, thành lập quốc gia thống nhất — tiền thân của Thái Lan ngày nay."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn09",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI, lịch sử khu vực Đông Nam Á có đặc điểm nổi bật, đó là",
+      "options": [
+        "A. thời kì hình thành các vương quốc cổ.",
+        "B. thời kì bị thực dân phương Tây xâm chiếm.",
+        "C. thời kì phát triển của chế độ phong kiến.",
+        "D. thời kì chế độ phong kiến bắt đầu bị suy thoái."
+      ],
+      "answer": 2,
+      "explanation": "Trang 34–35 SGK (Chương 3, Bài 6): Từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI là thời kì các vương quốc phong kiến Đông Nam Á tiếp tục hoàn thiện và phát triển thịnh đạt về kinh tế, chính trị và văn hóa."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn10",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Vương quốc Pa-gan là tiền thân của quốc gia nào hiện nay?",
+      "options": [
+        "A. Cam-pu-chia.",
+        "B. Lào.",
+        "C. Phi-lip-pin.",
+        "D. Mi-an-ma."
+      ],
+      "answer": 3,
+      "explanation": "Trang 35 SGK (Bài 6): Trên lưu vực sông I-ra-oa-đi, Vương quốc Pa-gan mạnh lên và thống nhất lãnh thổ, mở đầu cho quá trình hình thành, phát triển của Vương quốc Mi-an-ma."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn11",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Vương quốc Lạn Xạng (Lào) được thống nhất và thành lập vào thời gian nào?",
+      "options": [
+        "A. Giữa thế kỉ X.",
+        "B. Giữa thế kỉ XIV.",
+        "C. Nửa đầu thế kỉ XVI.",
+        "D. Giữa thế kỉ XII."
+      ],
+      "answer": 1,
+      "explanation": "Trang 39–40 SGK (Bài 7): Năm 1353 (giữa thế kỉ XIV), tộc trưởng Pha Ngừm tập hợp và thống nhất các mường Lào, lên ngôi vua, đặt tên nước là Lan Xang (Lạn Xạng)."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn12",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Vương quốc Chăm-pa được thành lập tại vùng nào của Đông Nam Á?",
+      "options": [
+        "A. Hạ lưu sông Mê Công.",
+        "B. Trung Bộ Việt Nam.",
+        "C. Hạ lưu sông Mê Nam.",
+        "D. Các đảo của In-đô-nê-xi-a."
+      ],
+      "answer": 1,
+      "explanation": "Trang 36 (Hình 2) & Trang 89 SGK: Vương quốc Chăm-pa hình thành và phát triển ở khu vực miền Trung (Trung Bộ Việt Nam ngày nay)."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn13",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Vương quốc Phù Nam được thành lập tại vùng nào của Đông Nam Á?",
+      "options": [
+        "A. Trung Bộ Việt Nam.",
+        "B. Hạ lưu sông Mê Nam.",
+        "C. Hạ lưu sông Mê Công.",
+        "D. Thượng nguồn sông Mê Công."
+      ],
+      "answer": 2,
+      "explanation": "Trang 93 SGK (Bài 18): Vùng đất Nam Bộ (khu vực hạ lưu sông Mê Công) từng là địa bàn hình thành và phát triển của Vương quốc Phù Nam trước khi sụp đổ vào đầu thế kỉ VII."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn14",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 6: Các vương quốc phong kiến Đông Nam Á (X–XVI)",
+      "question": "Vương quốc nào đã thống nhất phần lớn các đảo thuộc In-đô-nê-xi-a ngày nay?",
+      "options": [
+        "A. Xu-ma-tơ-ra.",
+        "B. Xu-la-vê-di.",
+        "C. Ca-li-man-tan.",
+        "D. Mô-giô-pa-hít."
+      ],
+      "answer": 3,
+      "explanation": "Trang 36 SGK (Bài 6): Nhiều nước nhỏ trên hai đảo Xu-ma-tra và Gia-va (In-đô-nê-xi-a) đã được thống nhất dưới thời Vương triều Mô-giô-pa-hít."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn15",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 7: Vương quốc Lào",
+      "question": "Ai là chủ nhân của nền văn hóa cánh đồng Chum?",
+      "options": [
+        "A. Người Khơ-me.",
+        "B. Người Lào Lùm.",
+        "C. Người Lào Thơng.",
+        "D. Người Mông cổ."
+      ],
+      "answer": 2,
+      "explanation": "Trang 39 SGK (Bài 7): Đất nước Lào gắn liền với dòng sông Mê Công; nơi đây từ xa xưa đã có người sinh sống gọi là người Lào Thơng — chủ nhân của nền văn hóa Cánh đồng Chum."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn16",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 7: Vương quốc Lào",
+      "question": "Thế kỉ XIII, một bộ phận cư dân di cư đến Lào là",
+      "options": [
+        "A. người Thái.",
+        "B. người Khơ-me.",
+        "C. người Việt.",
+        "D. người Mường."
+      ],
+      "answer": 0,
+      "explanation": "Trang 39 SGK (Bài 7): Đến thế kỉ XIII, một nhóm người nói tiếng Thái di cư đến đất Lào, hòa cư cùng người bản địa và được gọi là người Lào Lùm."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn17",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 7: Vương quốc Lào",
+      "question": "Vương quốc Lan Xang bước vào thời kì thịnh vượng ở các thế kỉ nào?",
+      "options": [
+        "A. Thế kỉ XIV-XV.",
+        "B. Thế kỉ XV-XVI.",
+        "C. Thế kỉ XV-XVII.",
+        "D. Thế kỉ XV-XVIII."
+      ],
+      "answer": 2,
+      "explanation": "Trang 40 SGK (Bài 7): Được thành lập từ giữa thế kỉ XIV, Vương quốc Lan Xang bước vào giai đoạn phát triển thịnh vượng nhất trong các thế kỉ XV – XVII."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn18",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 7: Vương quốc Lào",
+      "question": "Vương quốc Lan Xang có chính sách ngoại giao như thế nào với Đại Việt và Cam-pu-chia?",
+      "options": [
+        "A. Đưa quân đánh Đại Việt và Cam-pu-chia",
+        "B. Giữ quan hệ hòa hiếu với Đại Việt và Cam-pu-chia",
+        "C. Giữ quan hệ hòa hiếu với Đại Việt và lấn chiếm Cam-pu-chia",
+        "D. Lấn chiếm Đại Việt và giữ quan hệ hòa hiếu với Cam-pu-chia"
+      ],
+      "answer": 1,
+      "explanation": "Trang 40 SGK (Bài 7, mục Ngoại giao): Vương quốc Lan Xang giữ quan hệ hòa hiếu với các quốc gia láng giềng (Đại Việt và Cam-pu-chia), đồng thời kiên quyết chống quân xâm lược (Miến Điện)."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn19",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 8: Vương quốc Cam-pu-chia",
+      "question": "Quốc gia nào có lịch sử lâu đời và phát triển nhất Đông Nam Á thời trung cổ đại?",
+      "options": [
+        "A. Việt Nam.",
+        "B. Thái Lan.",
+        "C. Cam-pu-chia.",
+        "D. Lào."
+      ],
+      "answer": 2,
+      "explanation": "Trang 42 SGK (Bài 8): Từ thế kỉ VI, vương quốc của người Khơ-me hình thành với tên gọi Chân Lạp (sau là Cam-pu-chia), có lịch sử lâu đời và phát triển rực rỡ nhất trong thời kì Ăng-co (thế kỉ IX – XV)."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn20",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 8: Vương quốc Cam-pu-chia",
+      "question": "Người Khơ-me thành lập vương quốc đầu tiên của mình có tên là gì?",
+      "options": [
+        "A. Ăng-co.",
+        "B. Chân lạp.",
+        "C. Chăm-pa.",
+        "D. Pa-gan."
+      ],
+      "answer": 1,
+      "explanation": "Trang 42 SGK (Bài 8): Từ thế kỉ VI, vương quốc đầu tiên của người Khơ-me hình thành với tên gọi Chân Lạp (về sau đổi tên là Cam-pu-chia)."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn21",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 8: Vương quốc Cam-pu-chia",
+      "question": "Từ cuối thế kỉ XIII, Cam-pu-chia bắt đầu suy yếu do",
+      "options": [
+        "A. bị quân Mông - Nguyên nhiều lần tấn công.",
+        "B. liên tục bị người Thái tấn công và cướp phá.",
+        "C. thực dân Pháp xâm chiếm.",
+        "D. quân đội Miến Điện xâm chiếm."
+      ],
+      "answer": 1,
+      "explanation": "Trang 42 SGK (Bài 8): Từ cuối thế kỉ XIII đến thế kỉ XV, do sự tranh giành quyền lực giữa các phe phái và liên tục bị người Thái tấn công, cướp phá, Vương quốc Cam-pu-chia dần suy yếu."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tn22",
+      "subject_part": "Lịch sử",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Lịch sử – Bài 8: Vương quốc Cam-pu-chia",
+      "question": "Vì sao từ thế kỉ XV đến thế kỉ XIX gọi là thời hậu Ăng-co của vương quốc Cam-pu-chia?",
+      "options": [
+        "A. Xây dựng hai quần thể Ăng-co Vát và Ăng-co Thom.",
+        "B. Đất nước suy kiệt, bị quân Mông - Nguyên xâm chiếm.",
+        "C. Xảy ra những cuộc mưu sát và tranh giành quyền lực.",
+        "D. Bị người Thái xâm chiếm, phải dời kinh đô Ăng-co."
+      ],
+      "answer": 3,
+      "explanation": "Trang 42 SGK (Bài 8): Do sự suy yếu và các cuộc tấn công của người Thái, người Khơ-me buộc phải dời kinh đô từ Ăng-co về phía nam Biển Hồ (Phnôm Pênh ngày nay), mở đầu thời kì hậu Ăng-co."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn01",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 5: Vị trí địa lí – Đặc điểm tự nhiên châu Á",
+      "question": "Lãnh thổ châu Á kéo dài từ",
+      "options": [
+        "A. vòng cực Bắc đến vòng cực Nam.",
+        "B. chí tuyến Bắc đến vòng cực Nam.",
+        "C. chí tuyến Bắc đến chí tuyến Nam.",
+        "D. vòng cực Bắc đến phía nam Xích đạo."
+      ],
+      "answer": 3,
+      "explanation": "Trang 109 SGK (Bài 5): Theo chiều bắc – nam, lãnh thổ châu Á kéo dài từ trên vòng cực Bắc xuống phía nam Xích đạo, khoảng 8 500 km."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn02",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 5: Vị trí địa lí – Đặc điểm tự nhiên châu Á",
+      "question": "Châu Á không tiếp giáp với đại dương nào?",
+      "options": [
+        "A. Thái Bình Dương.",
+        "B. Bắc Băng Dương.",
+        "C. Ấn Độ Dương.",
+        "D. Đại Tây Dương."
+      ],
+      "answer": 3,
+      "explanation": "Trang 109–110 SGK (Bài 5, Hình 1): Châu Á tiếp giáp với 3 đại dương là Bắc Băng Dương (phía bắc), Thái Bình Dương (phía đông) và Ấn Độ Dương (phía nam); không tiếp giáp với Đại Tây Dương."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn03",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 5: Vị trí địa lí – Đặc điểm tự nhiên châu Á",
+      "question": "Khí hậu châu Á phổ biến là các kiểu khí hậu nào?",
+      "options": [
+        "A. Các kiểu khí hậu gió mùa và các kiểu khí hậu lục địa.",
+        "B. Các kiểu khí hậu gió mùa và các kiểu khí hậu cận nhiệt địa trung hải.",
+        "C. Các kiểu khí hậu hải dương và các kiểu khí hậu lục địa.",
+        "D. Các kiểu khí hậu gió mùa và các kiểu khí hậu hải dương."
+      ],
+      "answer": 0,
+      "explanation": "Trang 111 SGK (Bài 5): Trong các kiểu khí hậu phân hóa đa dạng ở châu Á, phổ biến và chiếm diện tích lớn nhất là các kiểu khí hậu gió mùa và các kiểu khí hậu lục địa."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn04",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 5: Vị trí địa lí – Đặc điểm tự nhiên châu Á",
+      "question": "Kiểu khí hậu gió mùa ở châu Á có đặc điểm",
+      "options": [
+        "A. mùa đông lạnh và khô; mùa hạ nóng, ẩm, mưa nhiều.",
+        "B. mùa đông lạnh và ẩm; mùa hạ nóng, ẩm, mưa nhiều.",
+        "C. mùa đông lạnh và khô; mùa hạ nóng, khô, mưa ít.",
+        "D. mùa đông lạnh và ẩm, mùa hạ nóng, khô, mưa ít."
+      ],
+      "answer": 0,
+      "explanation": "Trang 111 SGK (Bài 5): Ở khu vực khí hậu gió mùa châu Á, mùa đông gió từ lục địa thổi ra nên lạnh và khô; mùa hạ gió từ đại dương thổi vào nên nóng, ẩm và mưa nhiều."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn05",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Dân cư châu Á thường tập trung đông ở những khu vực nào?",
+      "options": [
+        "A. Khu vực Nam Á, Đông Nam Á và phía đông của Đông Á.",
+        "B. Khu vực Bắc Á, Trung Á và Tây Nam Á.",
+        "C. Phía đông của Đông Á, khu vực Trung Á và Nam Á.",
+        "D. Khu vực Đông Nam Á, Trung Á và Bắc Á."
+      ],
+      "answer": 0,
+      "explanation": "Trang 117 SGK (Bài 6): Dân cư châu Á phân bố không đều, tập trung rất đông ở Nam Á, Đông Nam Á và phía đông của Đông Á; thưa thớt ở Bắc Á, Trung Á và Tây Á."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn06",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Nền văn hóa châu Á đa dạng đậm đà bản sắc dân tộc là do",
+      "options": [
+        "A. dân cư thuộc nhiều chủng tộc.",
+        "B. chiếm gần 60 % dân số thế giới.",
+        "C. cơ cấu dân số đang già đi.",
+        "D. tỉ suất dân số tự nhiên tăng."
+      ],
+      "answer": 0,
+      "explanation": "Trang 115 SGK (Bài 6): Cư dân châu Á thuộc nhiều chủng tộc (Môn-gô-lô-it, Ơ-rô-pê-ô-it, Ô-xtra-lô-it) cùng nhiều dân tộc, tôn giáo khác nhau, tạo nên nền văn hóa đa dạng và đậm đà bản sắc."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn07",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Dân cư châu Á chủ yếu thuộc chủng tộc",
+      "options": [
+        "A. Môn-gô-lô-it, Ơ-rô-pê-ô-it, Ô-xtra-lô-it.",
+        "B. Ô-xtra-lô-it, Ơ-rô-pê-ô-it, người lai.",
+        "C. Môn-gô-lô-it, Nê-grô-it, người lai.",
+        "D. Ơ-rô-pê-ô-it, Ô-xtra-lô-it, người lai."
+      ],
+      "answer": 0,
+      "explanation": "Trang 115 SGK (Bài 6): Dân cư châu Á chủ yếu thuộc 3 chủng tộc chính là Môn-gô-lô-it, Ơ-rô-pê-ô-it và Ô-xtra-lô-it."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn08",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Cơ cấu dân số trẻ ở châu Á đông đem lại thuận lợi gì cho sự phát triển kinh tế?",
+      "options": [
+        "A. Trình độ lao động cao nhất thế giới.",
+        "B. Nguồn lao động dồi dào.",
+        "C. Đô thị hóa phát triển.",
+        "D. Văn hóa đa dạng."
+      ],
+      "answer": 1,
+      "explanation": "Trang 115 SGK (Bài 6): Châu Á có cơ cấu dân số trẻ với tỉ lệ người trong độ tuổi lao động lớn (67,7% năm 2020), tạo thuận lợi nổi bật là nguồn lao động dồi dào cho phát triển kinh tế."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn09",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Phật giáo ra đời vào khoảng thời gian nào?",
+      "options": [
+        "A. 250 trước Công nguyên.",
+        "B. Thế kỉ VI trước Công nguyên.",
+        "C. Thế kỉ VII trước Công nguyên.",
+        "D. Hơn một nghìn năm trước Công nguyên."
+      ],
+      "answer": 1,
+      "explanation": "Trang 116 SGK (Bài 6): Phật giáo ra đời vào thế kỉ VI trước Công nguyên tại Ấn Độ."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn10",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Tỉ lệ gia tăng dân số của châu Á giảm đáng kể do đâu?",
+      "options": [
+        "A. Nhu cầu xã hội thừa lao động.",
+        "B. Chính sách hạn chế gia tăng dân số.",
+        "C. Phù hợp xu thế thay đổi của thế giới.",
+        "D. Thiếu lương thực và nơi ở."
+      ],
+      "answer": 1,
+      "explanation": "Trang 115 SGK (Bài 6): Nhiều nước châu Á (Trung Quốc, Thái Lan, Mi-an-ma, Việt Nam,...) đã thực hiện chính sách hạn chế gia tăng nhanh dân số, nhờ đó mức tăng dân số giảm đáng kể."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn11",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Dân số quá đông và tăng nhanh ở châu Á gây ra sức ép lớn nhất đối với vấn đề nào?",
+      "options": [
+        "A. Giải quyết việc làm, giáo dục, y tế và ô nhiễm môi trường",
+        "B. Thiếu nguồn lao động phục vụ sản xuất công nghiệp",
+        "C. Diện tích đất nông nghiệp ngày càng được mở rộng",
+        "D. Tỉ lệ người già tăng nhanh làm thiếu hụt lực lượng lao động"
+      ],
+      "answer": 0,
+      "explanation": "Trang 115 SGK (Bài 6): Dân số quá đông và nguồn lao động lớn gây sức ép nặng nề đối với việc giải quyết việc làm, giáo dục, chăm sóc y tế và bảo vệ môi trường."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn12",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "question": "Sự phân bố dân cư không đồng đều ở châu Á chịu ảnh hưởng chủ yếu bởi các yếu tố nào?",
+      "options": [
+        "A. Lịch sử khai thác lãnh thổ và trình độ đô thị hóa",
+        "B. Đặc điểm địa hình và khí hậu",
+        "C. Sự phát triển của ngành công nghiệp và dịch vụ",
+        "D. Chính sách phát triển dân số của từng quốc gia"
+      ],
+      "answer": 1,
+      "explanation": "Trang 116–117 SGK (Bài 6, Hình 1): Dân cư châu Á phân bố không đều chủ yếu do đặc điểm địa hình và khí hậu — tập trung đông ở đồng bằng châu thổ màu mỡ, khí hậu gió mùa ẩm; thưa thớt ở vùng núi cao, băng giá và hoang mạc khô hạn."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn13",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 7: Bản đồ chính trị châu Á, các khu vực châu Á",
+      "question": "Khí hậu ở Trung Á mang tính chất?",
+      "options": [
+        "A. Ôn đới hải dương mát, ẩm.",
+        "B. Ôn đới lục địa gay gắt.",
+        "C. Cận nhiệt gió mùa nóng, ẩm.",
+        "D. Cận nhiệt lục địa khô, nóng."
+      ],
+      "answer": 1,
+      "explanation": "Trang 120 SGK (Bài 7): Trung Á nằm sâu trong nội địa, không giáp đại dương nên có khí hậu ôn đới lục địa khô hạn, gay gắt (lượng mưa chỉ khoảng 300 – 400 mm/năm)."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn14",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 7: Bản đồ chính trị châu Á, các khu vực châu Á",
+      "question": "Phía đông khu vực Nam Á có rừng nhiệt đới ẩm là do",
+      "options": [
+        "A. ảnh hưởng của gió mùa tây nam nóng, ẩm.",
+        "B. ảnh hưởng của gió mùa đông bắc lạnh, khô.",
+        "C. ảnh hưởng của sườn núi phía nam dãy Hi-ma-lay-a.",
+        "D. ảnh hưởng của sườn núi phía Bắc dãy Hi-ma-lay-a."
+      ],
+      "answer": 0,
+      "explanation": "Trang 122 SGK (Bài 7): Mùa hạ có gió mùa tây nam nóng và ẩm từ Ấn Độ Dương thổi vào gây mưa rất nhiều (đặc biệt khi gặp sườn nam dãy Hi-ma-lay-a), tạo điều kiện hình thành rừng nhiệt đới ẩm ở phía đông Nam Á."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn15",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 7: Bản đồ chính trị châu Á, các khu vực châu Á",
+      "question": "Những quốc gia nào sau đây thuộc khu vực Đông Nam Á?",
+      "options": [
+        "A. Việt Nam, Mi-an-ma, Thái Lan, Lào.",
+        "B. Mông Cổ, Mi-an-ma, Thái Lan, Lào.",
+        "C. Ấn Độ, Việt Nam, Mi-an-ma, Thái Lan.",
+        "D. Ca-dắc-xtan, Mông Cổ, Mi-an-ma, Thái Lan."
+      ],
+      "answer": 0,
+      "explanation": "Trang 118 SGK (Bài 7, Bảng Các khu vực của châu Á): Việt Nam, Mi-an-ma, Thái Lan, Lào đều thuộc khu vực Đông Nam Á (Mông Cổ thuộc Đông Á, Ấn Độ thuộc Nam Á, Ca-dắc-xtan thuộc Trung Á)."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn16",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 7: Bản đồ chính trị châu Á, các khu vực châu Á",
+      "question": "Khu vực Tây Á có các dạng địa hình chủ yếu",
+      "options": [
+        "A. sơn nguyên, đồng bằng, miền núi cao.",
+        "B. đồng bằng, núi, đồi.",
+        "C. hoang mạc, bán hoang mạc.",
+        "D. cao nguyên, đồng bằng."
+      ],
+      "answer": 0,
+      "explanation": "Trang 121 SGK (Bài 7): Địa hình Tây Á gồm nhiều miền núi cao (như dãy Cáp-ca), các sơn nguyên (sơn nguyên A-na-tô-li, A-ráp) và đồng bằng (đồng bằng Lưỡng Hà). Lưu ý: hoang mạc, bán hoang mạc là cảnh quan chứ không phải dạng địa hình."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn17",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 7: Bản đồ chính trị châu Á, các khu vực châu Á",
+      "question": "Đới thiên nhiên nào sau đây phân bố ở khu vực Nam Á?",
+      "options": [
+        "A. Rừng nhiệt đới ẩm và xa van.",
+        "B. Rừng xích đạo, rừng rụng lá.",
+        "C. Thảo nguyên và bán hoang mạc.",
+        "D. Rừng thưa và cây bụi."
+      ],
+      "answer": 0,
+      "explanation": "Trang 122 SGK (Bài 7): Thảm thực vật (đới thiên nhiên) chủ yếu phân bố ở khu vực Nam Á là rừng nhiệt đới gió mùa (ẩm) và xa van."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn18",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 9: Vị trí địa lí, tự nhiên châu Phi",
+      "question": "Ý nào sau đây không phải là nguyên nhân làm khí hậu châu Phi khô nóng?",
+      "options": [
+        "A. Nằm ở khu vực ngoại chí tuyến.",
+        "B. Nằm giữa hai đường chí tuyến.",
+        "C. Ít chịu ảnh hưởng của biển.",
+        "D. Nhiều dòng biển lạnh ven bờ."
+      ],
+      "answer": 0,
+      "explanation": "Trang 127 & 129–130 SGK (Bài 9): Châu Phi có phần lớn lãnh thổ nằm giữa hai đường chí tuyến (nội chí tuyến), hình khối rộng lớn ít chịu ảnh hưởng của biển và có nhiều dòng biển lạnh chảy ven bờ nên khí hậu khô nóng bậc nhất thế giới. \"Nằm ở khu vực ngoại chí tuyến\" là ý KHÔNG đúng."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn19",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 9: Vị trí địa lí, tự nhiên châu Phi",
+      "question": "Sự phân bố các môi trường tự nhiên của châu Phi là",
+      "options": [
+        "A. nằm đối xứng qua xích đạo.",
+        "B. chủ yếu ở ven biển.",
+        "C. nằm xen kẽ từ Bắc xuống Nam.",
+        "D. trải rộng khắp các khu vực."
+      ],
+      "answer": 0,
+      "explanation": "Trang 130 SGK (Bài 9): Do đường Xích đạo chạy qua gần giữa lãnh thổ nên các môi trường tự nhiên ở châu Phi phân bố đối xứng qua đường Xích đạo."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn20",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 9: Vị trí địa lí, tự nhiên châu Phi",
+      "question": "“Giới sinh vật rất phát triển, đặc trưng là rừng thường xanh” là đặc điểm kiểu môi trường nào sau đây?",
+      "options": [
+        "A. Xích đạo ẩm.",
+        "B. Hoang mạc.",
+        "C. Cận nhiệt đới Địa Trung Hải.",
+        "D. Nhiệt đới."
+      ],
+      "answer": 0,
+      "explanation": "Trang 130 SGK (Bài 9): Môi trường xích đạo (gồm bồn địa Công-gô và duyên hải phía bắc vịnh Ghi-nê) có khí hậu nóng ẩm điều hòa quanh năm, sinh vật rất phát triển với thảm thực vật đặc trưng là rừng rậm thường xanh."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn21",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 9: Vị trí địa lí, tự nhiên châu Phi",
+      "question": "“Chiếm diện tích lớn nhất ở châu Phi, phân bố chủ yếu ở hai khu vực chí tuyến” là đặc điểm môi trường nào sau đây?",
+      "options": [
+        "A. Hoang mạc.",
+        "B. Nhiệt đới.",
+        "C. Xích đạo ẩm.",
+        "D. Cận nhiệt."
+      ],
+      "answer": 0,
+      "explanation": "Trang 131 SGK (Bài 9, Hình 4): Hai môi trường hoang mạc (Xa-ha-ra ở phía bắc và Ca-la-ha-ri ở phía nam) phân bố chủ yếu dọc hai khu vực chí tuyến và chiếm diện tích lớn nhất ở châu Phi."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tn22",
+      "subject_part": "Địa lí",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Địa lí – Bài 9: Vị trí địa lí, tự nhiên châu Phi",
+      "question": "Dạng địa hình chủ yếu ở châu Phi là gì?",
+      "options": [
+        "A. Bồn địa và sơn nguyên.",
+        "B. Sơn nguyên và núi cao.",
+        "C. Núi cao và đồng bằng.",
+        "D. Đồng bằng và bồn địa."
+      ],
+      "answer": 0,
+      "explanation": "Trang 129 SGK (Bài 9): Địa hình châu Phi khá đơn giản, gần như toàn bộ châu lục là khối cao nguyên khổng lồ, trên đó chủ yếu là các sơn nguyên xen kẽ các bồn địa thấp."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tf01",
+      "subject_part": "Địa lí",
+      "part": "Phần II. Đúng / Sai",
+      "type": "true_false",
+      "topic": "Địa lí – Bài 6: Đặc điểm dân cư – xã hội châu Á",
+      "context": "Số dân châu Á tăng nhanh trong nửa cuối thế kỉ XX. Tuy nhiên, trong những thập kỉ gần đây, nhiều nước ở châu Á như Trung Quốc, Thái Lan, Mi-an-ma, Việt Nam,... đã thực hiện chính sách hạn chế gia tăng nhanh dân số. Nhờ đó, mức tăng dân số của châu Á đã giảm đáng kể, thậm chí thấp hơn mức gia tăng trung bình của thế giới (giai đoạn 2015 - 2020, tỉ lệ tăng dân số tự nhiên của thế giới là 1,09%, châu Á là 0,95%). Châu Á là khu vực có cơ cấu dân số trẻ nhưng đang chuyển biến theo hướng già hóa.",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Châu Á đang thiếu nguồn lao động.",
+          "answer": false,
+          "explanation": "SAI: Trang 115 SGK (Bài 6) — Châu Á có cơ cấu dân số trẻ, số người trong độ tuổi lao động chiếm tỉ lệ lớn (67,7% năm 2020), cung cấp nguồn lao động dồi dào chứ không thiếu nguồn lao động."
+        },
+        {
+          "key": "b",
+          "statement": "Châu Á là nơi ra đời của bốn tôn giáo lớn trên thế giới.",
+          "answer": true,
+          "explanation": "ĐÚNG: Trang 116 SGK (Bài 6) — Châu Á là nơi ra đời của bốn tôn giáo lớn trên thế giới gồm Ấn Độ giáo, Phật giáo, Ki-tô giáo và Hồi giáo."
+        },
+        {
+          "key": "c",
+          "statement": "Tỉ lệ gia tăng dân số tự nhiên của châu Á cao hơn thế giới.",
+          "answer": false,
+          "explanation": "SAI: Trang 115 SGK (Bài 6) & Đoạn tư liệu đề bài — Giai đoạn 2015 – 2020, tỉ lệ tăng dân số tự nhiên của thế giới là 1,09%, còn của châu Á là 0,95% (thấp hơn mức trung bình thế giới)."
+        },
+        {
+          "key": "d",
+          "statement": "Dân cư châu Á có cơ cấu dân số già.",
+          "answer": false,
+          "explanation": "SAI: Trang 115 SGK (Bài 6) & Đoạn tư liệu đề bài — Châu Á là khu vực có cơ cấu dân số trẻ (đang chuyển biến theo hướng già hóa), chưa phải cơ cấu dân số già."
+        }
+      ]
+    },
+    {
+      "id": "lsdl7_ck1_ls_tl01",
+      "subject_part": "Lịch sử",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Lịch sử – Bài 7: Vương quốc Lào",
+      "question": "Nội dung 1 (Lịch sử): Trình bày những thành tựu văn hóa tiêu biểu của Vương quốc Lào.",
+      "modelAnswer": "**Thành tựu văn hóa của Vương quốc Lào (Trang 41 SGK – Bài 7):**\n\n- **Chữ viết:** Từ việc học chữ Phạn, người Lào sáng tạo ra hệ thống chữ viết riêng của dân tộc mình trên cơ sở vận dụng các nét chữ cong của Cam-pu-chia và Mi-an-ma.\n- **Tôn giáo:** Phát triển rực rỡ với các tôn giáo như Hin-đu giáo và đặc biệt là Phật giáo (Phật giáo Tiểu thừa).\n- **Nghệ thuật & Kiến trúc:** Xây dựng nhiều công trình kiến trúc Phật giáo đồ sộ, điển hình nhất là **tháp Thạt Luổng** ở Viêng Chăn; sáng tạo các điệu múa vui tươi, cởi mở (như điệu múa hoa Chăm-pa).",
+      "keyPoints": [
+        "Chữ viết: học chữ Phạn, sáng tạo chữ viết riêng trên cơ sở chữ viết Cam-pu-chia và Mi-an-ma.",
+        "Tôn giáo: phát triển rực rỡ với Hin-đu giáo và Phật giáo.",
+        "Kiến trúc: xây dựng công trình kiến trúc Phật giáo điển hình là tháp Thạt Luổng ở Viêng Chăn."
+      ],
+      "explanation": "Đối chiếu Đề cương Ôn tập Cuối HK1 & Trang 41 SGK Lịch sử và Địa lí 7 (KNTT, Bài 7 – Mục 3): cần nêu đủ 3 mảng Chữ viết, Tôn giáo và Kiến trúc (nhấn mạnh tháp Thạt Luổng)."
+    },
+    {
+      "id": "lsdl7_ck1_ls_tl02",
+      "subject_part": "Lịch sử",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Lịch sử – Bài 8: Vương quốc Cam-pu-chia",
+      "question": "Nội dung 2 (Lịch sử): Trình bày những thành tựu văn hóa tiêu biểu của Vương quốc Cam-pu-chia.",
+      "modelAnswer": "**Thành tựu văn hóa của Vương quốc Cam-pu-chia (Trang 43 SGK – Bài 8):**\n\n- **Tín ngưỡng, tôn giáo:** Bên cạnh các tín ngưỡng dân gian (phồn thực, tục cầu mưa,...) và Hin-đu giáo, **Phật giáo** cũng được đề cao với nhiều công trình kiến trúc Phật giáo lớn được xây dựng.\n- **Chữ viết, văn học:** Từ những thế kỉ đầu Công nguyên, người Khơ-me học chữ Phạn của người Ấn Độ; trên cơ sở đó, từ **thế kỉ VII**, người Khơ-me sáng tạo nên **chữ Khơ-me cổ**. Văn học dân gian và văn học viết (truyện thần thoại, truyện cười, truyện thơ) ngày càng phong phú.\n- **Kiến trúc, điêu khắc:** Nghệ thuật kiến trúc và điêu khắc đá phát triển rực rỡ, tiêu biểu là quần thể đền tháp đồ sộ và độc đáo **Ăng-co Vát**, **Ăng-co Thom**,...",
+      "keyPoints": [
+        "Tôn giáo: bên cạnh Hin-đu giáo thì Phật giáo cũng được đề cao, xây dựng nhiều công trình kiến trúc Phật giáo.",
+        "Chữ viết: học chữ Phạn của người Ấn; từ thế kỉ VII sáng tạo nên chữ Khơ-me cổ.",
+        "Kiến trúc, điêu khắc: rất phát triển, tiêu biểu là quần thể đền tháp Ăng-co Vát, Ăng-co Thom."
+      ],
+      "explanation": "Đối chiếu Đề cương Ôn tập Cuối HK1 & Trang 43 SGK Lịch sử và Địa lí 7 (KNTT, Bài 8 – Mục 3): cần nêu đủ 3 nội dung Tôn giáo, Chữ viết (thế kỉ VII – chữ Khơ-me cổ) và Kiến trúc – điêu khắc (Ăng-co Vát, Ăng-co Thom)."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tl01",
+      "subject_part": "Địa lí",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Địa lí – Bài 7: Bản đồ chính trị châu Á, các khu vực châu Á",
+      "question": "Nội dung 1 (Địa lí): Trình bày đặc điểm tự nhiên và khoáng sản của khu vực Bắc Á.",
+      "modelAnswer": "**Đặc điểm khu vực Bắc Á (Trang 119 SGK – Bài 7, Mục 2a):**\n\n- **Vị trí, giới hạn & địa hình:** Gồm toàn bộ vùng Xi-bia của Nga, với ba bộ phận địa hình chính là **đồng bằng Tây Xi-bia**, **cao nguyên Trung Xi-bia** và **miền núi Đông Xi-bia**.\n- **Khí hậu:** Lạnh giá khắc nghiệt, mang tính chất lục địa sâu sắc.\n- **Sông ngòi:** Mạng lưới sông khá dày, nhiều sông lớn như **Ô-bi**, **I-ê-nít-xây**, **Lê-na**,... (đóng băng vào mùa đông, có lũ vào mùa xuân, nguồn thủy năng lớn).\n- **Thực vật:** Chủ yếu là **rừng lá kim** (bao phủ diện tích rộng).\n- **Khoáng sản:** Tương đối phong phú, một số loại có trữ lượng lớn như **dầu mỏ, than đá, kim cương, vàng, đồng, thiếc,...**",
+      "keyPoints": [
+        "Vị trí, địa hình: toàn bộ vùng Xi-bia của Nga gồm 3 bộ phận (đồng bằng Tây Xi-bia, cao nguyên Trung Xi-bia, miền núi Đông Xi-bia).",
+        "Khí hậu: lạnh giá khắc nghiệt, mang tính chất lục địa sâu sắc.",
+        "Sông ngòi: mạng lưới khá dày, nhiều sông lớn (Ô-bi, I-ê-nít-xây, Lê-na,...).",
+        "Thực vật: chủ yếu là rừng lá kim.",
+        "Khoáng sản: phong phú, trữ lượng lớn gồm dầu mỏ, than đá, kim cương, vàng, đồng, thiếc,..."
+      ],
+      "explanation": "Đối chiếu Đề cương Ôn tập Cuối HK1 & Trang 119 SGK (Bài 7, Mục 2a): trình bày đủ 5 ý theo thứ tự Vị trí/địa hình – Khí hậu – Sông ngòi – Thực vật – Khoáng sản."
+    },
+    {
+      "id": "lsdl7_ck1_dl_tl02",
+      "subject_part": "Địa lí",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Địa lí – Bài 7: Bản đồ chính trị châu Á, các khu vực châu Á",
+      "question": "Nội dung 2 (Địa lí): Trình bày đặc điểm tự nhiên và khoáng sản của khu vực Tây Á.",
+      "modelAnswer": "**Đặc điểm khu vực Tây Á (Trang 121 SGK – Bài 7, Mục 2c):**\n\n- **Vị trí, giới hạn & địa hình:** Bao gồm **bán đảo A-ráp**, **bán đảo Tiểu Á**, **đồng bằng Lưỡng Hà**, có ranh giới tự nhiên với châu Âu là **dãy Cáp-ca**; địa hình chủ yếu là núi và sơn nguyên.\n- **Khí hậu:** Khô hạn và nóng, lượng mưa rất thấp (khoảng **200 – 300 mm/năm**).\n- **Sông ngòi:** Kém phát triển, nguồn nước hiếm, có hai con sông lớn là **Ti-grơ** và **Ơ-phrát**.\n- **Cảnh quan:** Phần lớn là **bán hoang mạc** và **hoang mạc**.\n- **Khoáng sản:** Chiếm **hơn một nửa trữ lượng dầu mỏ thế giới** (tập trung ở đồng bằng Lưỡng Hà, bán đảo A-ráp và vùng vịnh Péc-xích), ngoài ra còn có sắt, crôm,...",
+      "keyPoints": [
+        "Vị trí, giới hạn: bán đảo A-ráp, bán đảo Tiểu Á, đồng bằng Lưỡng Hà; ranh giới tự nhiên với châu Âu là dãy Cáp-ca.",
+        "Khí hậu: khô hạn và nóng, lượng mưa thấp khoảng 200 – 300 mm/năm.",
+        "Sông ngòi: kém phát triển, có 2 sông lớn là Ti-grơ và Ơ-phrát.",
+        "Cảnh quan: phần lớn là bán hoang mạc và hoang mạc.",
+        "Khoáng sản: chiếm hơn một nửa trữ lượng dầu mỏ thế giới."
+      ],
+      "explanation": "Đối chiếu Đề cương Ôn tập Cuối HK1 & Trang 121 SGK (Bài 7, Mục 2c): trình bày đủ 5 ý theo thứ tự Vị trí/địa hình – Khí hậu – Sông ngòi – Cảnh quan – Khoáng sản."
+    }
+  ]
+}

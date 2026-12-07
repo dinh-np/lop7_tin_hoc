@@ -15,7 +15,7 @@ questionBank.js (index)
   ├── tinHocQuestions.js         → 'tin_hoc'
   ├── petB1Questions.js          → 'pet_b1'
   ├── khoaHocTuNhienQuestions.js → 'khoa_hoc_tu_nhien' (subjects/khtn7.json)
-  ├── lichSuDiaLiQuestions.js    → 'lich_su_dia_li'    (subjects/ls_dl7.json)
+  ├── lichSuDiaLiQuestions.js    → 'lich_su_dia_li'    (subjects/ls_dl7_cuoi_hk1.json [49 câu Cuối HK1: 44 TN + 1 Đ/S + 4 TL])
   ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json [46 Giữa HK1] + subjects/gdcd7_cuoi_hk1.json [30 Cuối HK1 / 2 đề])
   ├── terms.js                   → chuẩn 4 kỳ học (HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy)
   ├── nguVanQuestions.js         → 'ngu_van'           (subjects/nguvan7.json, flatten 6 đề,
