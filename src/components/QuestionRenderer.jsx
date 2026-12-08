@@ -7,6 +7,7 @@
 import { useState, useRef, useEffect } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { renderFormattedText } from '../lib/formatText';
 
 export default function QuestionRenderer({ question, onAnswer, subjectId }) {
   const type = question.type || 'multiple_choice';
@@ -69,7 +70,7 @@ function MultipleChoiceQuestion({ question, onAnswer, subjectId }) {
               <span style={{ fontWeight: 700, marginRight: 8, color: 'var(--text-3)' }}>
                 {['A', 'B', 'C', 'D'][idx]}.
               </span>
-              {opt}
+              {renderFormattedText(opt)}
             </button>
           );
         })}

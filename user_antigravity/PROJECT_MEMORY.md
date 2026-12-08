@@ -30,6 +30,8 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Chuẩn hóa `toanQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`) và nâng cấp `ToanExam.jsx` + `App.jsx` theo chuẩn `GdcdExam.jsx` (lọc đề theo kỳ đang chọn, mặc định mở `Ôn tập cuối HK1`).
 - Nạp trọn bộ **10 đề Ngữ văn 7 – Ôn tập cuối HK1** tại `src/data/subjects/nguvan7_cuoi_hk1.json` (**78 câu**: `68` Đọc hiểu tản văn/tùy bút + `10` Phần II. Viết bài văn biểu cảm, 90 phút/đề, ID `nv7_ck1_de01_c01..viet` → `de10`, `reading_passage` ghi tên tác phẩm, tác giả, tóm tắt ngắn, chú thích từ khó và chỉ dẫn trang đề cương PDF, đối chiếu SGK Ngữ văn 7 KNTT) song song với **6 đề Giữa HK1** cũ (`nguvan7.json`, 53 câu, giữ nguyên 100%) → tổng **131 câu / 16 đề / 2 kỳ** (toàn app 10 môn = **963 câu**).
 - Chuẩn hóa `nguVanQuestions.js` theo `terms.js`, nâng cấp `NguVanExam.jsx` lọc đề theo kỳ, và sửa logic chia dạng câu hỏi ở `App.jsx` để môn thuần tự luận (`mcqCount === 0`) mở thẳng câu tự luận không bị kẹt ở tab Trắc nghiệm (0) rỗng.
+- Nạp trọn bộ **Tiếng Anh 7 – Ôn tập cuối HK1** tại `src/data/subjects/tienganh7_cuoi_hk1.json` + loader `src/data/tiengAnhQuestions.js` (**113 câu / 8 phần**: `73` TN + `3` Đúng/Sai [12 ý] + `37` Tự luận, ID `ta7_ck1_p1_01..p8_17`, đối chiếu SGK Global Success) và tạo **6 hình SVG** trong `public/images/english7_ck1/` (4 biển báo câu 42–45 + 2 khung từ điển *lifestyle*, *community*).
+- Bổ sung helper nhẹ `src/lib/formatText.jsx` (`renderFormattedText`) hỗ trợ gạch chân `<u>` cho `__text__` (phát âm/cụm gạch chân) và `<strong>` cho `**text**` trên `Quiz.jsx`, `Exam.jsx`, `Review.jsx`, `QuestionRenderer.jsx`; nâng cấp `syncSubjectData('tieng_anh')` trong `questionBank.js` sang ghép song song `HK1_GiuaKy` (Firestore `tienganh7_gki`, chuẩn hóa chống trùng ID) + `HK1_CuoiKy` (local offline-first) — tuyệt đối không ghi đè mất dữ liệu local. Toàn app 10 môn đạt **962 câu local** (cộng thêm Giữa HK1 Tiếng Anh từ Firestore khi đồng bộ).
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
@@ -66,10 +68,12 @@ src/
 │   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (30 Cuối HK1 / 2 đề) = 76 câu
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 Giữa HK1 / 6 đề) + nguvan7_cuoi_hk1.json (78 Cuối HK1 / 10 đề) = 131 câu
 │   ├── toanQuestions.js           ← từ subjects/toan7.js (102 Giữa HK1 / 6 đề) + toan7_cuoi_hk1.json (144 Cuối HK1 / 8 đề) = 246 câu
+│   ├── tiengAnhQuestions.js       ← từ subjects/tienganh7_cuoi_hk1.json (113 Cuối HK1: 73 TN + 3 Đ/S + 37 TL) + merge song song Giữa HK1 từ Firestore
 │   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 Giữa HK1) + congnghe7_cuoi_hk1.json (60 Cuối HK1) = 106 câu
 │   ├── gdDiaPhuongQuestions.js    ← từ subjects/gd_dia_phuong7_cuoi_hk1.json (26 câu Cuối HK1)
-│   └── subjects/             ← file JSON/JS nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, khtn7_cuoi_hk1, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, nguvan7_cuoi_hk1, toan7, toan7_cuoi_hk1, congnghe7, congnghe7_cuoi_hk1)
+│   └── subjects/             ← file JSON/JS nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, khtn7_cuoi_hk1, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, nguvan7_cuoi_hk1, toan7, toan7_cuoi_hk1, tienganh7_cuoi_hk1, congnghe7, congnghe7_cuoi_hk1)
 ├── lib/
+│   ├── formatText.jsx        ← renderFormattedText(): render `__...__` -> `<u>` và `**...**` -> `<strong>`
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
 │   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
 └── styles/
@@ -97,7 +101,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | gdcd | GDCD | 🏛️ | 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
 | ngu_van | Ngữ văn | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề: 68 Đọc hiểu + 10 Viết) |
 | toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
-| tieng_anh | Tiếng Anh | 🇬🇧 | 114 câu (tải từ Firestore) |
+| tieng_anh | Tiếng Anh | 🇬🇧 | 113 câu Cuối HK1 local (73 TN + 3 Đ/S [12 ý] + 37 TL) + ghép song song Giữa HK1 từ Firestore |
 | cong_nghe | Công nghệ | ⚙️ | 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | gd_dia_phuong | GD địa phương | 🏠 | 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |
 

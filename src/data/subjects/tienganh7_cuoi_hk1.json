@@ -1,0 +1,2162 @@
+{
+  "test_id": "tienganh7_cuoi_hk1",
+  "title": "Tiếng Anh 7 — Ôn tập cuối HK1",
+  "short_title": "Cuối HK1",
+  "subtitle": "Đề cương ôn tập Học kỳ I (NH 2026–2027, Trường Nam Việt – Global Success): 8 phần, 113 câu (73 Trắc nghiệm, 3 Đúng/Sai [12 ý], 37 Tự luận)",
+  "subject": "tieng_anh",
+  "term": "HK1_CuoiKy",
+  "category": "Ôn tập cuối HK1",
+  "time_limit_minutes": 45,
+  "is_active": true,
+  "questions": [
+    {
+      "id": "ta7_ck1_p1_01",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q1. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. __ch__emistry",
+        "B. __ch__aracter",
+        "C. me__ch__anic",
+        "D. __ch__ampagne"
+      ],
+      "answer": 3,
+      "explanation": "Đáp án D (champagne /ʃæmˈpeɪn/) có phần gạch chân 'ch' phát âm là /ʃ/. Các từ còn lại phát âm là /k/: chemistry /ˈkemɪstri/, character /ˈkærəktə(r)/, mechanic /məˈkænɪk/."
+    },
+    {
+      "id": "ta7_ck1_p1_02",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q2. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. lei__s__ure",
+        "B. man__s__ion",
+        "C. vi__s__ion",
+        "D. plea__s__ure"
+      ],
+      "answer": 1,
+      "explanation": "Đáp án B (mansion /ˈmænʃn/) có phần gạch chân phát âm là /ʃ/. Các từ còn lại phát âm là /ʒ/: leisure /ˈleʒə(r)/, vision /ˈvɪʒn/, pleasure /ˈpleʒə(r)/."
+    },
+    {
+      "id": "ta7_ck1_p1_03",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q3. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. A__s__ia",
+        "B. ten__s__ion",
+        "C. pen__s__ion",
+        "D. ver__s__ion"
+      ],
+      "answer": 0,
+      "explanation": "Theo chuẩn Anh–Anh (SGK Tiếng Anh 7 Global Success): Asia /ˈeɪʒə/ có phần gạch chân phát âm là /ʒ/, còn tension /ˈtenʃn/, pension /ˈpenʃn/, version /ˈvɜːʃn/ phát âm là /ʃ/."
+    },
+    {
+      "id": "ta7_ck1_p1_04",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q4. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. deli__ci__ous",
+        "B. musi__ci__an",
+        "C. revi__si__on",
+        "D. effi__ci__ent"
+      ],
+      "answer": 2,
+      "explanation": "Đáp án C (revision /rɪˈvɪʒn/) phát âm là /ʒ/. Các từ còn lại phát âm là /ʃ/: delicious /dɪˈlɪʃəs/, musician /mjuˈzɪʃn/, efficient /ɪˈfɪʃnt/."
+    },
+    {
+      "id": "ta7_ck1_p1_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q5. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. mea__s__ure",
+        "B. rea__s__on",
+        "C. bu__s__iness",
+        "D. mu__s__ic"
+      ],
+      "answer": 0,
+      "explanation": "Đáp án A (measure /ˈmeʒə(r)/) có 's' phát âm là /ʒ/. Các từ còn lại phát âm là /z/: reason /ˈriːzn/, business /ˈbɪznəs/, music /ˈmjuːzɪk/."
+    },
+    {
+      "id": "ta7_ck1_p1_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q6. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. __au__tumn",
+        "B. __au__thor",
+        "C. d__au__ghter",
+        "D. l__au__gh"
+      ],
+      "answer": 3,
+      "explanation": "Đáp án D (laugh /lɑːf/) có 'au' phát âm là /ɑː/. Các từ còn lại phát âm là /ɔː/: autumn /ˈɔːtəm/, author /ˈɔːθə(r)/, daughter /ˈdɔːtə(r)/."
+    },
+    {
+      "id": "ta7_ck1_p1_07",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q7. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. w__a__tch",
+        "B. t__a__lk",
+        "C. sm__a__ll",
+        "D. __a__lmost"
+      ],
+      "answer": 0,
+      "explanation": "Đáp án A (watch /wɒtʃ/) có 'a' phát âm là /ɒ/. Các từ còn lại phát âm là /ɔː/: talk /tɔːk/, small /smɔːl/, almost /ˈɔːlməʊst/."
+    },
+    {
+      "id": "ta7_ck1_p1_08",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q8. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. d__o__ll",
+        "B. m__o__re",
+        "C. f__o__x",
+        "D. b__o__ttle"
+      ],
+      "answer": 1,
+      "explanation": "Đáp án B (more /mɔː(r)/) có 'o' phát âm là /ɔː/. Các từ còn lại phát âm là /ɒ/: doll /dɒl/, fox /fɒks/, bottle /ˈbɒtl/."
+    },
+    {
+      "id": "ta7_ck1_p1_09",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q9. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. p__o__rt",
+        "B. sh__o__rt",
+        "C. cl__o__ck",
+        "D. __o__rphan"
+      ],
+      "answer": 2,
+      "explanation": "Đáp án C (clock /klɒk/) có 'o' phát âm là /ɒ/. Các từ còn lại phát âm là /ɔː/: port /pɔːt/, short /ʃɔːt/, orphan /ˈɔːfn/."
+    },
+    {
+      "id": "ta7_ck1_p1_10",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "I. Pronunciation (Phát âm)",
+      "question": "Part I – Q10. Choose the word whose underlined part differs from the other three in pronunciation:",
+      "options": [
+        "A. __a__lways",
+        "B. s__a__lt",
+        "C. wh__a__t",
+        "D. b__a__ll"
+      ],
+      "answer": 2,
+      "explanation": "Đáp án C (what /wɒt/) có 'a' phát âm là /ɒ/. Các từ còn lại phát âm là /ɔː/: always /ˈɔːlweɪz/, salt /sɔːlt/, ball /bɔːl/."
+    },
+    {
+      "id": "ta7_ck1_p2_01",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "II. Word Stress (Trọng âm)",
+      "question": "Part II – Q1. Choose the word whose main stress is placed differently from the others:",
+      "options": [
+        "A. disease",
+        "B. sunburn",
+        "C. eyedrop",
+        "D. doctor"
+      ],
+      "answer": 0,
+      "explanation": "Đáp án A (disease /dɪˈziːz/) có trọng âm rơi vào âm tiết thứ 2. Các từ còn lại rơi vào âm tiết thứ 1: sunburn /ˈsʌnbɜːn/, eyedrop /ˈaɪdrɒp/, doctor /ˈdɒktə(r)/."
+    },
+    {
+      "id": "ta7_ck1_p2_02",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "II. Word Stress (Trọng âm)",
+      "question": "Part II – Q2. Choose the word whose main stress is placed differently from the others:",
+      "options": [
+        "A. charity",
+        "B. donate",
+        "C. homeless",
+        "D. children"
+      ],
+      "answer": 1,
+      "explanation": "Đáp án B (donate /dəʊˈneɪt/) có trọng âm rơi vào âm tiết thứ 2. Các từ còn lại rơi vào âm tiết thứ 1: charity /ˈtʃærəti/, homeless /ˈhəʊmləs/, children /ˈtʃɪldrən/."
+    },
+    {
+      "id": "ta7_ck1_p2_03",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "II. Word Stress (Trọng âm)",
+      "question": "Part II – Q3. Choose the word whose main stress is placed differently from the others:",
+      "options": [
+        "A. sausage",
+        "B. noodle",
+        "C. butter",
+        "D. tomato"
+      ],
+      "answer": 3,
+      "explanation": "Đáp án D (tomato /təˈmɑːtəʊ/) có trọng âm rơi vào âm tiết thứ 2. Các từ còn lại rơi vào âm tiết thứ 1: sausage /ˈsɒsɪdʒ/, noodle /ˈnuːdl/, butter /ˈbʌtə(r)/."
+    },
+    {
+      "id": "ta7_ck1_p2_04",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "II. Word Stress (Trọng âm)",
+      "question": "Part II – Q4. Choose the word whose main stress is placed differently from the others:",
+      "options": [
+        "A. mineral",
+        "B. lemonade",
+        "C. chocolate",
+        "D. cereal"
+      ],
+      "answer": 1,
+      "explanation": "Đáp án B (lemonade /ˌleməˈneɪd/) có trọng âm rơi vào âm tiết thứ 3 (từ tận cùng -ade nhận trọng âm ở chính nó). Các từ còn lại rơi vào âm tiết thứ 1: mineral /ˈmɪnərəl/, chocolate /ˈtʃɒklət/, cereal /ˈsɪəriəl/."
+    },
+    {
+      "id": "ta7_ck1_p2_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "II. Word Stress (Trọng âm)",
+      "question": "Part II – Q5. Choose the word whose main stress is placed differently from the others:",
+      "options": [
+        "A. community",
+        "B. environment",
+        "C. vegetarian",
+        "D. activity"
+      ],
+      "answer": 2,
+      "explanation": "Đáp án C (vegetarian /ˌvedʒəˈteəriən/) có trọng âm rơi vào âm tiết thứ 3. Các từ còn lại rơi vào âm tiết thứ 2: community /kəˈmjuːnəti/, environment /ɪnˈvaɪrənmənt/, activity /ækˈtɪvəti/."
+    },
+    {
+      "id": "ta7_ck1_p2_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "II. Word Stress (Trọng âm)",
+      "question": "Part II – Q6. Choose the word whose main stress is placed differently from the others:",
+      "options": [
+        "A. engineer",
+        "B. composer",
+        "C. musician",
+        "D. guitarist"
+      ],
+      "answer": 0,
+      "explanation": "Đáp án A (engineer /ˌendʒɪˈnɪə(r)/) có trọng âm rơi vào âm tiết thứ 3 (từ tận cùng -eer nhận trọng âm ở chính nó). Các từ còn lại rơi vào âm tiết thứ 2: composer /kəmˈpəʊzə(r)/, musician /mjuˈzɪʃn/, guitarist /ɡɪˈtɑːrɪst/."
+    },
+    {
+      "id": "ta7_ck1_p3_01",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q1.\nTom: What do you like doing in your free time, Linda?\nLinda: My hobby is ________. I have a new camera.",
+      "options": [
+        "A. collecting",
+        "B. modeling",
+        "C. photography",
+        "D. painting"
+      ],
+      "answer": 2,
+      "explanation": "Có gợi ý 'I have a new camera' (máy ảnh mới) nên sở thích phù hợp là photography (nhiếp ảnh)."
+    },
+    {
+      "id": "ta7_ck1_p3_02",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q2.\nTom: What does your father like doing in his free time?\nLinda: My father often does a lot of ________: planting plants or flowers and cutting lawns.",
+      "options": [
+        "A. cooking",
+        "B. gardening",
+        "C. cycling",
+        "D. swimming"
+      ],
+      "answer": 1,
+      "explanation": "Hoạt động 'planting plants or flowers and cutting lawns' (trồng cây/hoa và cắt cỏ) là gardening (làm vườn)."
+    },
+    {
+      "id": "ta7_ck1_p3_03",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q3.\nTom: What is your sister good at?\nLinda: She can put flowers in an attractive way - she's very good at flower ________.",
+      "options": [
+        "A. arranging",
+        "B. decorating",
+        "C. carving",
+        "D. displays"
+      ],
+      "answer": 0,
+      "explanation": "Cụm từ chuẩn trong Unit 1 (Hobbies): flower arranging (nghệ thuật cắm hoa)."
+    },
+    {
+      "id": "ta7_ck1_p3_04",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q4.\nTom: What does your sister like doing?\nLinda: My sister has a lot of coins from different countries. Her hobby is ________.",
+      "options": [
+        "A. building dollhouses",
+        "B. collecting coins",
+        "C. swimming",
+        "D. making models"
+      ],
+      "answer": 1,
+      "explanation": "Có nhiều đồng xu từ các nước khác nhau ('a lot of coins') → sở thích là collecting coins (sưu tầm tiền xu)."
+    },
+    {
+      "id": "ta7_ck1_p3_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q5.\nTom: Why are you using lip balm?\nLinda: I've got ________ for days. It hurts.",
+      "options": [
+        "A. sunburn",
+        "B. acne",
+        "C. chapped skin",
+        "D. chapped lips"
+      ],
+      "answer": 3,
+      "explanation": "Dùng 'lip balm' (son dưỡng môi) để chữa chapped lips (môi nứt nẻ)."
+    },
+    {
+      "id": "ta7_ck1_p3_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q6.\nTom: Did you see Nam in the park yesterday afternoon?\nLinda: No, I didn't ________ him in the park.",
+      "options": [
+        "A. saw",
+        "B. seed",
+        "C. was see",
+        "D. see"
+      ],
+      "answer": 3,
+      "explanation": "Thì Quá khứ đơn ở thể phủ định: S + didn't + V (nguyên mẫu) → didn't see (không dùng saw)."
+    },
+    {
+      "id": "ta7_ck1_p3_07",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q7.\nTom: Where were they last night?\nLinda: They ________ at home last night.",
+      "options": [
+        "A. wasn't",
+        "B. isn't",
+        "C. weren't",
+        "D. aren't"
+      ],
+      "answer": 2,
+      "explanation": "Có 'last night' (quá khứ đơn) và chủ ngữ số nhiều 'They' → dùng động từ to be quá khứ số nhiều: weren't."
+    },
+    {
+      "id": "ta7_ck1_p3_08",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q8.\nTom: Did you do your homework yesterday?\nLinda: No, I ________ my homework yesterday.",
+      "options": [
+        "A. didn't do",
+        "B. wasn't do",
+        "C. doesn't do",
+        "D. wasn't doing"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi Quá khứ đơn với 'Did you do... yesterday?' → trả lời phủ định: No, I didn't do (didn't + V nguyên mẫu)."
+    },
+    {
+      "id": "ta7_ck1_p3_09",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q9.\nTom: Where did Jack go last summer?\nLinda: Jack ________ to the zoo with his family last summer.",
+      "options": [
+        "A. did went",
+        "B. went",
+        "C. goes",
+        "D. did go"
+      ],
+      "answer": 1,
+      "explanation": "Có 'last summer' → thì Quá khứ đơn khẳng định. Động từ bất quy tắc của 'go' là 'went'."
+    },
+    {
+      "id": "ta7_ck1_p3_10",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q10.\nTom: What did they do two days ago?\nLinda: They ________ old people in the nursing home two days ago.",
+      "options": [
+        "A. helped",
+        "B. were helped",
+        "C. was help",
+        "D. helpped"
+      ],
+      "answer": 0,
+      "explanation": "Có 'two days ago' → thì Quá khứ đơn chủ động. Động từ có quy tắc 'help' thêm -ed là 'helped'."
+    },
+    {
+      "id": "ta7_ck1_p3_11",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q11.\nJohn: \"Did you hear anything strange outside just now?\"\nMaxi: \"Yes, I heard a noise ________ a dog barking.\"",
+      "options": [
+        "A. as",
+        "B. from",
+        "C. like",
+        "D. for"
+      ],
+      "answer": 2,
+      "explanation": "Dùng giới từ 'like' (giống như) trước danh từ/cụm danh từ: a noise like a dog barking (tiếng động giống như tiếng chó sủa)."
+    },
+    {
+      "id": "ta7_ck1_p3_12",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q12.\nJohn: \"What do you think of Mai's new dress at the party last night?\"\nMaxi: \"Her dress looks ________ the one I saw in that shop.\"",
+      "options": [
+        "A. same",
+        "B. like",
+        "C. as",
+        "D. from"
+      ],
+      "answer": 1,
+      "explanation": "Cấu trúc 'look like + N' (trông giống như): Her dress looks like the one I saw in that shop."
+    },
+    {
+      "id": "ta7_ck1_p3_13",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q13.\nJohn: \"What are you cooking in the kitchen? It smells so good!\"\nMaxi: \"This traditional soup smells ________ chicken and fresh herbs.\"",
+      "options": [
+        "A. from",
+        "B. with",
+        "C. as",
+        "D. like"
+      ],
+      "answer": 3,
+      "explanation": "Cấu trúc động từ tri giác 'smell like + N' (có mùi giống như): smells like chicken and fresh herbs."
+    },
+    {
+      "id": "ta7_ck1_p3_14",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q14.\nJohn: \"What do you think of my new jacket?\"\nMaxi: \"That jacket looks ________ the one my brother has.\"",
+      "options": [
+        "A. like",
+        "B. liking",
+        "C. to like",
+        "D. liked"
+      ],
+      "answer": 0,
+      "explanation": "Cấu trúc 'look like + N' (trông giống như): looks like the one my brother has."
+    },
+    {
+      "id": "ta7_ck1_p3_15",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q15.\nJohn: \"How is the melody of this track?\"\nMaxi: \"It feels ________ a gentle breeze on a summer evening.\"",
+      "options": [
+        "A. liking",
+        "B. to like",
+        "C. like",
+        "D. liked"
+      ],
+      "answer": 2,
+      "explanation": "Cấu trúc động từ tri giác 'feel like + N' (mang lại cảm giác như): feels like a gentle breeze."
+    },
+    {
+      "id": "ta7_ck1_p3_16",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q16.\nJohn: \"Have you visited the newly opened community center?\"\nMaxi: \"Yes, the main hall sounds ________ a lively place for local youth clubs.\"",
+      "options": [
+        "A. to like",
+        "B. like",
+        "C. liked",
+        "D. liking"
+      ],
+      "answer": 1,
+      "explanation": "Cấu trúc động từ tri giác 'sound like + N' (nghe có vẻ như): sounds like a lively place."
+    },
+    {
+      "id": "ta7_ck1_p3_17",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q17.\nJohn: \"Do you and your new roommate have similar daily routines?\"\nLinda: \"Not at all. Her habits seemed so different ________ mine.\"",
+      "options": [
+        "A. with",
+        "B. from",
+        "C. like",
+        "D. as"
+      ],
+      "answer": 1,
+      "explanation": "Cấu trúc so sánh khác biệt: be/seem different from + N/đại từ (khác với)."
+    },
+    {
+      "id": "ta7_ck1_p3_18",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q18.\nJohn: \"What do you think of this modern art exhibition?\"\nLinda: \"To be honest, their style seemed so ________ traditional art.\"",
+      "options": [
+        "A. different with",
+        "B. different as",
+        "C. different like",
+        "D. different from"
+      ],
+      "answer": 3,
+      "explanation": "Cấu trúc chuẩn: different from (khác với) — không đi với with, as hay like."
+    },
+    {
+      "id": "ta7_ck1_p3_19",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q19.\nJohn: \"Does this local noodle dish taste like the one in Hanoi?\"\nMaxi: \"No, the flavor here is quite ________ what we tried last time.\"",
+      "options": [
+        "A. different",
+        "B. different as",
+        "C. different from",
+        "D. different with"
+      ],
+      "answer": 2,
+      "explanation": "Trước cụm 'what we tried last time' cần đầy đủ cụm tính từ + giới từ: different from."
+    },
+    {
+      "id": "ta7_ck1_p3_20",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q20.\nJohn: \"Do you find London similar to other capitals like Paris or Rome?\"\nMaxi: \"Not really. London is much ________ from other European capitals in its architecture and lifestyle.\"",
+      "options": [
+        "A. like",
+        "B. different",
+        "C. same",
+        "D. as"
+      ],
+      "answer": 1,
+      "explanation": "Phía sau chỗ trống đã có giới từ 'from' nên điền tính từ 'different' (different from)."
+    },
+    {
+      "id": "ta7_ck1_p3_21",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q21.\nJohn: \"Do you think Oliver is smarter than Paul?\"\nMaxi: \"I think Oliver is ________ Paul.\"",
+      "options": [
+        "A. as interesting like",
+        "B. as interesting with",
+        "C. as intelligent as",
+        "D. as interesting"
+      ],
+      "answer": 2,
+      "explanation": "Cấu trúc so sánh ngang bằng: as + adj + as → as intelligent as (thông minh bằng, phù hợp câu hỏi về 'smarter')."
+    },
+    {
+      "id": "ta7_ck1_p3_22",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q22.\nJohn: \"What do you think of the new film compared to the original book?\"\nMaxi: \"Well, the film is not ________ the story.\"",
+      "options": [
+        "A. as interesting as",
+        "B. as interesting like",
+        "C. interesting as",
+        "D. interesting from"
+      ],
+      "answer": 0,
+      "explanation": "Cấu trúc so sánh không bằng: not as + adj + as → not as interesting as (không thú vị bằng)."
+    },
+    {
+      "id": "ta7_ck1_p3_23",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q23.\nJohn: \"How would you compare the difficulty level between photography and painting?\"\nMaxi: \"Well, photography is not ________ hard as painting.\"",
+      "options": [
+        "A. different",
+        "B. from",
+        "C. like",
+        "D. as"
+      ],
+      "answer": 3,
+      "explanation": "Cấu trúc so sánh không bằng: not as + adj + as → not as hard as."
+    },
+    {
+      "id": "ta7_ck1_p3_24",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q24.\nJohn: \"What do you think of the number of volunteers in our neighborhood project this year?\"\nMaxi: \"Well, the volunteers are not ________ large as last year's.\"",
+      "options": [
+        "A. different",
+        "B. like",
+        "C. as",
+        "D. from"
+      ],
+      "answer": 2,
+      "explanation": "Cấu trúc so sánh không bằng: not as + adj + as → not as large as."
+    },
+    {
+      "id": "ta7_ck1_p3_25",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q25.\nJohn: \"What do you usually have for breakfast?\"\nMaxi: \"We often have ________ bread and eggs for breakfast.\"",
+      "options": [
+        "A. a",
+        "B. an",
+        "C. some",
+        "D. any"
+      ],
+      "answer": 2,
+      "explanation": "Câu khẳng định, 'bread' không đếm được và 'eggs' số nhiều → dùng 'some' (một ít/một vài). Không dùng a/an hay any."
+    },
+    {
+      "id": "ta7_ck1_p3_26",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q26.\nJohn: \"You look exhausted after the gym workout. Do you want anything?\"\nMaxi: \"I'm a bit thirsty. I think I need ________ water and a short break.\"",
+      "options": [
+        "A. a lot of",
+        "B. some",
+        "C. a",
+        "D. any"
+      ],
+      "answer": 1,
+      "explanation": "'a bit thirsty' (hơi khát) trong câu khẳng định với danh từ không đếm được 'water' → dùng 'some' (một ít nước)."
+    },
+    {
+      "id": "ta7_ck1_p3_27",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q27.\nJohn: \"Would you like ________ fresh fruit juice?\"\nMaxi: \"Yes, please. That would be wonderful.\"",
+      "options": [
+        "A. a",
+        "B. any",
+        "C. a lot of",
+        "D. some"
+      ],
+      "answer": 3,
+      "explanation": "Trong lời mời lịch sự 'Would you like...?' luôn dùng 'some' (không dùng 'any')."
+    },
+    {
+      "id": "ta7_ck1_p3_28",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q28.\nJohn: \"What would you like to order for our lunch today?\"\nMaxi: \"Well, the weather is a bit chilly. I think we'll try ________ soup.\"",
+      "options": [
+        "A. some",
+        "B. any",
+        "C. a lot of",
+        "D. a"
+      ],
+      "answer": 0,
+      "explanation": "Câu khẳng định với danh từ không đếm được 'soup' → dùng 'some' (một ít súp)."
+    },
+    {
+      "id": "ta7_ck1_p3_29",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q29.\nJohn: \"Can you bring ________ flowers to the party?\"\nMaxi: \"Sure.\"",
+      "options": [
+        "A. a lots of",
+        "B. lot of",
+        "C. some",
+        "D. any"
+      ],
+      "answer": 2,
+      "explanation": "Trong lời đề nghị/yêu cầu lịch sự ('Can you...?') dùng 'some'. A (a lots of) và B (lot of - thiếu 'a') đều sai ngữ pháp."
+    },
+    {
+      "id": "ta7_ck1_p3_30",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q30.\nJohn: \"Does she have ________ brothers or sisters?\"\nMaxi: \"She has a younger sister.\"",
+      "options": [
+        "A. lots",
+        "B. a lot",
+        "C. some",
+        "D. any"
+      ],
+      "answer": 3,
+      "explanation": "Trong câu hỏi thông tin thông thường ('Does she have...?') dùng 'any'. A và B thiếu 'of' nên sai ngữ pháp."
+    },
+    {
+      "id": "ta7_ck1_p3_31",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q31.\nJohn: \"Let's make some fresh lemonade for this hot afternoon!\"\nMaxi: \"That sounds great, but there isn't ________ sugar in the jar.\"",
+      "options": [
+        "A. any",
+        "B. some",
+        "C. lots",
+        "D. a lot"
+      ],
+      "answer": 0,
+      "explanation": "Câu phủ định ('there isn't') với danh từ không đếm được 'sugar' → dùng 'any'."
+    },
+    {
+      "id": "ta7_ck1_p3_32",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q32.\nJohn: \"I'm going to make a cup of coffee. Is there ________ milk left in the fridge?\"\nMaxi: \"Let me check... No, we've run out of milk. I'll buy some later.\"",
+      "options": [
+        "A. some",
+        "B. any",
+        "C. lot of",
+        "D. lots"
+      ],
+      "answer": 1,
+      "explanation": "Câu nghi vấn ('Is there...?') hỏi xem còn sữa không → dùng 'any'."
+    },
+    {
+      "id": "ta7_ck1_p3_33",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q33.\nJohn: \"There aren't ________ biscuits on the plate.\"\nMaxi: \"Let's order more.\"",
+      "options": [
+        "A. many",
+        "B. much",
+        "C. any",
+        "D. some"
+      ],
+      "answer": 2,
+      "explanation": "Câu phủ định ('There aren't') diễn tả không còn bánh quy nào trên đĩa → dùng 'any' (không dùng 'much' cho danh từ đếm được số nhiều, không dùng 'some' trong câu phủ định)."
+    },
+    {
+      "id": "ta7_ck1_p3_34",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q34.\nJohn: \"Did she put a ________ of books on the shelf?\"\nMaxi: \"Yes, exactly. We should arrange them neatly this afternoon.\"",
+      "options": [
+        "A. lot",
+        "B. lots",
+        "C. many",
+        "D. some"
+      ],
+      "answer": 0,
+      "explanation": "Cụm lượng từ cố định: a lot of + N (nhiều...) → điền 'lot'."
+    },
+    {
+      "id": "ta7_ck1_p3_35",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q35.\nJohn: \"How would you like your coffee for this morning?\"\nMaxi: \"I like coffee with ________ milk, please.\"",
+      "options": [
+        "A. lot of",
+        "B. lots of",
+        "C. many",
+        "D. a"
+      ],
+      "answer": 1,
+      "explanation": "'milk' là danh từ không đếm được → dùng 'lots of' (nhiều). A sai vì thiếu 'a' (phải là 'a lot of'), C và D chỉ dùng cho danh từ đếm được."
+    },
+    {
+      "id": "ta7_ck1_p3_36",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q36.\nJohn: \"How was the environment campaign at the public park last weekend?\"\nMaxi: \"It was great! ________ volunteers helped clean up the park and planted many trees.\"",
+      "options": [
+        "A. Some",
+        "B. Any",
+        "C. A lot of",
+        "D. Lot of"
+      ],
+      "answer": 2,
+      "explanation": "Ngữ cảnh khen ngợi 'It was great!' nhấn mạnh rất nhiều tình nguyện viên tham gia → chọn 'A lot of' (nhiều). D ('Lot of') sai vì thiếu 'A'."
+    },
+    {
+      "id": "ta7_ck1_p3_37",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q37.\nJohn: \"How does she know so much about art history?\"\nMaxi: \"She has ________ knowledge because she reads books every day.\"",
+      "options": [
+        "A. many",
+        "B. any",
+        "C. lot of",
+        "D. a lot of"
+      ],
+      "answer": 3,
+      "explanation": "'knowledge' (kiến thức) là danh từ không đếm được trong câu khẳng định → dùng 'a lot of'. Không dùng 'many' (chỉ cho danh từ đếm được số nhiều) hay 'lot of' (thiếu 'a')."
+    },
+    {
+      "id": "ta7_ck1_p3_38",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q38.\nJohn: \"How many hours do we need to sleep a day?\"\nMaxi: \"________\"",
+      "options": [
+        "A. Sleep as much as possible.",
+        "B. 8 to 10 hours.",
+        "C. A lot of sleep.",
+        "D. Sleep well!"
+      ],
+      "answer": 1,
+      "explanation": "Câu hỏi 'How many hours...?' hỏi số lượng giờ ngủ cần thiết mỗi ngày (Unit 2 – Healthy Living) → đáp án chính xác là '8 to 10 hours.'."
+    },
+    {
+      "id": "ta7_ck1_p3_39",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q39.\nTom: \"We pick up litter and clean up the streets in our neighbourhood every Sunday.\"\nJohn: \"________\"",
+      "options": [
+        "A. Your results are amazing!",
+        "B. I don't like it.",
+        "C. Sounds like great work!",
+        "D. They are so funny!"
+      ],
+      "answer": 2,
+      "explanation": "Đáp lại lời kể về hoạt động cộng đồng ý nghĩa (Unit 3 – Community Service), câu khen phù hợp và tự nhiên nhất là 'Sounds like great work!' (Nghe thật là việc làm tuyệt vời!)."
+    },
+    {
+      "id": "ta7_ck1_p3_40",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q40.\nTom: \"Let's go to the puppet show this Saturday evening.\"\nJohn: \"________\"",
+      "options": [
+        "A. That's a good idea.",
+        "B. I don't like it.",
+        "C. Of course, not.",
+        "D. What is it?"
+      ],
+      "answer": 0,
+      "explanation": "Đáp lại lời rủ/đề nghị 'Let's + V...' lịch sự và phù hợp nhất là 'That's a good idea.' (Ý kiến hay đấy.)."
+    },
+    {
+      "id": "ta7_ck1_p3_41",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Grammar, Vocab & Communication",
+      "question": "Part III – Q41.\nTom: \"This apple pie you've made is tasty.\"\nJohn: \"________\"",
+      "options": [
+        "A. OK!",
+        "B. I feel like eating it.",
+        "C. Amazing!",
+        "D. I'm glad you like it."
+      ],
+      "answer": 3,
+      "explanation": "Đáp lại lời khen món ăn mình tự làm ngon ('tasty'), cách trả lời lịch sự chuẩn là 'I'm glad you like it.' (Mình rất vui vì bạn thích nó.)."
+    },
+    {
+      "id": "ta7_ck1_p3_42",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Signs & Posters (Biển báo)",
+      "question": "Part III – Q42. Look at the poster. What does the poster say?",
+      "options": [
+        "A. Using a hammer is harmful here.",
+        "B. Cutting down a tree is allowed.",
+        "C. Cutting down the wood is prohibited.",
+        "D. Having trees here is luxurious."
+      ],
+      "answer": 2,
+      "explanation": "Biển báo vòng tròn gạch chéo đỏ với hình người cầm rìu chặt cây mang ý nghĩa cấm chặt cây/đốn gỗ → 'Cutting down the wood is prohibited.' (prohibited = bị cấm).",
+      "image": "/images/english7_ck1/poster_42_no_cutting_trees.svg"
+    },
+    {
+      "id": "ta7_ck1_p3_43",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Signs & Posters (Biển báo)",
+      "question": "Part III – Q43. Look at the poster. What does the poster say?",
+      "options": [
+        "A. Low noise area.",
+        "B. Hearing protection must be worn.",
+        "C. Personal headphones are prohibited.",
+        "D. Making noise can be accepted."
+      ],
+      "answer": 1,
+      "explanation": "Biển báo hiệu lệnh màu xanh dương có hình chụp tai bảo hộ mang ý nghĩa bắt buộc phải đeo thiết bị bảo vệ thính giác → 'Hearing protection must be worn.'.",
+      "image": "/images/english7_ck1/poster_43_hearing_protection.svg"
+    },
+    {
+      "id": "ta7_ck1_p3_44",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Signs & Posters (Biển báo)",
+      "question": "Part III – Q44. Look at the poster. What does the poster say?",
+      "options": [
+        "A. You should put plastic bags here.",
+        "B. This bin is for unused cardboard.",
+        "C. Bring back the waste to your bin.",
+        "D. This area provides recyclable waste."
+      ],
+      "answer": 3,
+      "explanation": "Biểu tượng 3 mũi tên xoay vòng là kí hiệu tái chế (recycling / recyclable waste) → đáp án D ('This area provides recyclable waste.').",
+      "image": "/images/english7_ck1/poster_44_recycle.svg"
+    },
+    {
+      "id": "ta7_ck1_p3_45",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "III. Signs & Posters (Biển báo)",
+      "question": "Part III – Q45. Look at the poster. What does the poster say?",
+      "options": [
+        "A. You can't eat or drink in the cafeteria on Mondays.",
+        "B. The cafeteria opens every day except Monday.",
+        "C. The cafeteria opens every Monday.",
+        "D. The cafeteria opens next Monday."
+      ],
+      "answer": 3,
+      "explanation": "Bảng thông báo ghi 'SORRY – CAFETERIA CLOSED UNTIL MONDAY' (Đóng cửa cho đến thứ Hai) nghĩa là thứ Hai tới căn-tin sẽ mở cửa trở lại → 'The cafeteria opens next Monday.'.",
+      "image": "/images/english7_ck1/poster_45_cafeteria_closed.svg"
+    },
+    {
+      "id": "ta7_ck1_p4_01",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "IV. Cloze Reading (Đọc điền khuyết)",
+      "question": "Part IV – Blank (1): \"I study at Chica Secondary School in Singapore, (1) ________ I'm in class 7A.\"",
+      "options": [
+        "A. and",
+        "B. or",
+        "C. but",
+        "D. so"
+      ],
+      "answer": 0,
+      "explanation": "Hai mệnh đề bổ sung thông tin song song về trường và lớp của Tom → dùng liên từ 'and' (và).",
+      "passage": "IV. Read the following passage and choose the correct word or phrase for each blank.\n\nHi everyone, I'm Tom. I study at Chica Secondary School in Singapore, (1) ________ I'm in class 7A. I usually go to school (2) ________ weekdays, so I don't have a lot of free time. I (3) ________ up early in the morning and have breakfast before I go to school. When I finish school, I do my (4) ________ to review the lessons. I usually go to bed early. On Saturdays, I often hang out with my friends, and on Sundays, I (5) ________ volleyball with my sister in the evening. Sometimes, we have dinner at a restaurant with our parents. What about you? (6) ________ do you do in your free time?"
+    },
+    {
+      "id": "ta7_ck1_p4_02",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "IV. Cloze Reading (Đọc điền khuyết)",
+      "question": "Part IV – Blank (2): \"I usually go to school (2) ________ weekdays, so I don't have a lot of free time.\"",
+      "options": [
+        "A. on",
+        "B. in",
+        "C. up",
+        "D. of"
+      ],
+      "answer": 0,
+      "explanation": "Cụm giới từ chỉ thời gian cố định: on weekdays (vào các ngày trong tuần).",
+      "passage": "IV. Read the following passage and choose the correct word or phrase for each blank.\n\nHi everyone, I'm Tom. I study at Chica Secondary School in Singapore, (1) ________ I'm in class 7A. I usually go to school (2) ________ weekdays, so I don't have a lot of free time. I (3) ________ up early in the morning and have breakfast before I go to school. When I finish school, I do my (4) ________ to review the lessons. I usually go to bed early. On Saturdays, I often hang out with my friends, and on Sundays, I (5) ________ volleyball with my sister in the evening. Sometimes, we have dinner at a restaurant with our parents. What about you? (6) ________ do you do in your free time?"
+    },
+    {
+      "id": "ta7_ck1_p4_03",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "IV. Cloze Reading (Đọc điền khuyết)",
+      "question": "Part IV – Blank (3): \"I (3) ________ up early in the morning and have breakfast before I go to school.\"",
+      "options": [
+        "A. go",
+        "B. get",
+        "C. have",
+        "D. look"
+      ],
+      "answer": 1,
+      "explanation": "Cụm động từ cố định: get up early (thức dậy sớm).",
+      "passage": "IV. Read the following passage and choose the correct word or phrase for each blank.\n\nHi everyone, I'm Tom. I study at Chica Secondary School in Singapore, (1) ________ I'm in class 7A. I usually go to school (2) ________ weekdays, so I don't have a lot of free time. I (3) ________ up early in the morning and have breakfast before I go to school. When I finish school, I do my (4) ________ to review the lessons. I usually go to bed early. On Saturdays, I often hang out with my friends, and on Sundays, I (5) ________ volleyball with my sister in the evening. Sometimes, we have dinner at a restaurant with our parents. What about you? (6) ________ do you do in your free time?"
+    },
+    {
+      "id": "ta7_ck1_p4_04",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "IV. Cloze Reading (Đọc điền khuyết)",
+      "question": "Part IV – Blank (4): \"When I finish school, I do my (4) ________ to review the lessons.\"",
+      "options": [
+        "A. housework",
+        "B. karate",
+        "C. homework",
+        "D. yoga"
+      ],
+      "answer": 2,
+      "explanation": "Mục đích 'to review the lessons' (để ôn lại bài học) → cụm từ do my homework (làm bài tập về nhà).",
+      "passage": "IV. Read the following passage and choose the correct word or phrase for each blank.\n\nHi everyone, I'm Tom. I study at Chica Secondary School in Singapore, (1) ________ I'm in class 7A. I usually go to school (2) ________ weekdays, so I don't have a lot of free time. I (3) ________ up early in the morning and have breakfast before I go to school. When I finish school, I do my (4) ________ to review the lessons. I usually go to bed early. On Saturdays, I often hang out with my friends, and on Sundays, I (5) ________ volleyball with my sister in the evening. Sometimes, we have dinner at a restaurant with our parents. What about you? (6) ________ do you do in your free time?"
+    },
+    {
+      "id": "ta7_ck1_p4_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "IV. Cloze Reading (Đọc điền khuyết)",
+      "question": "Part IV – Blank (5): \"...and on Sundays, I (5) ________ volleyball with my sister in the evening.\"",
+      "options": [
+        "A. playing",
+        "B. plays",
+        "C. to play",
+        "D. play"
+      ],
+      "answer": 3,
+      "explanation": "Diễn tả thói quen vào các ngày Chủ nhật (on Sundays) → thì Hiện tại đơn với chủ ngữ 'I' dùng động từ nguyên mẫu 'play' (không dùng playing).",
+      "passage": "IV. Read the following passage and choose the correct word or phrase for each blank.\n\nHi everyone, I'm Tom. I study at Chica Secondary School in Singapore, (1) ________ I'm in class 7A. I usually go to school (2) ________ weekdays, so I don't have a lot of free time. I (3) ________ up early in the morning and have breakfast before I go to school. When I finish school, I do my (4) ________ to review the lessons. I usually go to bed early. On Saturdays, I often hang out with my friends, and on Sundays, I (5) ________ volleyball with my sister in the evening. Sometimes, we have dinner at a restaurant with our parents. What about you? (6) ________ do you do in your free time?"
+    },
+    {
+      "id": "ta7_ck1_p4_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "IV. Cloze Reading (Đọc điền khuyết)",
+      "question": "Part IV – Blank (6): \"(6) ________ do you do in your free time?\"",
+      "options": [
+        "A. Why",
+        "B. What",
+        "C. When",
+        "D. How"
+      ],
+      "answer": 1,
+      "explanation": "Hỏi 'Bạn làm gì trong thời gian rảnh?' → dùng từ để hỏi 'What' (What do you do in your free time?).",
+      "passage": "IV. Read the following passage and choose the correct word or phrase for each blank.\n\nHi everyone, I'm Tom. I study at Chica Secondary School in Singapore, (1) ________ I'm in class 7A. I usually go to school (2) ________ weekdays, so I don't have a lot of free time. I (3) ________ up early in the morning and have breakfast before I go to school. When I finish school, I do my (4) ________ to review the lessons. I usually go to bed early. On Saturdays, I often hang out with my friends, and on Sundays, I (5) ________ volleyball with my sister in the evening. Sometimes, we have dinner at a restaurant with our parents. What about you? (6) ________ do you do in your free time?"
+    },
+    {
+      "id": "ta7_ck1_p5a_tf",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Đúng / Sai",
+      "type": "true_false",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "context": "A. Why is music important?\n\nMusic is an important part of human culture and history. People have created music for thousands of years, and it has many purposes. Some music is used to celebrate special events, while other music is used to express emotions such as sadness, happiness, or anger. Today, music has become a global industry with millions of songs in different styles such as classical, pop, jazz, and rock.\n\nTeenagers are one of the groups who listen to music the most. Many teenagers say that listening to music helps them relax after school and reduces stress. Some of them listen to music while studying because it helps them concentrate better. However, some teachers believe that listening to music during homework can distract students and be less productive.\n\nIn recent years, music streaming services have changed the way people listen to music. Instead of buying physical CDs, people can now access thousands of songs instantly on their phones. This has made music more convenient, but it has also caused problems for musicians. Many artists complain that they do not earn enough money from streaming, even though their songs are popular online.\n\nEven though people have different tastes and opinions about music, most agree that music has a powerful influence on our lives. It brings people together, changes our mood, and helps us express feelings that are sometimes difficult to say with words.",
+      "question": "Part V.A – Read \"Why is music important?\" and decide if each statement is True (Đúng) or False (Sai):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Music has been created by humans for a very long time.",
+          "answer": true,
+          "explanation": "ĐÚNG: Đoạn 1 nêu rõ 'People have created music for thousands of years' (Con người đã sáng tạo âm nhạc hàng nghìn năm)."
+        },
+        {
+          "key": "b",
+          "statement": "Teenagers listen to music only when they feel happy.",
+          "answer": false,
+          "explanation": "SAI: Âm nhạc thể hiện nhiều cảm xúc (sadness, happiness, anger) và thanh thiếu niên nghe nhạc để thư giãn sau giờ học, giảm căng thẳng và tập trung học bài, không phải chỉ khi vui."
+        },
+        {
+          "key": "c",
+          "statement": "Some artists do not make much money from music streaming.",
+          "answer": true,
+          "explanation": "ĐÚNG: Đoạn 3 nêu rõ 'Many artists complain that they do not earn enough money from streaming'."
+        },
+        {
+          "key": "d",
+          "statement": "Everyone listens to music in the same way.",
+          "answer": false,
+          "explanation": "SAI: Đoạn 4 nêu 'people have different tastes and opinions about music' và đoạn 2 cũng nêu cách nghe nhạc khác nhau giữa mọi người."
+        }
+      ]
+    },
+    {
+      "id": "ta7_ck1_p5a_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "question": "Part V.A – Q5. Why do some students listen to music while studying?",
+      "options": [
+        "A. Because it helps them sleep faster",
+        "B. Because teachers ask them to do so",
+        "C. Because it helps them focus on their work",
+        "D. Because it makes homework more difficult"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 2 nêu: 'Some of them listen to music while studying because it helps them concentrate better.' (concentrate = focus on their work).",
+      "passage": "A. Why is music important?\n\nMusic is an important part of human culture and history. People have created music for thousands of years, and it has many purposes. Some music is used to celebrate special events, while other music is used to express emotions such as sadness, happiness, or anger. Today, music has become a global industry with millions of songs in different styles such as classical, pop, jazz, and rock.\n\nTeenagers are one of the groups who listen to music the most. Many teenagers say that listening to music helps them relax after school and reduces stress. Some of them listen to music while studying because it helps them concentrate better. However, some teachers believe that listening to music during homework can distract students and be less productive.\n\nIn recent years, music streaming services have changed the way people listen to music. Instead of buying physical CDs, people can now access thousands of songs instantly on their phones. This has made music more convenient, but it has also caused problems for musicians. Many artists complain that they do not earn enough money from streaming, even though their songs are popular online.\n\nEven though people have different tastes and opinions about music, most agree that music has a powerful influence on our lives. It brings people together, changes our mood, and helps us express feelings that are sometimes difficult to say with words."
+    },
+    {
+      "id": "ta7_ck1_p5a_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "question": "Part V.A – Q6. According to the passage, what is one problem created by streaming services?",
+      "options": [
+        "A. Musicians earn less money",
+        "B. People listen to fewer songs than before",
+        "C. Music becomes less popular",
+        "D. Teenagers stop listening to music"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 3 nêu: 'it has also caused problems for musicians. Many artists complain that they do not earn enough money from streaming'.",
+      "passage": "A. Why is music important?\n\nMusic is an important part of human culture and history. People have created music for thousands of years, and it has many purposes. Some music is used to celebrate special events, while other music is used to express emotions such as sadness, happiness, or anger. Today, music has become a global industry with millions of songs in different styles such as classical, pop, jazz, and rock.\n\nTeenagers are one of the groups who listen to music the most. Many teenagers say that listening to music helps them relax after school and reduces stress. Some of them listen to music while studying because it helps them concentrate better. However, some teachers believe that listening to music during homework can distract students and be less productive.\n\nIn recent years, music streaming services have changed the way people listen to music. Instead of buying physical CDs, people can now access thousands of songs instantly on their phones. This has made music more convenient, but it has also caused problems for musicians. Many artists complain that they do not earn enough money from streaming, even though their songs are popular online.\n\nEven though people have different tastes and opinions about music, most agree that music has a powerful influence on our lives. It brings people together, changes our mood, and helps us express feelings that are sometimes difficult to say with words."
+    },
+    {
+      "id": "ta7_ck1_p5b_tf",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Đúng / Sai",
+      "type": "true_false",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "context": "B. WATER PUPPETRY\n\nWater puppetry is a traditional form of art in Vietnam. It first appeared in the Red River Delta in Northern Vietnam many centuries ago. In the past, farmers often performed water puppet shows in village ponds during festivals. Today, this art has become a popular cultural attraction for both Vietnamese people and foreign visitors.\n\nUnlike ordinary puppet shows, water puppetry takes place on a stage covered with water. The puppets are usually made of wood and painted in bright colors. Puppeteers stand behind a screen and control the puppets using long bamboo rods and strings under the water. Their movements make the puppets look as if they are swimming, dancing, or working.\n\nA water puppet show often tells stories about Vietnamese village life, historical events, and traditional legends. Some performances include funny characters, farming activities, and exciting dragon dances. Traditional musicians play instruments and sing during the show, making the performance more interesting.\n\nAlthough modern entertainment has become popular, water puppetry remains an important part of Vietnamese culture. It helps young people understand their traditions and introduces Vietnam's cultural heritage to international audiences. Therefore, protecting and developing this art form is important for future generations.",
+      "question": "Part V.B – Read \"WATER PUPPETRY\" and decide if each statement is True (Đúng) or False (Sai):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Water puppetry first appeared in Southern Vietnam.",
+          "answer": false,
+          "explanation": "SAI: Múa rối nước xuất hiện đầu tiên ở đồng bằng sông Hồng, miền Bắc Việt Nam ('in the Red River Delta in Northern Vietnam'), không phải miền Nam."
+        },
+        {
+          "key": "b",
+          "statement": "Puppeteers control the puppets by standing in front of the screen.",
+          "answer": false,
+          "explanation": "SAI: Nghệ nhân đứng phía sau bức mành ('Puppeteers stand behind a screen'), không phải phía trước."
+        },
+        {
+          "key": "c",
+          "statement": "Water puppet shows often include traditional music and singing.",
+          "answer": true,
+          "explanation": "ĐÚNG: Đoạn 3 nêu rõ 'Traditional musicians play instruments and sing during the show'."
+        },
+        {
+          "key": "d",
+          "statement": "Water puppetry has become unimportant in modern Vietnamese culture.",
+          "answer": false,
+          "explanation": "SAI: Đoạn 4 khẳng định 'water puppetry remains an important part of Vietnamese culture' (vẫn là một phần quan trọng của văn hóa Việt Nam)."
+        }
+      ]
+    },
+    {
+      "id": "ta7_ck1_p5b_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "question": "Part V.B – Q5. Where do water puppet shows take place?",
+      "options": [
+        "A. On a water stage.",
+        "B. In a large theatre.",
+        "C. In village houses.",
+        "D. On a football field."
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 2 nêu rõ: 'water puppetry takes place on a stage covered with water.' → On a water stage.",
+      "passage": "B. WATER PUPPETRY\n\nWater puppetry is a traditional form of art in Vietnam. It first appeared in the Red River Delta in Northern Vietnam many centuries ago. In the past, farmers often performed water puppet shows in village ponds during festivals. Today, this art has become a popular cultural attraction for both Vietnamese people and foreign visitors.\n\nUnlike ordinary puppet shows, water puppetry takes place on a stage covered with water. The puppets are usually made of wood and painted in bright colors. Puppeteers stand behind a screen and control the puppets using long bamboo rods and strings under the water. Their movements make the puppets look as if they are swimming, dancing, or working.\n\nA water puppet show often tells stories about Vietnamese village life, historical events, and traditional legends. Some performances include funny characters, farming activities, and exciting dragon dances. Traditional musicians play instruments and sing during the show, making the performance more interesting.\n\nAlthough modern entertainment has become popular, water puppetry remains an important part of Vietnamese culture. It helps young people understand their traditions and introduces Vietnam's cultural heritage to international audiences. Therefore, protecting and developing this art form is important for future generations."
+    },
+    {
+      "id": "ta7_ck1_p5b_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "question": "Part V.B – Q6. Why should we protect water puppetry?",
+      "options": [
+        "A. To attract more farmers.",
+        "B. To preserve traditions.",
+        "C. To create modern games.",
+        "D. To teach foreign languages."
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 4 nêu: 'It helps young people understand their traditions and introduces Vietnam's cultural heritage... Therefore, protecting and developing this art form is important for future generations.' → To preserve traditions.",
+      "passage": "B. WATER PUPPETRY\n\nWater puppetry is a traditional form of art in Vietnam. It first appeared in the Red River Delta in Northern Vietnam many centuries ago. In the past, farmers often performed water puppet shows in village ponds during festivals. Today, this art has become a popular cultural attraction for both Vietnamese people and foreign visitors.\n\nUnlike ordinary puppet shows, water puppetry takes place on a stage covered with water. The puppets are usually made of wood and painted in bright colors. Puppeteers stand behind a screen and control the puppets using long bamboo rods and strings under the water. Their movements make the puppets look as if they are swimming, dancing, or working.\n\nA water puppet show often tells stories about Vietnamese village life, historical events, and traditional legends. Some performances include funny characters, farming activities, and exciting dragon dances. Traditional musicians play instruments and sing during the show, making the performance more interesting.\n\nAlthough modern entertainment has become popular, water puppetry remains an important part of Vietnamese culture. It helps young people understand their traditions and introduces Vietnam's cultural heritage to international audiences. Therefore, protecting and developing this art form is important for future generations."
+    },
+    {
+      "id": "ta7_ck1_p5c_tf",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Đúng / Sai",
+      "type": "true_false",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "context": "C. PAINTING\n\nPainting is one of the oldest forms of art in the world. People have used paintings to express their ideas, feelings, and experiences for thousands of years. Today, painting is not only a way to create beautiful pictures but also an important part of many cultures. People can enjoy paintings in art galleries, museums, and public spaces.\n\nThere are different types of painting, such as landscape painting, portrait painting, and abstract art. Landscape paintings show natural places like mountains, rivers, and forests. Portrait paintings focus on people and their faces. Abstract paintings use colors, shapes, and lines to express ideas without showing real objects clearly.\n\nPainting can also bring many benefits to people. It helps them relax, develop their creativity, and express emotions. Some schools organize art activities to encourage students to explore their talents. Students do not need to be professional artists to enjoy painting. They can simply use pencils, brushes, and different colors to create their own pictures.\n\nAlthough some people think painting is only for talented artists, everyone can try it. With practice and imagination, people can create meaningful works of art and enjoy this activity in their daily lives.",
+      "question": "Part V.C – Read \"PAINTING\" and decide if each statement is True (Đúng) or False (Sai):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Portrait paintings mainly show natural places such as rivers and forests.",
+          "answer": false,
+          "explanation": "SAI: Tranh phong cảnh (Landscape paintings) mới vẽ thiên nhiên (mountains, rivers, forests); còn tranh chân dung (Portrait paintings) tập trung vào con người và khuôn mặt."
+        },
+        {
+          "key": "b",
+          "statement": "Abstract art uses colors, shapes, and lines to express ideas.",
+          "answer": true,
+          "explanation": "ĐÚNG: Đoạn 2 nêu rõ 'Abstract paintings use colors, shapes, and lines to express ideas without showing real objects clearly'."
+        },
+        {
+          "key": "c",
+          "statement": "Painting can help people relax and develop creativity.",
+          "answer": true,
+          "explanation": "ĐÚNG: Đoạn 3 nêu rõ 'It helps them relax, develop their creativity, and express emotions'."
+        },
+        {
+          "key": "d",
+          "statement": "Only professional artists can enjoy painting.",
+          "answer": false,
+          "explanation": "SAI: Đoạn 3–4 khẳng định 'Students do not need to be professional artists to enjoy painting' và 'everyone can try it'."
+        }
+      ]
+    },
+    {
+      "id": "ta7_ck1_p5c_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "question": "Part V.C – Q5. Where can people see paintings?",
+      "options": [
+        "A. Train stations.",
+        "B. Sports centers.",
+        "C. Shopping markets.",
+        "D. Art galleries."
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 1 nêu rõ: 'People can enjoy paintings in art galleries, museums, and public spaces.' → Art galleries.",
+      "passage": "C. PAINTING\n\nPainting is one of the oldest forms of art in the world. People have used paintings to express their ideas, feelings, and experiences for thousands of years. Today, painting is not only a way to create beautiful pictures but also an important part of many cultures. People can enjoy paintings in art galleries, museums, and public spaces.\n\nThere are different types of painting, such as landscape painting, portrait painting, and abstract art. Landscape paintings show natural places like mountains, rivers, and forests. Portrait paintings focus on people and their faces. Abstract paintings use colors, shapes, and lines to express ideas without showing real objects clearly.\n\nPainting can also bring many benefits to people. It helps them relax, develop their creativity, and express emotions. Some schools organize art activities to encourage students to explore their talents. Students do not need to be professional artists to enjoy painting. They can simply use pencils, brushes, and different colors to create their own pictures.\n\nAlthough some people think painting is only for talented artists, everyone can try it. With practice and imagination, people can create meaningful works of art and enjoy this activity in their daily lives."
+    },
+    {
+      "id": "ta7_ck1_p5c_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "V. Reading Comprehension (Đọc hiểu)",
+      "question": "Part V.C – Q6. What can painting help students develop?",
+      "options": [
+        "A. Their cooking skills.",
+        "B. Their driving skills.",
+        "C. Their creativity.",
+        "D. Their speaking speed."
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 3 nêu rõ: 'It helps them relax, develop their creativity, and express emotions.' → Their creativity.",
+      "passage": "C. PAINTING\n\nPainting is one of the oldest forms of art in the world. People have used paintings to express their ideas, feelings, and experiences for thousands of years. Today, painting is not only a way to create beautiful pictures but also an important part of many cultures. People can enjoy paintings in art galleries, museums, and public spaces.\n\nThere are different types of painting, such as landscape painting, portrait painting, and abstract art. Landscape paintings show natural places like mountains, rivers, and forests. Portrait paintings focus on people and their faces. Abstract paintings use colors, shapes, and lines to express ideas without showing real objects clearly.\n\nPainting can also bring many benefits to people. It helps them relax, develop their creativity, and express emotions. Some schools organize art activities to encourage students to explore their talents. Students do not need to be professional artists to enjoy painting. They can simply use pencils, brushes, and different colors to create their own pictures.\n\nAlthough some people think painting is only for talented artists, everyone can try it. With practice and imagination, people can create meaningful works of art and enjoy this activity in their daily lives."
+    },
+    {
+      "id": "ta7_ck1_p6_01",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q1. Use the correct form of the word given:\nHer ____________ was much improved after she started exercising. (health)",
+      "modelAnswer": "**Đáp án:** `health`\n\n**Giải thích:** Sau tính từ sở hữu `Her` cần một danh từ → giữ nguyên danh từ **health** (sức khỏe).",
+      "keyPoints": [
+        "Điền đúng từ: health",
+        "Xác định đúng từ loại: danh từ sau 'Her'"
+      ],
+      "explanation": "Sau tính từ sở hữu 'Her' cần danh từ → health."
+    },
+    {
+      "id": "ta7_ck1_p6_02",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q2. Use the correct form of the word given:\nFresh fruit and vegetables form an important part of a ____________ diet. (health)",
+      "modelAnswer": "**Đáp án:** `healthy`\n\n**Giải thích:** Đứng trước danh từ `diet` (chế độ ăn) cần một tính từ bổ nghĩa → **healthy** (lành mạnh). Cụm từ: *a healthy diet*.",
+      "keyPoints": [
+        "Điền đúng từ: healthy",
+        "Xác định đúng từ loại: tính từ bổ nghĩa cho danh từ 'diet'"
+      ],
+      "explanation": "Trước danh từ 'diet' dùng tính từ → healthy."
+    },
+    {
+      "id": "ta7_ck1_p6_03",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q3. Use the correct form of the word given:\nIt's ____________ to eat fatty foods all the time. (health)",
+      "modelAnswer": "**Đáp án:** `unhealthy`\n\n**Giải thích:** Cấu trúc `It is + adj + to V`. Dựa theo nghĩa 'ăn đồ ăn nhiều chất béo suốt ngày là không tốt cho sức khỏe' → dùng tính từ phủ định **unhealthy**.",
+      "keyPoints": [
+        "Điền đúng từ: unhealthy",
+        "Nhận biết đúng nghĩa phủ định (un- + healthy)"
+      ],
+      "explanation": "Cấu trúc It's + adj + to V, mang nghĩa không tốt cho sức khỏe → unhealthy."
+    },
+    {
+      "id": "ta7_ck1_p6_04",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q4. Use the correct form of the word given:\nIf you want to stay fit and have more energy, you should try to eat ____________. (health)",
+      "modelAnswer": "**Đáp án:** `healthily`\n\n**Giải thích:** Đứng sau động từ thường `eat` (ăn) cần một **trạng từ** chỉ cách thức → **healthily** (một cách lành mạnh).\n*(Lưu ý: không viết 'healthy foods' vì bài Word Form chỉ biến đổi hình thái của 1 từ cho sẵn.)*",
+      "keyPoints": [
+        "Điền đúng từ: healthily",
+        "Xác định đúng từ loại: trạng từ bổ nghĩa cho động từ 'eat'"
+      ],
+      "explanation": "Sau động từ 'eat' cần trạng từ chỉ cách thức → healthily."
+    },
+    {
+      "id": "ta7_ck1_p6_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q5. Use the correct form of the word given:\nSome businesses have agreed to ____________ computers to schools. (donation)",
+      "modelAnswer": "**Đáp án:** `donate`\n\n**Giải thích:** Cấu trúc `agree to + V (nguyên mẫu)` (đồng ý làm gì) → động từ của *donation* là **donate** (quyên góp, trao tặng).",
+      "keyPoints": [
+        "Điền đúng từ: donate",
+        "Áp dụng đúng cấu trúc agree to + V nguyên mẫu"
+      ],
+      "explanation": "Sau 'agree to' cần động từ nguyên mẫu → donate."
+    },
+    {
+      "id": "ta7_ck1_p6_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q6. Use the correct form of the word given:\n____________ of food and clothing are gratefully accepted. (donate)",
+      "modelAnswer": "**Đáp án:** `Donations`\n\n**Giải thích:** Đứng đầu câu làm chủ ngữ, phía sau động từ to be chia số nhiều `are` → cần **danh từ số nhiều** viết hoa chữ cái đầu: **Donations** (những khoản quyên góp).",
+      "keyPoints": [
+        "Điền đúng từ: Donations (số nhiều, viết hoa chữ đầu)",
+        "Chia đúng số nhiều khớp với động từ 'are'"
+      ],
+      "explanation": "Làm chủ ngữ đầu câu đi với 'are' → danh từ số nhiều Donations."
+    },
+    {
+      "id": "ta7_ck1_p6_07",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q7. Use the correct form of the word given:\nWe ____________ old clothes to poor children last winter. (donate)",
+      "modelAnswer": "**Đáp án:** `donated`\n\n**Giải thích:** Có dấu hiệu thời gian quá khứ `last winter` (mùa đông năm ngoái) → chia động từ ở thì **Quá khứ đơn**: **donated**.",
+      "keyPoints": [
+        "Điền đúng từ: donated",
+        "Nhận biết đúng thì Quá khứ đơn nhờ 'last winter'"
+      ],
+      "explanation": "Có 'last winter' → chia thì Quá khứ đơn → donated."
+    },
+    {
+      "id": "ta7_ck1_p6_08",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q8. Use the correct form of the word given:\nMany teenagers enjoy ____________ at events to help their community. (volunteer)",
+      "modelAnswer": "**Đáp án:** `volunteering`\n\n**Giải thích:** Cấu trúc `enjoy + V-ing` (thích làm việc gì) → **volunteering** (làm tình nguyện).",
+      "keyPoints": [
+        "Điền đúng từ: volunteering",
+        "Áp dụng đúng cấu trúc enjoy + V-ing"
+      ],
+      "explanation": "Sau động từ 'enjoy' dùng V-ing → volunteering."
+    },
+    {
+      "id": "ta7_ck1_p6_09",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q9. Use the correct form of the word given:\nTaking part in community services is a ____________ activity at our school. (volunteer)",
+      "modelAnswer": "**Đáp án:** `voluntary`\n\n**Giải thích:** Đứng trước danh từ `activity` (hoạt động) cần một **tính từ** → **voluntary** (tự nguyện, tình nguyện).",
+      "keyPoints": [
+        "Điền đúng từ: voluntary",
+        "Xác định đúng từ loại: tính từ bổ nghĩa cho danh từ 'activity'"
+      ],
+      "explanation": "Trước danh từ 'activity' cần tính từ → voluntary."
+    },
+    {
+      "id": "ta7_ck1_p6_10",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q10. Use the correct form of the word given:\nThe students joined the cleaning project ____________, not because they were forced to. (volunteer)",
+      "modelAnswer": "**Đáp án:** `voluntarily`\n\n**Giải thích:** Cần một **trạng từ** bổ nghĩa cho động từ `joined` (tham gia một cách tự nguyện, không bị ép buộc) → **voluntarily**.",
+      "keyPoints": [
+        "Điền đúng từ: voluntarily",
+        "Xác định đúng từ loại: trạng từ bổ nghĩa cho động từ 'joined'"
+      ],
+      "explanation": "Bổ nghĩa cho động từ 'joined' cần trạng từ → voluntarily."
+    },
+    {
+      "id": "ta7_ck1_p6_11",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q11. Use the correct form of the word given:\nMonet is one of my favourite ____________. (art)",
+      "modelAnswer": "**Đáp án:** `artists`\n\n**Giải thích:** Cấu trúc `one of + (tính từ sở hữu/the) + danh từ chỉ người số nhiều`. Monet là họa sĩ/nghệ sĩ → **artists** (những nghệ sĩ).",
+      "keyPoints": [
+        "Điền đúng từ: artists (số nhiều)",
+        "Áp dụng đúng cấu trúc one of + danh từ số nhiều"
+      ],
+      "explanation": "Cấu trúc 'one of my favourite + N (số nhiều chỉ người)' → artists."
+    },
+    {
+      "id": "ta7_ck1_p6_12",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q12. Use the correct form of the word given:\nHis friends are all ____________, they're painters, musicians, and writers. (art)",
+      "modelAnswer": "**Đáp án:** `artists`\n\n**Giải thích:** Chủ ngữ số nhiều `His friends are all` và vế sau liệt kê họa sĩ, nhạc sĩ, nhà văn → cần danh từ chỉ người số nhiều **artists** (các nghệ sĩ).",
+      "keyPoints": [
+        "Điền đúng từ: artists (số nhiều)",
+        "Khớp chủ ngữ số nhiều 'His friends are all'"
+      ],
+      "explanation": "Danh từ chỉ người số nhiều tương ứng 'His friends are all' → artists."
+    },
+    {
+      "id": "ta7_ck1_p6_13",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q13. Use the correct form of the word given:\nShe is very ____________, she can play both the piano and the violin. (music)",
+      "modelAnswer": "**Đáp án:** `musical`\n\n**Giải thích:** Sau `be + very` cần một **tính từ** chỉ người có năng khiếu/đam mê âm nhạc → **musical**.",
+      "keyPoints": [
+        "Điền đúng từ: musical",
+        "Xác định đúng từ loại: tính từ sau 'is very'"
+      ],
+      "explanation": "Sau 'is very' cần tính từ (có năng khiếu âm nhạc) → musical."
+    },
+    {
+      "id": "ta7_ck1_p6_14",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q14. Use the correct form of the word given:\nThe piano is a popular ____________ instrument around the world. (music)",
+      "modelAnswer": "**Đáp án:** `musical`\n\n**Giải thích:** Cụm danh từ cố định trong Unit 4 (Music and Arts): **musical instrument** (nhạc cụ).",
+      "keyPoints": [
+        "Điền đúng từ: musical",
+        "Ghi nhớ cụm từ: musical instrument (nhạc cụ)"
+      ],
+      "explanation": "Cụm từ cố định 'musical instrument' → musical."
+    },
+    {
+      "id": "ta7_ck1_p6_15",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q15. Use the correct form of the word given:\nI love the ____________ of spicy street food. (tasteless)",
+      "modelAnswer": "**Đáp án:** `taste`\n\n**Giải thích:** Cấu trúc `the + N + of` (hương vị của đồ ăn đường phố cay). Danh từ gốc của *tasteless* là **taste** (hương vị).",
+      "keyPoints": [
+        "Điền đúng từ: taste",
+        "Xác định đúng từ loại: danh từ giữa 'the ... of'"
+      ],
+      "explanation": "Giữa 'the ... of' cần danh từ mang nghĩa hương vị → taste."
+    },
+    {
+      "id": "ta7_ck1_p6_16",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VI. Word Form (Dạng đúng của từ)",
+      "question": "Part VI – Q16. Use the correct form of the word given:\nMy mother prepared a ____________ dinner for the whole family after a long day at work. (tasteless)",
+      "modelAnswer": "**Đáp án:** `tasty`\n\n**Giải thích:** Trước danh từ `dinner` cần tính từ mang nghĩa tích cực 'ngon miệng' (trái nghĩa với *tasteless* = nhạt nhẽo) → **tasty**.",
+      "keyPoints": [
+        "Điền đúng từ: tasty",
+        "Chuyển đúng từ nghĩa phủ định 'tasteless' sang tính từ nghĩa tích cực 'tasty'"
+      ],
+      "explanation": "Trước danh từ 'dinner' dùng tính từ mang nghĩa ngon miệng → tasty."
+    },
+    {
+      "id": "ta7_ck1_p7_01",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VII. Dictionary Entry (Tra từ điển)",
+      "question": "Part VII – Q1. Look at the dictionary entry for \"lifestyle\". Complete the sentence with two or three words:\n______________________________ includes having a nutritious diet and good personal hygiene.",
+      "modelAnswer": "**Đáp án:** `A healthy lifestyle`\n\n**Giải thích:** Dựa vào ví dụ đầu tiên trong khung từ điển (`adopt a healthy lifestyle`) và vị trí đầu câu làm chủ ngữ (động từ `includes` chia số ít) → viết hoa chữ đầu: **A healthy lifestyle** (3 từ).",
+      "keyPoints": [
+        "Điền đúng cụm 3 từ: A healthy lifestyle",
+        "Viết hoa chữ cái đầu câu 'A'"
+      ],
+      "explanation": "Cụm collocation trong từ điển: a healthy lifestyle (một lối sống lành mạnh).",
+      "image": "/images/english7_ck1/dict_lifestyle.svg"
+    },
+    {
+      "id": "ta7_ck1_p7_02",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VII. Dictionary Entry (Tra từ điển)",
+      "question": "Part VII – Q2. Look at the dictionary entry for \"lifestyle\". Complete the sentence with two or three words:\nWhat is the government's role in helping people make healthy ______________________________?",
+      "modelAnswer": "**Đáp án:** `lifestyle choices` *(cũng có thể chấp nhận: `lifestyle changes`)*\n\n**Giải thích:** Dựa vào dòng thứ 3 trong khung từ điển (`lifestyle choices/changes`), kết hợp cụm động từ `make ... choices` (đưa ra những lựa chọn lối sống lành mạnh) → **lifestyle choices** (2 từ).",
+      "keyPoints": [
+        "Điền đúng cụm 2 từ: lifestyle choices (hoặc lifestyle changes)",
+        "Khớp cụm từ cố định 'make healthy lifestyle choices'"
+      ],
+      "explanation": "Dựa vào collocation 'lifestyle choices/changes' và động từ 'make' → lifestyle choices.",
+      "image": "/images/english7_ck1/dict_lifestyle.svg"
+    },
+    {
+      "id": "ta7_ck1_p7_03",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VII. Dictionary Entry (Tra từ điển)",
+      "question": "Part VII – Q3. Look at the dictionary entry for \"community\". Complete the sentence with two or three words:\nEfforts by ______________________________ to bring peace to the region have intensified over the past six months.",
+      "modelAnswer": "**Đáp án:** `the international community`\n\n**Giải thích:** Dựa vào mục thứ 2 trong khung từ điển (`the international community = the countries of the world as a group`) — ngữ cảnh 'mang lại hòa bình cho khu vực' phù hợp với **the international community** (3 từ).",
+      "keyPoints": [
+        "Điền đúng cụm 3 từ: the international community",
+        "Phù hợp ngữ cảnh 'bring peace to the region'"
+      ],
+      "explanation": "Cụm collocation trong từ điển: the international community (cộng đồng quốc tế).",
+      "image": "/images/english7_ck1/dict_community.svg"
+    },
+    {
+      "id": "ta7_ck1_p7_04",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VII. Dictionary Entry (Tra từ điển)",
+      "question": "Part VII – Q4. Look at the dictionary entry for \"community\". Complete the sentence with two or three words:\nMy parents raised money to help the ______________________________ two months ago.",
+      "modelAnswer": "**Đáp án:** `local community`\n\n**Giải thích:** Đã có sẵn mạo từ `the` trước chỗ trống. Dựa vào ví dụ đầu tiên trong khung từ điển (`The local community supported us...`) → điền **local community** (2 từ: cộng đồng địa phương).",
+      "keyPoints": [
+        "Điền đúng cụm 2 từ: local community",
+        "Không lặp lại từ 'the' đã có sẵn trong đề"
+      ],
+      "explanation": "Đã có 'the' phía trước → chỉ điền 'local community' (2 từ).",
+      "image": "/images/english7_ck1/dict_community.svg"
+    },
+    {
+      "id": "ta7_ck1_p8_01",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.A – Q1. Make a question with How many / How much for the underlined part:\nThere are __twenty students__ in my English class.\n→ ___________________________________________________________?",
+      "modelAnswer": "**Đáp án chuẩn:** `How many students are there in your English class?`\n\n**Công thức:** `How many + N (đếm được số nhiều) + are there + ...?`\n*(Lưu ý đổi 'my' → 'your' khi chuyển câu trần thuật sang câu hỏi.)*",
+      "keyPoints": [
+        "Dùng đúng 'How many students'",
+        "Đảo trợ động từ đúng: 'are there'",
+        "Đổi đại từ sở hữu 'my' → 'your'"
+      ],
+      "explanation": "'students' đếm được số nhiều → How many students are there in your English class?"
+    },
+    {
+      "id": "ta7_ck1_p8_02",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.A – Q2. Make a question with How many / How much for the underlined part:\nMy mother bought __two kilos of beef__ yesterday.\n→ ___________________________________________________________?",
+      "modelAnswer": "**Đáp án chuẩn:**\n- `How many kilos of beef did your mother buy yesterday?` *(khớp chính xác đơn vị đếm được 'kilos')*\n- *(Cũng chấp nhận nếu hỏi lượng thịt bò trực tiếp: `How much beef did your mother buy yesterday?`)*\n\n**Công thức (Quá khứ đơn):** `How many + N(s) / How much + N(không đếm được) + did + S + V (nguyên mẫu) + ...?`\n*(Lưu ý: không dùng 'How much kilos' và nhớ đưa 'bought' về nguyên mẫu 'buy' sau 'did'.)*",
+      "keyPoints": [
+        "Dùng 'How many kilos of beef' (hoặc 'How much beef')",
+        "Mượn trợ động từ quá khứ 'did' và đưa động từ về nguyên mẫu 'buy'",
+        "Đổi 'My mother' → 'your mother'"
+      ],
+      "explanation": "Chú ý: 'kilos' đếm được nên phải dùng 'How many kilos of beef'; thì Quá khứ đơn mượn 'did' + 'buy'."
+    },
+    {
+      "id": "ta7_ck1_p8_03",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.A – Q3. Make a question with How many / How much for the underlined part:\nShe drinks __three glasses of milk__ every morning.\n→ ___________________________________________________________?",
+      "modelAnswer": "**Đáp án chuẩn:**\n- `How many glasses of milk does she drink every morning?`\n- *(Hoặc: `How much milk does she drink every morning?`)*\n\n**Công thức (Hiện tại đơn):** `How many + N(s) + does + she + V (nguyên mẫu) + ...?`",
+      "keyPoints": [
+        "Dùng 'How many glasses of milk' (hoặc 'How much milk')",
+        "Mượn trợ động từ 'does' và đưa 'drinks' về nguyên mẫu 'drink'"
+      ],
+      "explanation": "Thì Hiện tại đơn với chủ ngữ 'she' cần mượn 'does' và bỏ 's' ở động từ 'drink'."
+    },
+    {
+      "id": "ta7_ck1_p8_04",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.A – Q4. Make a question with How many / How much for the underlined part:\nWe need __some sugar__ to make this cake.\n→ ___________________________________________________________?",
+      "modelAnswer": "**Đáp án chuẩn:**\n- `How much sugar do we need to make this cake?`\n- *(Hoặc đổi ngôi: `How much sugar do you need to make this cake?`)*\n\n**Công thức:** `How much + N (không đếm được) + do + S + V (nguyên mẫu) + ...?`",
+      "keyPoints": [
+        "Dùng 'How much sugar' (vì 'sugar' không đếm được)",
+        "Mượn đúng trợ động từ 'do' trước chủ ngữ (do we / do you need)"
+      ],
+      "explanation": "'sugar' không đếm được → dùng How much sugar + do + we/you + need...?"
+    },
+    {
+      "id": "ta7_ck1_p8_05",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.A – Q5. Make a question with How many / How much for the underlined part:\nThere are __five bottles of cooking oil__ in the kitchen.\n→ ___________________________________________________________?",
+      "modelAnswer": "**Đáp án chuẩn:** `How many bottles of cooking oil are there in the kitchen?`\n\n**Công thức:** `How many + bottles of cooking oil + are there + in the kitchen?`\n*(Lưu ý không được quên đảo ngữ 'are there'.)*",
+      "keyPoints": [
+        "Dùng đúng 'How many bottles of cooking oil'",
+        "Đảo ngữ đầy đủ 'are there in the kitchen?'"
+      ],
+      "explanation": "'bottles' đếm được số nhiều và câu có 'There are' → How many bottles of cooking oil are there in the kitchen?"
+    },
+    {
+      "id": "ta7_ck1_p8_06",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q6. Rewrite the sentence using the given word:\nHe looks handsome. His father looks handsome. **(like)**\n→ He looks ___________________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `He looks handsome like his father.`\n*(Hoặc: `He looks like his father.`)*\n\n**Công thức:** `S + V (look/sound/smell...) + (adj) + like + N.`",
+      "keyPoints": [
+        "Viết đúng cấu trúc với 'like': He looks handsome like his father. (hoặc He looks like his father.)"
+      ],
+      "explanation": "Dùng 'like' (giống như) để so sánh sự tương đồng giữa hai người."
+    },
+    {
+      "id": "ta7_ck1_p8_07",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q7. Rewrite the sentence using the given word:\nMy school is similar to your school. **(like)**\n→ My school __________________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `My school is like your school.`\n*(Hoặc: `My school is like yours.`)*\n\n**Công thức:** `be similar to` = `be like`.",
+      "keyPoints": [
+        "Thay đúng 'is similar to' bằng 'is like'",
+        "Giữ đúng phần còn lại: My school is like your school. (hoặc yours)"
+      ],
+      "explanation": "Cấu trúc tương đương: be similar to = be like."
+    },
+    {
+      "id": "ta7_ck1_p8_08",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q8. Rewrite the sentence using the given word:\nMy new teacher is similar to my old teacher. **(like)**\n→ My new teacher _____________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `My new teacher is like my old teacher.`\n\n**Công thức:** `be similar to` = `be like`.",
+      "keyPoints": [
+        "Viết đúng: My new teacher is like my old teacher."
+      ],
+      "explanation": "Thay 'is similar to' bằng 'is like'."
+    },
+    {
+      "id": "ta7_ck1_p8_09",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q9. Rewrite the sentence using the given word:\nMark's music project is different from mine. **(like)**\n→ Mark's music project ________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `Mark's music project is not like mine.` *(hoặc `isn't like mine.`)*\n\n**Công thức:** `be different from` = `be not like` (không giống với).\n*(Lưu ý quan trọng: PHẢI có 'not' vì câu gốc dùng 'different from'.)*",
+      "keyPoints": [
+        "Có phủ định 'is not like' / 'isn't like'",
+        "Viết đủ câu: Mark's music project is not like mine."
+      ],
+      "explanation": "'different from' (khác với) tương đương 'not like' (không giống với) — không được thiếu 'not'."
+    },
+    {
+      "id": "ta7_ck1_p8_10",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q10. Rewrite the sentence using the given word:\nMai likes swimming. Lan likes playing chess. **(different from)**\n→ Mai's hobby ________________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `Mai's hobby is different from Lan's hobby.`\n*(Hoặc: `Mai's hobby is different from Lan's.`)*\n\n**Công thức:** `S1 + be + different from + S2` (so sánh cùng đối tượng là sở thích của Mai và sở thích của Lan).",
+      "keyPoints": [
+        "Chia đúng động từ 'is' theo chủ ngữ số ít 'Mai's hobby'",
+        "Dùng đúng 'different from Lan's hobby' (hoặc Lan's)"
+      ],
+      "explanation": "Hai đối tượng so sánh phải tương xứng: Mai's hobby ↔ Lan's hobby (hoặc Lan's)."
+    },
+    {
+      "id": "ta7_ck1_p8_11",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q11. Rewrite the sentence using the given word:\nThe characters in the play are not like the ones in the story. **(different from)**\n→ The characters in the play ___________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `The characters in the play are different from the ones in the story.`\n*(Hoặc: `The characters in the play are different from those in the story.`)*\n\n**Công thức:** `are not like` = `are different from`.",
+      "keyPoints": [
+        "Chia đúng 'are different from'",
+        "Giữ đối tượng so sánh tương xứng: 'the ones in the story' (hoặc 'those in the story')"
+      ],
+      "explanation": "Thay 'are not like' bằng 'are different from'."
+    },
+    {
+      "id": "ta7_ck1_p8_12",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q12. Rewrite the sentence using the given word:\nThe plots of the film are not the same as the novel. **(different from)**\n→ The plots of the film ________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `The plots of the film are different from the novel.`\n*(Hoặc chặt chẽ hơn: `The plots of the film are different from those of the novel.`)*\n\n**Công thức:** `be not the same as` = `be different from`.",
+      "keyPoints": [
+        "Chia đúng động từ số nhiều 'are different from'",
+        "Hoàn thiện đúng câu với 'the novel' (hoặc 'those of the novel')"
+      ],
+      "explanation": "Cấu trúc tương đương: be not the same as = be different from."
+    },
+    {
+      "id": "ta7_ck1_p8_13",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q13. Rewrite the sentence using the given word:\nLife in the city is not the same as life in the countryside. **(different from)**\n→ Life in the city _____________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `Life in the city is different from life in the countryside.`\n\n**Công thức:** `is not the same as` = `is different from`.",
+      "keyPoints": [
+        "Viết đúng: Life in the city is different from life in the countryside."
+      ],
+      "explanation": "Thay 'is not the same as' bằng 'is different from'."
+    },
+    {
+      "id": "ta7_ck1_p8_14",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q14. Rewrite the sentence using the given words:\nLan is taller than Hoa. **(not as...as)**\n→ Hoa ________________________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `Hoa is not as tall as Lan.` *(hoặc `Hoa isn't as tall as Lan.`)*\n\n**Công thức:** `A + be + adj-er + than + B` ⇔ `B + be + not as + adj (nguyên thể) + as + A`.\n*(Lưu ý: đưa 'taller' về tính từ nguyên thể 'tall', và đổi chủ ngữ cuối thành 'Lan'.)*",
+      "keyPoints": [
+        "Dùng đúng tính từ nguyên thể 'tall' (KHÔNG dùng 'taller')",
+        "Viết đúng chủ–tân ngữ đảo chiều: Hoa is not as tall as Lan."
+      ],
+      "explanation": "Trong so sánh 'not as + adj + as' luôn dùng tính từ nguyên thể 'tall', và đảo vị trí Lan ↔ Hoa."
+    },
+    {
+      "id": "ta7_ck1_p8_15",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q15. Rewrite the sentence using the given words:\nEnglish test is easier than Maths test. **(not as...as)**\n→ Maths test __________________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `Maths test is not as easy as English test.` *(hoặc `Maths test isn't as easy as English test.`)*\n\n**Công thức:** `A is easier than B` ⇔ `B is not as easy as A`.\n*(Lưu ý: đưa 'easier' về tính từ nguyên thể 'easy'.)*",
+      "keyPoints": [
+        "Đưa đúng 'easier' về tính từ nguyên thể 'easy'",
+        "Viết đủ câu: Maths test is not as easy as English test."
+      ],
+      "explanation": "Sau 'not as ... as' dùng tính từ nguyên thể 'easy' (không dùng 'easier')."
+    },
+    {
+      "id": "ta7_ck1_p8_16",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q16. Rewrite the sentence using the given words:\nMy house is new. Your house is new. **(as...as)**\n→ My house ___________________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `My house is as new as your house.`\n*(Hoặc: `My house is as new as yours.`)*\n\n**Công thức:** `S1 + be + as + adj + as + S2`.",
+      "keyPoints": [
+        "Dùng đúng cấu trúc so sánh ngang bằng 'is as new as'",
+        "Hoàn thiện câu: My house is as new as your house. (hoặc yours)"
+      ],
+      "explanation": "So sánh ngang bằng: S1 + be + as + adj + as + S2 → My house is as new as your house."
+    },
+    {
+      "id": "ta7_ck1_p8_17",
+      "subject": "tieng_anh",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "tienganh7_cuoi_hk1",
+      "part": "Tự luận",
+      "type": "short_essay",
+      "topic": "VIII. Sentence Rewriting (Viết lại câu)",
+      "question": "Part VIII.B – Q17. Rewrite the sentence using the given words:\nThe red skirt costs 200,000 VND. The blue skirt costs 200,000 VND. **(as...as)**\n→ The red skirt _______________________________________________.",
+      "modelAnswer": "**Đáp án chuẩn:** `The red skirt is as expensive as the blue skirt.`\n*(Cũng chấp nhận: `The red skirt is as expensive as the blue one.`)*\n\n**Công thức:** Hai vật có cùng giá tiền → `S1 + is + as expensive as + S2`.\n*(Lưu ý: không viết 'same expensive as'.)*",
+      "keyPoints": [
+        "Dùng đúng cấu trúc 'is as expensive as'",
+        "Viết đủ câu: The red skirt is as expensive as the blue skirt."
+      ],
+      "explanation": "So sánh giá ngang bằng với 'as...as': is as expensive as (không dùng 'same' trước tính từ)."
+    }
+  ]
+}

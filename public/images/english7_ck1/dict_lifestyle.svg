@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 235" width="560" height="235">
+  <title>Dictionary entry: lifestyle</title>
+  <rect x="2" y="2" width="556" height="231" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="2" y="2" width="556" height="44" rx="12" fill="#eff6ff"/>
+  <rect x="2" y="34" width="556" height="12" fill="#eff6ff"/>
+  <line x1="2" y1="46" x2="558" y2="46" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="20" y="31" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="20" font-weight="800" fill="#1e3a8a">lifestyle</text>
+  <text x="108" y="31" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-style="italic" fill="#475569">noun</text>
+  <text x="162" y="31" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" fill="#1d4ed8">🔊 /ˈlaɪfstaɪl/</text>
+  <rect x="498" y="13" width="42" height="22" rx="6" fill="#2563eb"/>
+  <text x="519" y="29" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">A2</text>
+
+  <text x="20" y="74" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">1 ★ <tspan fill="#475569" font-weight="600">[countable, uncountable]</tspan> <tspan font-style="italic" font-weight="400" fill="#1e293b">the way in which a person or a group</tspan></text>
+  <text x="20" y="95" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">of people lives and works.</text>
+
+  <circle cx="32" cy="126" r="3.2" fill="#2563eb"/>
+  <text x="44" y="131" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-style="italic" fill="#334155">Many people are trying to adopt <tspan font-weight="700" font-style="normal" fill="#0f172a">a healthy lifestyle</tspan> these days.</text>
+
+  <circle cx="32" cy="158" r="3.2" fill="#2563eb"/>
+  <text x="44" y="163" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-style="italic" fill="#334155">Too many children are <tspan font-weight="700" font-style="normal" fill="#0f172a">living a completely sedentary lifestyle</tspan>.</text>
+
+  <circle cx="32" cy="190" r="3.2" fill="#2563eb"/>
+  <text x="44" y="195" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">lifestyle choices/changes</text>
+</svg>

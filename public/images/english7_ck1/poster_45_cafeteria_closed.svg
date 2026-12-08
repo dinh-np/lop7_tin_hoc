@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <title>Notice: Sorry Cafeteria Closed Until Monday</title>
+  <rect x="2" y="2" width="316" height="206" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Hanging string & nail -->
+  <circle cx="160" cy="24" r="5" fill="#475569"/>
+  <line x1="160" y1="24" x2="105" y2="62" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="160" y1="24" x2="215" y2="62" stroke="#64748b" stroke-width="2.5"/>
+  <!-- Wooden/board sign -->
+  <rect x="46" y="60" width="228" height="126" rx="8" fill="#fefce8" stroke="#334155" stroke-width="3"/>
+  <rect x="54" y="68" width="212" height="110" rx="4" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="160" y="96" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="18" font-weight="800" fill="#dc2626" letter-spacing="1.5">SORRY</text>
+  <text x="160" y="121" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" letter-spacing="1">CAFETERIA</text>
+  <text x="160" y="145" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" letter-spacing="1">CLOSED</text>
+  <text x="160" y="168" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8" letter-spacing="1">UNTIL MONDAY</text>
+</svg>

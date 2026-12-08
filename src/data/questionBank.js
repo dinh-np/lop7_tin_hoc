@@ -7,20 +7,14 @@ import { lichSuDiaLiQuestions } from './lichSuDiaLiQuestions';
 import { gdcdQuestions } from './gdcdQuestions';
 import { khoaHocTuNhienQuestions } from './khoaHocTuNhienQuestions';
 import { nguVanQuestions } from './nguVanQuestions';
+export { nguVanQuestions };
 // When adding new subjects, import here:
 import { toanQuestions } from './toanQuestions';
-
-// Placeholder banks for new subjects (to be filled with real questions)
-// khoaHocTuNhienQuestions — imported above from ./khoaHocTuNhienQuestions.js
-export { nguVanQuestions }; // imported above from ./nguVanQuestions.js
-export const tiengAnhQuestions = Array.from({ length: 114 }, (_, i) => ({
-  id: `ta7_ph_${i}`,
-  subject: 'tieng_anh',
-  type: 'multiple_choice',
-  question: 'Đang tải dữ liệu từ Firestore, vui lòng đợi...',
-  options: ['...', '...', '...', '...'],
-  answer: 0,
-}));
+import {
+  tiengAnhQuestions,
+  normalizeTiengAnhFirestoreQuestions,
+} from './tiengAnhQuestions';
+export { tiengAnhQuestions };
 // lichSuDiaLiQuestions — imported above from ./lichSuDiaLiQuestions.js
 // gdcdQuestions — imported above from ./gdcdQuestions.js
 import { congNgheQuestions } from './congNgheQuestions';
@@ -82,11 +76,13 @@ export const syncSubjectData = async (subjectId) => {
   if (subjectId === 'tieng_anh') {
     const questionsFromDb = await fetchSubjectDataFromFirestore('tienganh7_gki');
     if (questionsFromDb && Array.isArray(questionsFromDb) && questionsFromDb.length > 0) {
-      questionsBySubject[subjectId] = questionsFromDb.map((q) => ({
-        ...q,
-        subject: 'tieng_anh',
-      }));
-      return true;
+      const localIds = new Set(tiengAnhQuestions.map((q) => String(q.id)));
+      const giuaHk1Questions = normalizeTiengAnhFirestoreQuestions(questionsFromDb, localIds);
+      if (giuaHk1Questions.length > 0) {
+        // Ghép song song Giữa HK1 (Firestore) + Cuối HK1 (local) — KHÔNG ghi đè mất dữ liệu local
+        questionsBySubject[subjectId] = [...giuaHk1Questions, ...tiengAnhQuestions];
+        return true;
+      }
     }
   }
   // Lịch sử & Địa lí 7 hiện dùng bộ đề cương Cuối HK1 tại src/data/subjects/ls_dl7_cuoi_hk1.json

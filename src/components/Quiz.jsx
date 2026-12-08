@@ -3,6 +3,7 @@ import { getQuestionsForSubject } from '../data/questionBank';
 import { ShortEssayQuestion } from './QuestionRenderer';
 import TrueFalseQuestion from './TrueFalseQuestion';
 import SplitView from './SplitView';
+import { renderFormattedText } from '../lib/formatText';
 
 export default function Quiz({ subjectId, part = 'all', term = 'all', termLabel = '' }) {
   const questions = getQuestionsForSubject(subjectId, part, term);
@@ -142,7 +143,7 @@ export default function Quiz({ subjectId, part = 'all', term = 'all', termLabel 
 
       <SplitView passage={isTrueFalse ? null : currentQuestion.passage}>
       {/* Question */}
-      {!isTrueFalse && <p className="question-text">{currentQuestion.question}</p>}
+      {!isTrueFalse && <p className="question-text">{renderFormattedText(currentQuestion.question)}</p>}
       {!isTrueFalse && currentQuestion.image && (
         <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
       )}
@@ -167,7 +168,7 @@ export default function Quiz({ subjectId, part = 'all', term = 'all', termLabel 
               onClick={() => handleAnswer(idx)}
               disabled={selectedAnswer !== null}
             >
-              {opt}
+              {renderFormattedText(opt)}
             </button>
           );
         })}

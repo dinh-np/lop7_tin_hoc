@@ -3,6 +3,7 @@ import { getQuestionsForSubject } from '../data/questionBank';
 import { ShortEssayQuestion } from './QuestionRenderer';
 import TrueFalseQuestion from './TrueFalseQuestion';
 import SplitView from './SplitView';
+import { renderFormattedText } from '../lib/formatText';
 import { scoreTrueFalse } from '../lib/trueFalse';
 import { saveSubmission, saveWrongAnswers, isFirebaseConfigured } from '../lib/firebase';
 import { batchDiagnose, isGeminiConfigured } from '../lib/gemini';
@@ -277,14 +278,14 @@ export default function Exam({
                   <TrueFalseQuestion question={question} subjectId={subjectId} mode="result" value={studentAnswer || {}} />
                 ) : (
                 <>
-                <p style={{ fontWeight: 600, marginBottom: 8, fontSize: '0.95rem' }}>{question.question}</p>
+                <p style={{ fontWeight: 600, marginBottom: 8, fontSize: '0.95rem' }}>{renderFormattedText(question.question)}</p>
                 {Array.isArray(question.options) ? (
                   <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 10 }}>
                     <span style={{ padding: '4px 12px', borderRadius: 99, background: 'var(--danger-light)', color: 'var(--danger)', fontSize: '0.82rem', fontWeight: 600 }}>
-                      ✗ {studentAnswer >= 0 ? question.options[studentAnswer] : 'Bỏ trống'}
+                      ✗ {studentAnswer >= 0 ? renderFormattedText(question.options[studentAnswer]) : 'Bỏ trống'}
                     </span>
                     <span style={{ padding: '4px 12px', borderRadius: 99, background: 'var(--success-light)', color: 'var(--success)', fontSize: '0.82rem', fontWeight: 600 }}>
-                      ✓ {question.options[question.answer]}
+                      ✓ {renderFormattedText(question.options[question.answer])}
                     </span>
                   </div>
                 ) : (
@@ -385,7 +386,7 @@ export default function Exam({
           </div>
 
           <SplitView passage={isTrueFalseQ ? null : currentQuestion.passage}>
-            {!isTrueFalseQ && <p className="question-text">{currentQuestion.question}</p>}
+            {!isTrueFalseQ && <p className="question-text">{renderFormattedText(currentQuestion.question)}</p>}
             {!isTrueFalseQ && currentQuestion.image && (
               <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
             )}
@@ -430,7 +431,7 @@ export default function Exam({
                           {['A', 'B', 'C', 'D'][idx]}.
                         </span>
                       )}
-                      {opt}
+                      {renderFormattedText(opt)}
                     </button>
                   );
                 })}
@@ -516,7 +517,7 @@ export default function Exam({
         </div>
 
         <SplitView passage={currentQuestion.type === 'true_false' ? null : currentQuestion.passage}>
-        {currentQuestion.type !== 'true_false' && <p className="question-text">{currentQuestion.question}</p>}
+        {currentQuestion.type !== 'true_false' && <p className="question-text">{renderFormattedText(currentQuestion.question)}</p>}
         {currentQuestion.type !== 'true_false' && currentQuestion.image && (
           <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
         )}
@@ -550,7 +551,7 @@ export default function Exam({
               <span style={{ fontWeight: 700, marginRight: 8, color: 'var(--text-3)' }}>
                 {['A', 'B', 'C', 'D'][idx]}.
               </span>
-              {opt}
+              {renderFormattedText(opt)}
             </button>
           ))}
         </div>
