@@ -14,7 +14,7 @@ description: >-
 questionBank.js (index)
   ├── tinHocQuestions.js         → 'tin_hoc'
   ├── petB1Questions.js          → 'pet_b1'
-  ├── khoaHocTuNhienQuestions.js → 'khoa_hoc_tu_nhien' (subjects/khtn7.json)
+  ├── khoaHocTuNhienQuestions.js → 'khoa_hoc_tu_nhien' (subjects/khtn7.json [64 Giữa HK1] + khtn7_cuoi_hk1.json [61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL])
   ├── lichSuDiaLiQuestions.js    → 'lich_su_dia_li'    (subjects/ls_dl7_cuoi_hk1.json [49 câu Cuối HK1: 44 TN + 1 Đ/S + 4 TL])
   ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json [46 Giữa HK1] + subjects/gdcd7_cuoi_hk1.json [30 Cuối HK1 / 2 đề])
   ├── terms.js                   → chuẩn 4 kỳ học (HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy)
@@ -113,7 +113,7 @@ data?.candidates?.[0]?.content?.parts?.[0]?.text
 - Chọn đề để render `<Exam examId=... />`
 
 ### `<TrueFalseQuestion question subjectId mode value onChange onComplete showBookmark />`
-- Component độc lập xử lý câu hỏi Đúng / Sai (`type: 'true_false'`).
+- Component độc lập xử lý câu hỏi Đúng / Sai (`type: 'true_false'`), hỗ trợ hiển thị cả `context`/`passage` và `question.image` (câu có hình sơ đồ/đồ thị hiển thị toàn chiều rộng để dễ quan sát).
 - `mode`:
   - `'practice'`: làm từng ý, hiện phản hồi ngay khi chọn ("Chính xác" / "Chưa đúng") kèm hộp "Tại sao Đúng/Sai", nút "Kiểm tra đáp án" hiện tất cả, nút "Thêm vào Sổ Tay Sai".
   - `'review'`: dùng trong màn hình Sổ Tay Sai, tự động xóa khỏi localStorage khi HS làm đúng toàn bộ 4 ý.

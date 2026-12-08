@@ -386,7 +386,7 @@ export default function Exam({
 
           <SplitView passage={isTrueFalseQ ? null : currentQuestion.passage}>
             {!isTrueFalseQ && <p className="question-text">{currentQuestion.question}</p>}
-            {currentQuestion.image && (
+            {!isTrueFalseQ && currentQuestion.image && (
               <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
             )}
             {isTrueFalseQ ? (
@@ -517,7 +517,7 @@ export default function Exam({
 
         <SplitView passage={currentQuestion.type === 'true_false' ? null : currentQuestion.passage}>
         {currentQuestion.type !== 'true_false' && <p className="question-text">{currentQuestion.question}</p>}
-        {currentQuestion.image && (
+        {currentQuestion.type !== 'true_false' && currentQuestion.image && (
           <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
         )}
 

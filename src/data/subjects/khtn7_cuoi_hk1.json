@@ -1,0 +1,1210 @@
+{
+  "test_id": "khtn7_cuoi_hk1",
+  "title": "Khoa học Tự nhiên 7 — Ôn tập cuối HK1",
+  "short_title": "Cuối HK1",
+  "subtitle": "Đề cương ôn tập kiểm tra cuối kì 1 (Trường TiH – THCS – THPT Nam Việt): 40 câu trắc nghiệm, 6 câu Đúng/Sai và 15 bài tự luận",
+  "subject": "khoa_hoc_tu_nhien",
+  "term": "HK1_CuoiKy",
+  "category": "Ôn tập cuối HK1",
+  "time_limit_minutes": 45,
+  "is_active": true,
+  "questions": [
+    {
+      "id": "khtn7_ck1_tn01",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phương pháp và kĩ năng học tập KHTN",
+      "question": "Câu 1. Con người có thể định lượng được các sự vật và hiện tượng tự nhiên dựa trên kĩ năng nào?",
+      "options": [
+        "A. Kĩ năng quan sát, phân loại.",
+        "B. Kĩ năng liên kết tri thức.",
+        "C. Kĩ năng dự báo.",
+        "D. Kĩ năng đo."
+      ],
+      "answer": 3,
+      "explanation": "Kĩ năng đo giúp con người xác định giá trị bằng số (định lượng) các đại lượng như chiều dài, khối lượng, thời gian, nhiệt độ... của sự vật và hiện tượng tự nhiên."
+    },
+    {
+      "id": "khtn7_ck1_tn02",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phương pháp và kĩ năng học tập KHTN",
+      "question": "Câu 2. Khẳng định nào dưới đây không đúng?",
+      "options": [
+        "A. Dự báo là kĩ năng cần thiết trong nghiên cứu khoa học tự nhiên.",
+        "B. Dự báo là kĩ năng không cần thiết của người làm nghiên cứu.",
+        "C. Dự báo là kĩ năng dự đoán điều gì sẽ xảy ra dựa vào quan sát, kiến thức, suy luận của con người,... về các sự vật, hiện tượng.",
+        "D. Dự báo thường được sử dụng trong bước dự đoán của phương pháp tìm hiểu tự nhiên."
+      ],
+      "answer": 1,
+      "explanation": "Khẳng định B sai vì dự báo là một trong các kĩ năng cơ bản và rất cần thiết trong nghiên cứu khoa học tự nhiên."
+    },
+    {
+      "id": "khtn7_ck1_tn03",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Nguyên tử và Nguyên tố hóa học",
+      "question": "Câu 3. Trong nguyên tử, hạt nào mang điện tích dương?",
+      "options": [
+        "A. Electron.",
+        "B. Proton.",
+        "C. Neutron.",
+        "D. Neutron và proton."
+      ],
+      "answer": 1,
+      "explanation": "Trong nguyên tử: proton (p) nằm ở hạt nhân mang điện tích dương (+1), electron (e) ở lớp vỏ mang điện tích âm (-1), còn neutron (n) không mang điện."
+    },
+    {
+      "id": "khtn7_ck1_tn04",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Nguyên tử và Nguyên tố hóa học",
+      "question": "Câu 4. Trong nguyên tử, hạt nào mang điện tích âm?",
+      "options": [
+        "A. Electron.",
+        "B. Proton.",
+        "C. Neutron.",
+        "D. Neutron và proton."
+      ],
+      "answer": 0,
+      "explanation": "Electron chuyển động xung quanh hạt nhân ở vỏ nguyên tử và mang điện tích âm (-1)."
+    },
+    {
+      "id": "khtn7_ck1_tn05",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Nguyên tử và Nguyên tố hóa học",
+      "question": "Câu 5. Nguyên tố hoá học có kí hiệu Cl là",
+      "options": [
+        "A. Chlorine.",
+        "B. Carbon.",
+        "C. Cobalt.",
+        "D. Calcium."
+      ],
+      "answer": 0,
+      "explanation": "Kí hiệu hóa học của Chlorine là Cl (Carbon là C, Cobalt là Co, Calcium là Ca)."
+    },
+    {
+      "id": "khtn7_ck1_tn06",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Nguyên tử và Nguyên tố hóa học",
+      "question": "Câu 6. Kí hiệu nào sau đây là kí hiệu hoá học của nguyên tố magnesium?",
+      "options": [
+        "A. MG.",
+        "B. Mg.",
+        "C. mg.",
+        "D. mG."
+      ],
+      "answer": 1,
+      "explanation": "Quy tắc viết kí hiệu hóa học gồm 2 chữ cái: chữ cái đầu viết in hoa, chữ cái thứ hai viết thường. Do đó kí hiệu của magnesium là Mg."
+    },
+    {
+      "id": "khtn7_ck1_tn07",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Bảng tuần hoàn các nguyên tố hóa học",
+      "question": "Câu 7. Tập hợp các nguyên tố hóa học có cùng số lớp electron trong nguyên tử theo hàng ngang được gọi là",
+      "options": [
+        "A. ô nguyên tố.",
+        "B. chu kì.",
+        "C. nhóm.",
+        "D. bảng tuần hoàn hóa học."
+      ],
+      "answer": 1,
+      "explanation": "Chu kì là dãy các nguyên tố xếp theo hàng ngang mà nguyên tử của chúng có cùng số lớp electron và số thứ tự chu kì bằng số lớp electron."
+    },
+    {
+      "id": "khtn7_ck1_tn08",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Bảng tuần hoàn các nguyên tố hóa học",
+      "question": "Câu 8. Tập hợp các nguyên tố hóa học theo cột dọc, có tính chất hóa học tương tự nhau, sắp xếp theo chiều tăng dần điện tích hạt nhân được gọi là",
+      "options": [
+        "A. ô nguyên tố.",
+        "B. chu kì.",
+        "C. nhóm.",
+        "D. bảng tuần hoàn hóa học."
+      ],
+      "answer": 2,
+      "explanation": "Nhóm là tập hợp các nguyên tố xếp theo cột dọc có tính chất hóa học tương tự nhau, sắp xếp theo chiều tăng dần điện tích hạt nhân."
+    },
+    {
+      "id": "khtn7_ck1_tn09",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "question": "Câu 9. Đơn chất là những chất được tạo nên từ bao nhiêu nguyên tố hóa học?",
+      "options": [
+        "A. 1 nguyên tố.",
+        "B. 2 nguyên tố trở lên.",
+        "C. 3 nguyên tố.",
+        "D. 4 nguyên tố."
+      ],
+      "answer": 0,
+      "explanation": "Đơn chất là chất được tạo nên từ một nguyên tố hóa học duy nhất (ví dụ: O₂, Cu, C, N₂)."
+    },
+    {
+      "id": "khtn7_ck1_tn10",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "question": "Câu 10. Hợp chất là những chất được tạo nên từ bao nhiêu nguyên tố hóa học?",
+      "options": [
+        "A. 1 nguyên tố.",
+        "B. 2 nguyên tố trở lên.",
+        "C. 3 nguyên tố.",
+        "D. 4 nguyên tố."
+      ],
+      "answer": 1,
+      "explanation": "Hợp chất là chất được tạo nên từ hai nguyên tố hóa học trở lên (ví dụ: H₂O, NaCl, CO₂, CaCO₃)."
+    },
+    {
+      "id": "khtn7_ck1_tn11",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "question": "Câu 11. Liên kết ion là liên kết giữa",
+      "options": [
+        "A. ion dương và ion dương.",
+        "B. ion dương và ion âm.",
+        "C. ion âm và ion âm.",
+        "D. giữa hai ion bất kì."
+      ],
+      "answer": 1,
+      "explanation": "Liên kết ion được hình thành do lực hút tĩnh điện giữa các ion mang điện tích trái dấu (ion dương và ion âm)."
+    },
+    {
+      "id": "khtn7_ck1_tn12",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "question": "Câu 12. Liên kết cộng hóa trị là liên kết được hình thành bởi",
+      "options": [
+        "A. sự dùng chung electron giữa hai nguyên tử.",
+        "B. sự dùng chung proton và neutron giữa hai nguyên tử.",
+        "C. sự dùng chung proton giữa hai nguyên tử.",
+        "D. sự dùng chung electron và proton giữa hai nguyên tử."
+      ],
+      "answer": 0,
+      "explanation": "Liên kết cộng hóa trị được hình thành bởi một hay nhiều cặp electron dùng chung giữa hai nguyên tử (thường là phi kim với phi kim)."
+    },
+    {
+      "id": "khtn7_ck1_tn13",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "question": "Câu 13. Hóa trị của nguyên tử O trong phân tử luôn là",
+      "options": [
+        "A. I.",
+        "B. II.",
+        "C. III.",
+        "D. IV."
+      ],
+      "answer": 1,
+      "explanation": "Theo quy ước trong SGK KHTN 7, nguyên tố Oxygen (O) trong các hợp chất thường gặp có hóa trị II."
+    },
+    {
+      "id": "khtn7_ck1_tn14",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "question": "Câu 14. Hóa trị của nguyên tử H trong phân tử luôn là",
+      "options": [
+        "A. I.",
+        "B. II.",
+        "C. III.",
+        "D. IV."
+      ],
+      "answer": 0,
+      "explanation": "Theo quy ước, nguyên tố Hydrogen (H) có hóa trị I trong tất cả các phân tử hợp chất."
+    },
+    {
+      "id": "khtn7_ck1_tn15",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Nguyên tử và Nguyên tố hóa học",
+      "question": "Câu 15. Nguyên tử của nguyên tố X có khối lượng gấp 2 lần khối lượng nguyên tử của nguyên tố oxygen. X là",
+      "options": [
+        "A. Sulfur.",
+        "B. Carbon.",
+        "C. Nitrogen.",
+        "D. Phosphorus."
+      ],
+      "answer": 0,
+      "explanation": "Khối lượng nguyên tử của oxygen (O) là 16 amu. Do đó khối lượng nguyên tử X = 2 × 16 = 32 amu, ứng với nguyên tố Sulfur (S)."
+    },
+    {
+      "id": "khtn7_ck1_tn16",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "question": "Câu 16. Cho các chất sau: than chì C, muối ăn NaCl, khí nitrogen N₂, nước H₂O, thanh đồng Cu, khí ozone O₃. Có bao nhiêu chất là đơn chất?",
+      "options": [
+        "A. 2.",
+        "B. 3.",
+        "C. 4.",
+        "D. 5."
+      ],
+      "answer": 2,
+      "explanation": "Có 4 đơn chất vì mỗi chất chỉ tạo từ 1 nguyên tố hóa học: than chì (C), khí nitrogen (N₂), thanh đồng (Cu) và khí ozone (O₃). Muối ăn (NaCl) và nước (H₂O) là hợp chất."
+    },
+    {
+      "id": "khtn7_ck1_tn17",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "question": "Câu 17. Một vật chuyển động hết quãng đường s trong thời gian t. Công thức tính tốc độ của vật là",
+      "options": [
+        "A. v = s + t",
+        "B. v = s . t",
+        "C. v = s / t",
+        "D. v = t / s"
+      ],
+      "answer": 2,
+      "explanation": "Tốc độ chuyển động bằng quãng đường đi được chia cho thời gian đi hết quãng đường đó: v = s / t."
+    },
+    {
+      "id": "khtn7_ck1_tn18",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "question": "Câu 18. Tốc độ là đại lượng cho biết",
+      "options": [
+        "A. mức độ nhanh hay chậm của chuyển động.",
+        "B. quỹ đạo chuyển động của vật.",
+        "C. hướng chuyển động của vật.",
+        "D. nguyên nhân vật chuyển động."
+      ],
+      "answer": 0,
+      "explanation": "Tốc độ đặc trưng cho sự nhanh hay chậm của chuyển động và được đo bằng quãng đường đi được trong một đơn vị thời gian."
+    },
+    {
+      "id": "khtn7_ck1_tn19",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "question": "Câu 19. Đồ thị quãng đường – thời gian mô tả liên hệ giữa",
+      "options": [
+        "A. quãng đường đi được của vật và thời gian.",
+        "B. quãng đường và hướng chuyển động của vật.",
+        "C. hướng chuyển động của vật và thời gian.",
+        "D. vận tốc của vật và hướng chuyển động của vật."
+      ],
+      "answer": 0,
+      "explanation": "Đồ thị quãng đường – thời gian biểu diễn mối liên hệ giữa quãng đường đi được s (trục tung) theo thời gian t (trục hoành)."
+    },
+    {
+      "id": "khtn7_ck1_tn20",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "question": "Câu 20. Từ đồ thị quãng đường – thời gian của một vật chuyển động ta không thể xác định được yếu tố nào?",
+      "options": [
+        "A. Quãng đường vật đi được.",
+        "B. Thời gian vật đã đi.",
+        "C. Tốc độ của vật chuyển động.",
+        "D. Khoảng cách của vật so với cây ven đường."
+      ],
+      "answer": 3,
+      "explanation": "Từ đồ thị s(t) ta xác định được quãng đường đi được, thời gian đi và tính được tốc độ (v = s/t), nhưng không thể biết vị trí hay khoảng cách của vật so với các vật mốc bên ngoài như cây ven đường."
+    },
+    {
+      "id": "khtn7_ck1_tn21",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "question": "Câu 21. Thiết bị bắn tốc độ dùng để",
+      "options": [
+        "A. đo thời gian chuyển động của phương tiện giao thông.",
+        "B. kiểm tra hành trình di chuyển của phương tiện giao thông.",
+        "C. đo quãng đường chuyển động của phương tiện giao thông.",
+        "D. kiểm tra tốc độ của phương tiện giao thông trên đường bộ."
+      ],
+      "answer": 3,
+      "explanation": "Thiết bị bắn tốc độ được cảnh sát giao thông sử dụng để đo và kiểm tra tốc độ của các phương tiện giao thông trên đường bộ nhằm đảm bảo an toàn."
+    },
+    {
+      "id": "khtn7_ck1_tn22",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "question": "Câu 22. Người lái xe cần phải điều khiển tốc độ để giữ khoảng cách an toàn với xe chạy liền trước của mình",
+      "options": [
+        "A. Để đảm bảo tầm nhìn với xe phía trước.",
+        "B. Để tránh va chạm khi xe phía trước dừng đột ngột.",
+        "C. Để tránh khói bụi của xe phía trước.",
+        "D. Để giảm thiểu tắc đường."
+      ],
+      "answer": 1,
+      "explanation": "Giữ khoảng cách an toàn giúp người lái xe có đủ thời gian phản ứng và quãng đường phanh để tránh va chạm khi xe phía trước phanh hoặc dừng đột ngột."
+    },
+    {
+      "id": "khtn7_ck1_tn23",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 23. Vật dao động phát ra âm thanh được gọi là",
+      "options": [
+        "A. phản xạ âm.",
+        "B. biên độ dao động.",
+        "C. nguồn âm.",
+        "D. tần số dao động."
+      ],
+      "answer": 2,
+      "explanation": "Các vật phát ra âm thanh đều dao động và được gọi là nguồn âm."
+    },
+    {
+      "id": "khtn7_ck1_tn24",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 24. Sự rung động qua lại vị trí cân bằng của những vật khi phát ra âm thanh như mặt trống, dây đàn,... được gọi là",
+      "options": [
+        "A. dao động.",
+        "B. biên độ dao động.",
+        "C. nguồn âm.",
+        "D. tần số dao động."
+      ],
+      "answer": 0,
+      "explanation": "Chuyển động qua lại quanh một vị trí cân bằng của vật được gọi là dao động."
+    },
+    {
+      "id": "khtn7_ck1_tn25",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 25. Sóng âm không truyền được trong môi trường",
+      "options": [
+        "A. chất rắn.",
+        "B. chất lỏng.",
+        "C. chất khí.",
+        "D. chân không."
+      ],
+      "answer": 3,
+      "explanation": "Sóng âm cần có các hạt vật chất dao động để truyền đi (rắn, lỏng, khí) nên không truyền được trong chân không."
+    },
+    {
+      "id": "khtn7_ck1_tn26",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 26. Biên độ dao động là gì?",
+      "options": [
+        "A. Là độ lệch lớn nhất của vật dao động so với vị trí cân bằng.",
+        "B. Là độ lệch lớn nhất của vật dao động so với vị trí biên.",
+        "C. Là độ lệch nhỏ nhất của vật dao động so với vị trí cân bằng.",
+        "D. Là độ lệch nhỏ nhất của vật dao động so với vị trí biên."
+      ],
+      "answer": 0,
+      "explanation": "Biên độ dao động là độ lệch lớn nhất của vật dao động so với vị trí cân bằng của nó."
+    },
+    {
+      "id": "khtn7_ck1_tn27",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 27. Tần số là gì?",
+      "options": [
+        "A. Là số dao động của vật thực hiện trong 1 giây.",
+        "B. Là số dao động của vật thực hiện trong 1 phút.",
+        "C. Là số dao động của vật thực hiện trong 1 giờ.",
+        "D. Là số dao động của vật thực hiện trong 1 ngày."
+      ],
+      "answer": 0,
+      "explanation": "Tần số (f) là số dao động vật thực hiện được trong 1 giây, đơn vị là Héc (Hz)."
+    },
+    {
+      "id": "khtn7_ck1_tn28",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 28. Âm phát ra càng to khi",
+      "options": [
+        "A. biên độ âm càng lớn.",
+        "B. biên độ âm càng nhỏ.",
+        "C. tần số âm càng lớn.",
+        "D. tần số âm càng nhỏ."
+      ],
+      "answer": 0,
+      "explanation": "Độ to của âm phụ thuộc vào biên độ dao động: biên độ dao động càng lớn thì âm phát ra càng to."
+    },
+    {
+      "id": "khtn7_ck1_tn29",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 29. Âm phát ra càng cao (càng bổng) khi",
+      "options": [
+        "A. biên độ âm càng lớn.",
+        "B. biên độ âm càng nhỏ.",
+        "C. tần số âm càng lớn.",
+        "D. tần số âm càng nhỏ."
+      ],
+      "answer": 2,
+      "explanation": "Độ cao của âm phụ thuộc vào tần số dao động: tần số càng lớn (vật dao động càng nhanh) thì âm phát ra càng cao (càng bổng)."
+    },
+    {
+      "id": "khtn7_ck1_tn30",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 30. Sóng âm dội lại khi gặp vật cản là",
+      "options": [
+        "A. âm phản xạ.",
+        "B. âm tới.",
+        "C. siêu âm.",
+        "D. hạ âm."
+      ],
+      "answer": 0,
+      "explanation": "Khi sóng âm gặp mặt chắn (vật cản) và dội ngược trở lại, sóng âm dội lại đó gọi là âm phản xạ."
+    },
+    {
+      "id": "khtn7_ck1_tn31",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 31. Tai người chỉ nghe được sóng âm có tần số trong khoảng nào?",
+      "options": [
+        "A. Dưới 20 Hz.",
+        "B. Từ 20 Hz - 20 000 Hz.",
+        "C. Trên 20 000 Hz.",
+        "D. Tất cả các tần số âm đều nghe được."
+      ],
+      "answer": 1,
+      "explanation": "Tai người bình thường nghe được âm có tần số trong khoảng từ 20 Hz đến 20 000 Hz (dưới 20 Hz là hạ âm, trên 20 000 Hz là siêu âm)."
+    },
+    {
+      "id": "khtn7_ck1_tn32",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 32. Vật liệu phản xạ âm kém thì có đặc điểm nào sau đây?",
+      "options": [
+        "A. Có bề mặt nhẵn và vật liệu cứng.",
+        "B. Có bề mặt sần sùi và vật liệu mềm.",
+        "C. Có kích thước lớn.",
+        "D. Có kích thước nhỏ."
+      ],
+      "answer": 1,
+      "explanation": "Vật mềm, xốp, có bề mặt gồ ghề, sần sùi (như rèm vải, mút xốp, thảm, ghế đệm) hấp thụ âm tốt và phản xạ âm kém."
+    },
+    {
+      "id": "khtn7_ck1_tn33",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 33. Ta nghe được tiếng vang của âm thanh khi nào?",
+      "options": [
+        "A. Âm thanh phát ra phải rất lớn.",
+        "B. Âm thanh phát ra phải gặp vật cản.",
+        "C. Âm thanh phát ra phải gặp vật cản, dội lại đến tai ta chậm hơn âm truyền trực tiếp đến tai ta một khoảng thời gian ít nhất là 1/15 giây.",
+        "D. Âm thanh phải truyền thẳng và không gặp vật cản."
+      ],
+      "answer": 2,
+      "explanation": "Tiếng vang là âm phản xạ nghe được tách biệt với âm trực tiếp khi âm phản xạ truyền đến tai chậm hơn âm trực tiếp ít nhất 1/15 giây."
+    },
+    {
+      "id": "khtn7_ck1_tn34",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 34. Điền từ vào chỗ trống: “Tiếng ồn ô nhiễm là tiếng ồn … và … làm ảnh hưởng xấu đến sức khỏe của con người.”",
+      "options": [
+        "A. to, kéo dài.",
+        "B. nhỏ, kéo dài.",
+        "C. to, không kéo dài.",
+        "D. nhỏ, không kéo dài."
+      ],
+      "answer": 0,
+      "explanation": "Tiếng ồn gây ô nhiễm khi nó to và kéo dài, làm ảnh hưởng xấu đến sức khỏe và sinh hoạt của con người."
+    },
+    {
+      "id": "khtn7_ck1_tn35",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 35. Hải đang chơi đàn ghita. Làm thế nào để Hải thay đổi độ to của nốt nhạc?",
+      "options": [
+        "A. Gảy dây đàn mạnh hơn hoặc nhẹ hơn.",
+        "B. Gảy dây đàn dao động liên tiếp.",
+        "C. Gảy dây đàn dao động nhanh hơn.",
+        "D. Gảy dây đàn dao động chậm hơn."
+      ],
+      "answer": 0,
+      "explanation": "Gảy dây đàn mạnh hơn làm biên độ dao động lớn hơn (âm to hơn); gảy nhẹ hơn làm biên độ nhỏ hơn (âm nhỏ hơn)."
+    },
+    {
+      "id": "khtn7_ck1_tn36",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 36. Sự phản xạ âm có thể gây ảnh hưởng cho người nghe, như khi đang ở trong nhà hát, trong phòng hòa nhạc. Vì vậy, trong phòng hòa nhạc, trong nhà hát người ta thường làm tường có đặc điểm như thế nào?",
+      "options": [
+        "A. Làm tường sần sùi để giảm tiếng vang.",
+        "B. Làm tường sần sùi để tăng tiếng vang.",
+        "C. Làm tường phẳng, nhẵn để giảm tiếng vang.",
+        "D. Làm tường phẳng, nhẵn để tăng tiếng vang."
+      ],
+      "answer": 0,
+      "explanation": "Tường sần sùi (hoặc bọc vật liệu tiêu âm, treo rèm nhung) phản xạ âm kém nên giúp hấp thụ bớt âm phản xạ và giảm tiếng vang khó chịu."
+    },
+    {
+      "id": "khtn7_ck1_tn37",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 37. Khi ta gảy đàn guitar, tai ta nghe thấy âm thanh. Vật nào đã phát ra âm thanh?",
+      "options": [
+        "A. dây đàn.",
+        "B. thân đàn.",
+        "C. cần đàn.",
+        "D. phím đàn."
+      ],
+      "answer": 0,
+      "explanation": "Khi gảy đàn guitar, dây đàn dao động phát ra âm thanh (thùng đàn đóng vai trò hộp cộng hưởng làm âm to hơn)."
+    },
+    {
+      "id": "khtn7_ck1_tn38",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 38. Ở cùng nhiệt độ, tốc độ truyền âm trong môi trường nào dưới đây là nhỏ nhất?",
+      "options": [
+        "A. Dầu ăn.",
+        "B. Khí Oxygen.",
+        "C. Nước sinh hoạt.",
+        "D. Thanh thép."
+      ],
+      "answer": 1,
+      "explanation": "Tốc độ truyền âm giảm dần từ chất rắn > chất lỏng > chất khí. Khí Oxygen là chất khí nên có tốc độ truyền âm nhỏ nhất."
+    },
+    {
+      "id": "khtn7_ck1_tn39",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Âm thanh",
+      "question": "Câu 39. Cho các môi trường ở cùng nhiệt độ, sắp xếp tốc độ truyền âm trong các môi trường theo thứ tự từ nhỏ đến lớn.",
+      "options": [
+        "A. Khí cacbonic, nước biển, đất.",
+        "B. Nước biển, khí cacbonic, đất.",
+        "C. Đất, nước biển, khí cacbonic.",
+        "D. Đất, khí cacbonic, nước biển."
+      ],
+      "answer": 0,
+      "explanation": "Tốc độ truyền âm tăng dần từ chất khí (khí cacbonic) < chất lỏng (nước biển) < chất rắn (đất)."
+    },
+    {
+      "id": "khtn7_ck1_tn40",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "multiple_choice",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "question": "Câu 40. Điền số vào chỗ trống sao cho phù hợp: 10 m/s = …. km/h",
+      "options": [
+        "A. 10 km/h.",
+        "B. 36 km/h.",
+        "C. 45 km/h.",
+        "D. 20 km/h."
+      ],
+      "answer": 1,
+      "explanation": "Đổi từ m/s sang km/h ta nhân với 3,6: 10 m/s = 10 × 3,6 = 36 km/h."
+    },
+    {
+      "id": "khtn7_ck1_tf01",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "true_false",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "context": "Quan sát sơ đồ mô tả quá trình hình thành liên kết trong phân tử muối ăn (NaCl) từ nguyên tử Sodium (Na, Z = 11) và nguyên tử Chlorine (Cl, Z = 17).",
+      "image": "/images/khtn7/ck1_tf01_nacl.svg",
+      "imageAlt": "Sơ đồ hình thành liên kết ion trong phân tử NaCl",
+      "question": "Câu 1. Quan sát hình dưới đây mô tả quá trình hình thành liên kết trong phân tử muối ăn (NaCl), hãy xác định các ý sau là Đúng (Đ) hoặc Sai (S):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Na là kim loại, do nguyên tử của nguyên tố Na có khuynh hướng nhường electron ở lớp ngoài cùng.",
+          "answer": true,
+          "explanation": "Nguyên tử Na có 1 electron ở lớp ngoài cùng nên có xu hướng nhường 1 electron này để đạt lớp vỏ bền vững giống khí hiếm Neon — đặc trưng của kim loại."
+        },
+        {
+          "key": "b",
+          "statement": "Cl là phi kim, do nguyên tử của nguyên tố Cl có khuynh hướng nhận electron ở lớp ngoài cùng.",
+          "answer": true,
+          "explanation": "Nguyên tử Cl có 7 electron ở lớp ngoài cùng nên có xu hướng nhận thêm 1 electron để đủ 8 electron ở lớp ngoài cùng — đặc trưng của phi kim."
+        },
+        {
+          "key": "c",
+          "statement": "Nguyên tử Na khi nhường electron sẽ tạo thành ion âm tương ứng còn nguyên tử Cl sau khi nhận electron sẽ tạo thành ion dương tương ứng.",
+          "answer": false,
+          "explanation": "Ngược lại: khi nhường 1 electron mang điện âm, nguyên tử Na trở thành ion dương (Na⁺); khi nhận thêm 1 electron, nguyên tử Cl trở thành ion âm (Cl⁻)."
+        },
+        {
+          "key": "d",
+          "statement": "Liên kết trong phân tử muối ăn NaCl là liên kết ion.",
+          "answer": true,
+          "explanation": "Ion dương Na⁺ và ion âm Cl⁻ hút nhau bằng lực hút tĩnh điện tạo thành liên kết ion trong phân tử muối ăn NaCl."
+        }
+      ]
+    },
+    {
+      "id": "khtn7_ck1_tf02",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "true_false",
+      "topic": "Phân tử, Liên kết hóa học và Hóa trị",
+      "context": "Quan sát sơ đồ mô tả quá trình hình thành liên kết trong phân tử khí oxygen (O₂) từ hai nguyên tử Oxygen (O, Z = 8).",
+      "image": "/images/khtn7/ck1_tf02_o2.svg",
+      "imageAlt": "Sơ đồ hình thành liên kết cộng hóa trị trong phân tử O2",
+      "question": "Câu 2. Quan sát hình dưới đây mô tả quá trình hình thành liên kết trong phân tử khí oxygen (O₂), hãy xác định các ý sau là Đúng (Đ) hoặc Sai (S):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Trong phân tử khí oxygen (O₂), hai nguyên tử O có sự góp chung electron ở lớp ngoài cùng.",
+          "answer": true,
+          "explanation": "Hai nguyên tử phi kim O kết hợp với nhau bằng cách dùng chung các cặp electron ở lớp ngoài cùng."
+        },
+        {
+          "key": "b",
+          "statement": "Trong phân tử khí oxygen (O₂), mỗi nguyên tử O góp 2 electron ở lớp ngoài cùng để dùng chung.",
+          "answer": true,
+          "explanation": "Mỗi nguyên tử O có 6 electron lớp ngoài cùng nên góp chung 2 electron, tạo thành 2 cặp electron dùng chung để cả hai nguyên tử đều đạt 8 electron lớp ngoài cùng."
+        },
+        {
+          "key": "c",
+          "statement": "Nguyên tử của nguyên tố O có 8 electron ở lớp ngoài cùng.",
+          "answer": false,
+          "explanation": "Nguyên tử O có tổng cộng 8 electron (Z = 8), phân bố 2 electron ở lớp trong và chỉ có 6 electron ở lớp ngoài cùng."
+        },
+        {
+          "key": "d",
+          "statement": "Liên kết trong phân tử khí oxygen (O₂) là liên kết cộng hóa trị.",
+          "answer": true,
+          "explanation": "Liên kết được hình thành nhờ sự dùng chung electron giữa hai nguyên tử O là liên kết cộng hóa trị."
+        }
+      ]
+    },
+    {
+      "id": "khtn7_ck1_tf03",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "true_false",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "context": "Tìm hiểu về tốc độ chuyển động, phép đo tốc độ trong phòng thí nghiệm, đồ thị quãng đường – thời gian và khoảng cách an toàn giao thông theo quy tắc \"3 giây\".",
+      "question": "Câu 3. Khi tìm hiểu về tốc độ chuyển động và ứng dụng trong thực tế, hãy xác định tính Đúng (Đ) / Sai (S) của các phát biểu sau:",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Tốc độ cho biết mức độ nhanh hay chậm của chuyển động và được xác định bằng quãng đường đi được trong một đơn vị thời gian.",
+          "answer": true,
+          "explanation": "Đây là định nghĩa chuẩn của đại lượng tốc độ trong SGK KHTN 7 (v = s / t)."
+        },
+        {
+          "key": "b",
+          "statement": "Để đo tốc độ chuyển động của một vật trong phòng thí nghiệm bằng đồng hồ bấm giây, ta cần đo trực tiếp khối lượng của vật và thời gian vật chuyển động.",
+          "answer": false,
+          "explanation": "Để đo tốc độ bằng đồng hồ bấm giây, ta cần đo trực tiếp quãng đường đi được (bằng thước) và thời gian chuyển động (bằng đồng hồ bấm giây), không đo khối lượng."
+        },
+        {
+          "key": "c",
+          "statement": "Trên đồ thị quãng đường – thời gian, nếu đường biểu diễn là một đoạn thẳng nằm ngang (song song với trục thời gian) thì chứng tỏ vật đang đứng yên.",
+          "answer": true,
+          "explanation": "Đoạn thẳng nằm ngang cho thấy thời gian trôi đi nhưng quãng đường không thay đổi, chứng tỏ vật đang đứng yên."
+        },
+        {
+          "key": "d",
+          "statement": "Trên đường cao tốc trời khô ráo, một xe ô tô đang chạy với tốc độ 72 km/h. Áp dụng quy tắc \"3 giây\", người lái xe này cần giữ khoảng cách an toàn tối thiểu với xe chạy liền trước là 60 m.",
+          "answer": true,
+          "explanation": "Đổi 72 km/h = 72 / 3,6 = 20 m/s. Áp dụng quy tắc 3 giây: khoảng cách an toàn tối thiểu d = 20 m/s × 3 s = 60 m."
+        }
+      ]
+    },
+    {
+      "id": "khtn7_ck1_tf04",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "true_false",
+      "topic": "Tốc độ và Đồ thị quãng đường – thời gian",
+      "context": "Một ô tô chuyển động đều trên quãng đường dài 90 km trong thời gian 1,5 giờ.",
+      "question": "Câu 4. Xét các nhận định sau về chuyển động của ô tô trên là Đúng (Đ) hay Sai (S):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Tốc độ của ô tô là 60 km/h.",
+          "answer": true,
+          "explanation": "Tốc độ ô tô: v = s / t = 90 / 1,5 = 60 km/h."
+        },
+        {
+          "key": "b",
+          "statement": "Đổi ra đơn vị chuẩn SI, tốc độ của ô tô là 60 m/s.",
+          "answer": false,
+          "explanation": "Đơn vị chuẩn SI của tốc độ là m/s. Đổi 60 km/h = 60 / 3,6 ≈ 16,67 m/s (không phải 60 m/s)."
+        },
+        {
+          "key": "c",
+          "statement": "Nếu ô tô giữ nguyên tốc độ này trong 2 giờ tiếp theo thì đi được thêm 120 km.",
+          "answer": true,
+          "explanation": "Quãng đường đi thêm trong 2 giờ: s = v × t = 60 × 2 = 120 km."
+        },
+        {
+          "key": "d",
+          "statement": "Đồ thị quãng đường – thời gian của chuyển động này là một đường thẳng đi qua gốc tọa độ.",
+          "answer": true,
+          "explanation": "Chuyển động đều với tốc độ không đổi có s tỉ lệ thuận với t nên đồ thị quãng đường – thời gian là một đường thẳng đi qua gốc tọa độ O(0; 0)."
+        }
+      ]
+    },
+    {
+      "id": "khtn7_ck1_tf05",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "true_false",
+      "topic": "Âm thanh",
+      "context": "Hình 1 và Hình 2 lần lượt là đồ thị dao động âm hiển thị trên màn hình dao động kí khi đo âm thanh tiếng gảy đàn và tiếng gõ trống (cùng thang đo thời gian và biên độ).",
+      "image": "/images/khtn7/ck1_tf05_song_am.svg",
+      "imageAlt": "Đồ thị dao động âm Hình 1 (tiếng gảy đàn) và Hình 2 (tiếng gõ trống)",
+      "question": "Câu 5. Dựa vào đồ thị dao động âm ở Hình 1 và Hình 2, hãy xác định các ý sau là Đúng (Đ) hoặc Sai (S):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Âm thanh phát ra khi gõ trống và gảy đàn có độ to bằng nhau.",
+          "answer": true,
+          "explanation": "Quan sát đồ thị thấy độ lệch lớn nhất (biên độ dao động) của sóng âm ở Hình 1 và Hình 2 bằng nhau nên độ to của hai âm bằng nhau."
+        },
+        {
+          "key": "b",
+          "statement": "Tiếng trống phát ra trầm hơn so với tiếng đàn.",
+          "answer": true,
+          "explanation": "Trong cùng một khoảng thời gian, Hình 2 (tiếng trống) có số dao động ít hơn Hình 1 (tiếng đàn), nên tần số tiếng trống nhỏ hơn → âm trầm hơn."
+        },
+        {
+          "key": "c",
+          "statement": "Âm thanh phát ra khi gõ trống và gảy đàn có tần số bằng nhau.",
+          "answer": false,
+          "explanation": "Hình 1 có nhiều chu kì dao động hơn Hình 2 trên cùng độ rộng màn hình nên tần số tiếng đàn lớn hơn tần số tiếng trống."
+        },
+        {
+          "key": "d",
+          "statement": "Để âm thanh của trống phát ra to hơn thì cần gõ nhẹ vào mặt trống.",
+          "answer": false,
+          "explanation": "Để âm phát ra to hơn cần tăng biên độ dao động của mặt trống, tức là phải gõ mạnh hơn vào mặt trống."
+        }
+      ]
+    },
+    {
+      "id": "khtn7_ck1_tf06",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "true_false",
+      "topic": "Âm thanh",
+      "context": "Một người đứng cách vách núi 850 m và hét lớn. Biết tốc độ truyền âm trong không khí ở điều kiện này là 340 m/s.",
+      "question": "Câu 6. Hãy xác định các nhận định sau về sự truyền âm và tiếng vang là Đúng (Đ) hoặc Sai (S):",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Sóng âm có thể truyền được trong chân không.",
+          "answer": false,
+          "explanation": "Sóng âm không truyền được trong chân không vì không có các hạt vật chất truyền dao động."
+        },
+        {
+          "key": "b",
+          "statement": "Tốc độ truyền âm trong chất rắn thường lớn hơn trong chất lỏng và chất khí.",
+          "answer": true,
+          "explanation": "Trong các môi trường thông thường: v(rắn) > v(lỏng) > v(khí)."
+        },
+        {
+          "key": "c",
+          "statement": "Thời gian để người đó nghe thấy tiếng vang của chính mình là 2,5 giây.",
+          "answer": false,
+          "explanation": "Âm phải truyền từ người đến vách núi rồi phản xạ trở lại tai nên tổng quãng đường s = 2 × 850 = 1700 m. Thời gian nghe thấy tiếng vang là t = 1700 / 340 = 5 giây (2,5 giây chỉ là thời gian đi 1 chiều)."
+        },
+        {
+          "key": "d",
+          "statement": "Tiếng vang hình thành khi âm phản xạ đến tai chậm hơn âm truyền trực tiếp ít nhất là 1/15 giây.",
+          "answer": true,
+          "explanation": "Đây là điều kiện hình thành tiếng vang nghe tách biệt với âm truyền trực tiếp."
+        }
+      ]
+    },
+    {
+      "id": "khtn7_ck1_tl01",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 1: Hóa trị, CTHH và Khối lượng phân tử",
+      "question": "Câu 1. Xác định hóa trị của các nguyên tố còn lại có trong các phân tử sau:\na. Na₂O\nb. NH₃\nc. Fe₂O₃\nd. HCl",
+      "modelAnswer": "Áp dụng quy tắc hóa trị (tích của chỉ số và hóa trị của nguyên tố này bằng tích của chỉ số và hóa trị của nguyên tố kia), biết O có hóa trị II và H có hóa trị I:\n\n- **a. Na₂O**: Gọi hóa trị của Na là *a*. Ta có: `2 × a = 1 × II ⇒ a = I`. Vậy **Na có hóa trị I**.\n- **b. NH₃**: Gọi hóa trị của N là *a*. Ta có: `1 × a = 3 × I ⇒ a = III`. Vậy **N có hóa trị III**.\n- **c. Fe₂O₃**: Gọi hóa trị của Fe là *a*. Ta có: `2 × a = 3 × II ⇒ a = III`. Vậy **Fe có hóa trị III**.\n- **d. HCl**: Gọi hóa trị của Cl là *a*. Ta có: `1 × I = 1 × a ⇒ a = I`. Vậy **Cl có hóa trị I**.",
+      "keyPoints": [
+        "Na trong Na₂O có hóa trị I",
+        "N trong NH₃ có hóa trị III",
+        "Fe trong Fe₂O₃ có hóa trị III",
+        "Cl trong HCl có hóa trị I"
+      ],
+      "explanation": "Trong hợp chất hai nguyên tố AₓBᵧ với hóa trị tương ứng a, b ta luôn có x × a = y × b; lấy O (II) và H (I) làm chuẩn để tính."
+    },
+    {
+      "id": "khtn7_ck1_tl02",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 1: Hóa trị, CTHH và Khối lượng phân tử",
+      "question": "Câu 2. Xác định công thức hóa học của các phân tử sau:\na. AlₓOᵧ\nb. CaₓOᵧ\nc. HₓSᵧ\nd. CₓHᵧ\n(Cho biết: H có hóa trị I; O có hóa trị II; Al có hóa trị III; Ca có hóa trị II; S có hóa trị II; C có hóa trị IV.)",
+      "modelAnswer": "Áp dụng quy tắc hóa trị `x × a = y × b ⇒ x / y = b / a` (rút gọn thành phân số tối giản):\n\n- **a. AlₓOᵧ** (Al hóa trị III, O hóa trị II): `x / y = II / III = 2 / 3 ⇒ x = 2, y = 3`. Công thức hóa học: **Al₂O₃**.\n- **b. CaₓOᵧ** (Ca hóa trị II, O hóa trị II): `x / y = II / II = 1 / 1 ⇒ x = 1, y = 1`. Công thức hóa học: **CaO**.\n- **c. HₓSᵧ** (H hóa trị I, S hóa trị II): `x / y = II / I = 2 / 1 ⇒ x = 2, y = 1`. Công thức hóa học: **H₂S**.\n- **d. CₓHᵧ** (C hóa trị IV, H hóa trị I): `x / y = I / IV = 1 / 4 ⇒ x = 1, y = 4`. Công thức hóa học: **CH₄**.",
+      "keyPoints": [
+        "a. Al₂O₃",
+        "b. CaO",
+        "c. H₂S",
+        "d. CH₄"
+      ],
+      "explanation": "Lập tỉ lệ x/y = b/a rồi rút gọn thành phân số tối giản để tìm các chỉ số nguyên dương nhỏ nhất x, y."
+    },
+    {
+      "id": "khtn7_ck1_tl03",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 1: Hóa trị, CTHH và Khối lượng phân tử",
+      "question": "Câu 3. Tính khối lượng phân tử (amu) của các chất sau: Na₂O, NH₃, Fe₂O₃, CaO, H₂S, Al₂O₃, CH₄, HCl.\n(Cho biết: KLNT(Na) = 23; KLNT(O) = 16; KLNT(N) = 14; KLNT(H) = 1; KLNT(Fe) = 56; KLNT(Ca) = 40; KLNT(S) = 32; KLNT(Al) = 27; KLNT(C) = 12; KLNT(Cl) = 35,5 amu.)",
+      "modelAnswer": "| Chất | Cách tính | Khối lượng phân tử (amu) |\n| :--- | :--- | :---: |\n| **Na₂O** | 2 × 23 + 16 | **62 amu** |\n| **NH₃** | 14 + 3 × 1 | **17 amu** |\n| **Fe₂O₃** | 2 × 56 + 3 × 16 | **160 amu** |\n| **CaO** | 40 + 16 | **56 amu** |\n| **H₂S** | 2 × 1 + 32 | **34 amu** |\n| **Al₂O₃** | 2 × 27 + 3 × 16 | **102 amu** |\n| **CH₄** | 12 + 4 × 1 | **16 amu** |\n| **HCl** | 1 + 35,5 | **36,5 amu** |",
+      "keyPoints": [
+        "Na₂O = 62 amu; NH₃ = 17 amu; Fe₂O₃ = 160 amu; CaO = 56 amu",
+        "H₂S = 34 amu; Al₂O₃ = 102 amu; CH₄ = 16 amu; HCl = 36,5 amu"
+      ],
+      "explanation": "Khối lượng phân tử bằng tổng khối lượng của tất cả các nguyên tử tạo nên phân tử đó (đơn vị: amu)."
+    },
+    {
+      "id": "khtn7_ck1_tl04",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 2: Tốc độ, Quãng đường, Thời gian và Đồ thị",
+      "question": "Câu 4. Một vận động viên chạy đường dài trên quãng đường 1 km, thời gian cả đi lẫn về hết 400 s. Tốc độ của vận động viên là bao nhiêu?",
+      "modelAnswer": "**Tóm tắt:**\n- Chiều dài 1 lượt quãng đường: 1 km = 1000 m\n- Tổng quãng đường cả đi lẫn về: `s = 2 × 1000 = 2000 m`\n- Thời gian chạy cả đi lẫn về: `t = 400 s`\n\n**Lời giải:**\nTốc độ của vận động viên là:\n- `v = s / t = 2000 / 400 = 5 (m/s) = 18 (km/h)`\n\n**Đáp số:** **5 m/s** (hay **18 km/h**).",
+      "keyPoints": [
+        "Đổi 1 km = 1000 m và nhân đôi vì chạy cả đi lẫn về: s = 2000 m",
+        "Áp dụng công thức v = s / t = 2000 / 400 = 5 m/s (hoặc 18 km/h)"
+      ],
+      "explanation": "Cần đọc kĩ cụm từ \"cả đi lẫn về\": chạy trên quãng đường dài 1 km cả đi lẫn về thì tổng quãng đường thực đi là 2 km = 2000 m."
+    },
+    {
+      "id": "khtn7_ck1_tl05",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 2: Tốc độ, Quãng đường, Thời gian và Đồ thị",
+      "question": "Câu 5. Một người đi xe đạp với tốc độ 16 km/h từ nhà đến nơi làm việc. Thời gian chuyển động của người này khi đi hết quãng đường là 0,5 h. Quãng đường đi được dài bao nhiêu m?",
+      "modelAnswer": "**Tóm tắt:**\n- Tốc độ: `v = 16 km/h`\n- Thời gian: `t = 0,5 h`\n- Hỏi: `s = ? (m)`\n\n**Lời giải:**\nQuãng đường người đó đi được là:\n- `s = v × t = 16 × 0,5 = 8 (km)`\n- Đổi ra mét: `8 km = 8000 m`\n\n**Đáp số:** **8000 m**.",
+      "keyPoints": [
+        "Tính s = v × t = 16 × 0,5 = 8 km",
+        "Đổi đơn vị sang mét: 8 km = 8000 m"
+      ],
+      "explanation": "Áp dụng công thức s = v × t, chú ý đề bài hỏi đơn vị mét (m) nên cần đổi 8 km = 8000 m."
+    },
+    {
+      "id": "khtn7_ck1_tl06",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 2: Tốc độ, Quãng đường, Thời gian và Đồ thị",
+      "question": "Câu 6. Bạn A đi bộ từ nhà lúc 18 h đến siêu thị cách nhà 1,2 km với tốc độ 3,6 km/h. Bạn A đến siêu thị lúc mấy giờ?",
+      "modelAnswer": "**Tóm tắt:**\n- Thời điểm xuất phát: `t₀ = 18 h`\n- Quãng đường: `s = 1,2 km`\n- Tốc độ: `v = 3,6 km/h`\n\n**Lời giải:**\nThời gian bạn A đi bộ từ nhà đến siêu thị là:\n- `t = s / v = 1,2 / 3,6 = 1/3 (giờ) = 20 phút`\n\nThời điểm bạn A đến siêu thị là:\n- `18 giờ + 20 phút = 18 giờ 20 phút`\n\n**Đáp số:** **18 giờ 20 phút**.",
+      "keyPoints": [
+        "Tính thời gian đi: t = s / v = 1,2 / 3,6 = 1/3 giờ = 20 phút",
+        "Cộng vào thời điểm xuất phát: 18h + 20 phút = 18 giờ 20 phút"
+      ],
+      "explanation": "Tìm thời gian đi hết quãng đường bằng công thức t = s / v, đổi 1/3 giờ = 20 phút rồi cộng vào mốc 18 giờ."
+    },
+    {
+      "id": "khtn7_ck1_tl07",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 2: Tốc độ, Quãng đường, Thời gian và Đồ thị",
+      "image": "/images/khtn7/ck1_tl07_do_thi_st.svg",
+      "question": "Câu 7. Hình dưới là đồ thị quãng đường – thời gian của một vật chuyển động:\na. Tính tốc độ chuyển động của vật.\nb. Sau 3 h vật đi được quãng đường là bao nhiêu km?\nc. Thời điểm bắt đầu xuất phát, đồng hồ chỉ 7 h. Nếu giữ nguyên tốc độ, sau khi đi 100 km thì đồng hồ chỉ mấy giờ?",
+      "modelAnswer": "**a. Tính tốc độ chuyển động của vật:**\nTừ đồ thị, tại thời điểm `t = 2 h` vật đi được `s = 40 km` (hoặc tại `t = 4 h`, `s = 80 km`):\n- `v = s / t = 40 / 2 = 20 (km/h)`\n\n**b. Quãng đường vật đi được sau 3 h:**\n- `s₁ = v × t₁ = 20 × 3 = 60 (km)`\n\n**c. Thời điểm sau khi đi hết 100 km:**\n- Thời gian để vật đi được 100 km là: `t₂ = s₂ / v = 100 / 20 = 5 (giờ)`\n- Thời điểm đồng hồ chỉ khi đó là: `7 giờ + 5 giờ = 12 giờ`\n\n**Đáp số:** a) **20 km/h**; b) **60 km**; c) **12 giờ**.",
+      "keyPoints": [
+        "a. Đọc cặp tọa độ (2; 40) hoặc (4; 80) → v = 20 km/h",
+        "b. Sau 3 h đi được s = 20 × 3 = 60 km",
+        "c. Thời gian đi 100 km là 5 h → đồng hồ chỉ 7 + 5 = 12 giờ"
+      ],
+      "explanation": "Đọc đúng tọa độ một điểm trên đường thẳng đồ thị để tính tốc độ v = s/t, sau đó lần lượt áp dụng s = v × t và t = s / v."
+    },
+    {
+      "id": "khtn7_ck1_tl08",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 2: Tốc độ, Quãng đường, Thời gian và Đồ thị",
+      "question": "Câu 8. Bảng số liệu dưới đây mô tả chuyển động không đổi của một người chạy xe đạp:\n- Thời gian t (s): 0 | 2 | 4 | 6 | 8 | 10\n- Quãng đường s (m): 0 | 10 | 20 | 30 | 40 | 50\na. Vẽ đồ thị quãng đường – thời gian tương ứng.\nb. Tính tốc độ chuyển động của người đi xe đạp.\nc. Sau 1 phút, người này đi được quãng đường là bao nhiêu m?",
+      "modelAnswer": "**Bảng số liệu:**\n\n| Thời gian t (s) | 0 | 2 | 4 | 6 | 8 | 10 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| **Quãng đường s (m)** | 0 | 10 | 20 | 30 | 40 | 50 |\n\n**a. Cách vẽ đồ thị quãng đường – thời gian:**\n- Vẽ hai trục vuông góc tại gốc O(0; 0): trục nằm ngang Ot biểu diễn thời gian (tỉ lệ 1 ô = 2 s), trục thẳng đứng Os biểu diễn quãng đường (tỉ lệ 1 ô = 10 m).\n- Xác định các điểm tọa độ (0; 0), (2; 10), (4; 20), (6; 30), (8; 40), (10; 50) rồi nối lại, ta được một đường thẳng đi qua gốc tọa độ O.\n\n**b. Tốc độ chuyển động của người đi xe đạp:**\n- `v = s / t = 10 / 2 = 5 (m/s)` *(tương tự với mọi mốc khác: `50 / 10 = 5 m/s`)*.\n\n**c. Quãng đường đi được sau 1 phút:**\n- Đổi `1 phút = 60 s`.\n- `s' = v × t' = 5 × 60 = 300 (m)`.\n\n**Đáp số:** b) **5 m/s**; c) **300 m**.",
+      "keyPoints": [
+        "a. Vẽ trục Ot (s), Os (m), chấm đủ 6 điểm (0;0) đến (10;50) và nối thành đường thẳng qua gốc O",
+        "b. Tốc độ v = 10 / 2 = 5 m/s",
+        "c. Đổi 1 phút = 60 s → s = 5 × 60 = 300 m"
+      ],
+      "explanation": "Mọi tỉ số s/t trong bảng đều bằng 5 m/s nên đây là chuyển động đều, đồ thị là đường thẳng đi qua gốc tọa độ O."
+    },
+    {
+      "id": "khtn7_ck1_tl09",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 3: Sóng âm, Tần số và Âm phản xạ",
+      "question": "Câu 9. Trong một cơn mưa giông, một người quan sát thấy tiếng sấm sau khi nhìn thấy tia chớp khoảng 6 s. Tia sét xuất hiện ở vị trí cách người đó bao nhiêu km? Biết tốc độ truyền âm trong không khí là 340 m/s.",
+      "modelAnswer": "**Tóm tắt:**\n- Thời gian âm thanh truyền đến tai: `t = 6 s` *(vì ánh sáng truyền rất nhanh so với âm thanh nên thời gian ánh sáng truyền tới mắt coi như bằng 0)*.\n- Tốc độ truyền âm trong không khí: `v = 340 m/s`.\n\n**Lời giải:**\nKhoảng cách từ vị trí xuất hiện tia sét đến người quan sát là:\n- `s = v × t = 340 × 6 = 2040 (m) = 2,04 (km)`\n\n**Đáp số:** **2,04 km**.",
+      "keyPoints": [
+        "Áp dụng s = v × t = 340 × 6 = 2040 m",
+        "Đổi ra km: 2040 m = 2,04 km"
+      ],
+      "explanation": "Tiếng sấm truyền thẳng một chiều từ nơi xảy ra sét đến tai người nghe, nhớ đổi kết quả từ m sang km."
+    },
+    {
+      "id": "khtn7_ck1_tl10",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 3: Sóng âm, Tần số và Âm phản xạ",
+      "question": "Câu 10. Một người xem bắn pháo hoa trên sông, người đó nhận thấy từ lúc pháo hoa bắt đầu bắn đến khi nghe thấy tiếng nổ là 4 s. Người đó đứng cách vị trí bắn pháo hoa là bao nhiêu km? Biết tốc độ truyền âm trong không khí là 340 m/s.",
+      "modelAnswer": "**Tóm tắt:**\n- Thời gian âm truyền từ vị trí bắn pháo hoa đến người xem: `t = 4 s`\n- Tốc độ truyền âm trong không khí: `v = 340 m/s`\n\n**Lời giải:**\nKhoảng cách từ người đó đến vị trí bắn pháo hoa là:\n- `s = v × t = 340 × 4 = 1360 (m) = 1,36 (km)`\n\n**Đáp số:** **1,36 km**.",
+      "keyPoints": [
+        "Tính s = 340 × 4 = 1360 m",
+        "Đổi ra km: 1360 m = 1,36 km"
+      ],
+      "explanation": "Ánh sáng truyền gần như tức thời, nên 4 s chính là thời gian sóng âm truyền một chiều từ nơi nổ pháo hoa đến tai người xem."
+    },
+    {
+      "id": "khtn7_ck1_tl11",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 3: Sóng âm, Tần số và Âm phản xạ",
+      "question": "Câu 11. Một âm thoa dao động với tần số 25 Hz. Trong 2 phút âm thoa thực hiện được bao nhiêu dao động?",
+      "modelAnswer": "**Tóm tắt:**\n- Tần số dao động: `f = 25 Hz`\n- Thời gian: `t = 2 phút = 120 s`\n\n**Lời giải:**\nSố dao động âm thoa thực hiện được trong 2 phút là:\n- `n = f × t = 25 × 120 = 3000 (dao động)`\n\n**Đáp số:** **3000 dao động**.",
+      "keyPoints": [
+        "Đổi 2 phút = 120 giây",
+        "Tính số dao động n = f × t = 25 × 120 = 3000 dao động"
+      ],
+      "explanation": "Tần số f = n / t là số dao động trong 1 giây, nên n = f × t với t tính bằng giây (s)."
+    },
+    {
+      "id": "khtn7_ck1_tl12",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 3: Sóng âm, Tần số và Âm phản xạ",
+      "question": "Câu 12. Một vật nặng buộc chặt vào dây mảnh treo vào một điểm cố định được gọi là con lắc. Một con lắc thực hiện được 480 dao động trong 1 phút. Hỏi khi con lắc dao động, ta có thể nghe âm thanh từ con lắc không? Giải thích.",
+      "modelAnswer": "**Tóm tắt:**\n- Số dao động: `n = 480`\n- Thời gian: `t = 1 phút = 60 s`\n\n**Lời giải:**\nTần số dao động của con lắc là:\n- `f = n / t = 480 / 60 = 8 (Hz)`\n\n**Kết luận và giải thích:**\nTa **không thể nghe được** âm thanh phát ra từ con lắc vì tai người chỉ nghe được âm có tần số trong khoảng từ **20 Hz đến 20 000 Hz**, còn tần số của con lắc là **8 Hz < 20 Hz** (đây là hạ âm).",
+      "keyPoints": [
+        "Đổi 1 phút = 60 s và tính tần số f = 480 / 60 = 8 Hz",
+        "Kết luận không nghe được vì 8 Hz < 20 Hz (nằm ngoài ngưỡng nghe 20 Hz – 20 000 Hz của tai người)"
+      ],
+      "explanation": "So sánh tần số tính được với khoảng tần số nghe được của tai người (20 Hz đến 20 000 Hz)."
+    },
+    {
+      "id": "khtn7_ck1_tl13",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 3: Sóng âm, Tần số và Âm phản xạ",
+      "question": "Câu 13. Vật A trong thời gian 2 phút thực hiện được 5400 dao động. Vật B trong thời gian 3 phút thực hiện được 8640 dao động. Hỏi vật nào phát ra âm thanh cao hơn? Vì sao?",
+      "modelAnswer": "**Lời giải:**\n- Đổi thời gian: `t_A = 2 phút = 120 s`; `t_B = 3 phút = 180 s`.\n- Tần số dao động của vật A là: `f_A = 5400 / 120 = 45 (Hz)`.\n- Tần số dao động của vật B là: `f_B = 8640 / 180 = 48 (Hz)`.\n\n**Kết luận:**\nVì `f_B = 48 Hz > f_A = 45 Hz` nên **vật B phát ra âm thanh cao hơn**, do tần số dao động càng lớn thì âm phát ra càng cao (càng bổng).",
+      "keyPoints": [
+        "Tính tần số vật A: f_A = 5400 / 120 = 45 Hz",
+        "Tính tần số vật B: f_B = 8640 / 180 = 48 Hz",
+        "So sánh f_B > f_A → vật B phát ra âm cao hơn"
+      ],
+      "explanation": "Muốn so sánh độ cao của hai âm, ta quy về cùng đơn vị 1 giây để tính tần số f = n / t rồi so sánh."
+    },
+    {
+      "id": "khtn7_ck1_tl14",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 3: Sóng âm, Tần số và Âm phản xạ",
+      "question": "Câu 14. Người ta thường sử dụng sự phản xạ của siêu âm để xác định độ sâu của biển. Giả sử tàu phát ra siêu âm và thu được âm phản xạ của nó từ đáy biển sau 40 giây. Độ sâu của đáy biển là bao nhiêu? Biết tốc độ truyền siêu âm trong nước là 1500 m/s.",
+      "modelAnswer": "**Tóm tắt:**\n- Thời gian siêu âm truyền đi và phản xạ trở về tàu: `t_tổng = 40 s`\n- Tốc độ truyền siêu âm trong nước: `v = 1500 m/s`\n\n**Lời giải:**\n- Thời gian siêu âm truyền từ tàu xuống tới đáy biển (1 chiều) là:\n  `t = 40 / 2 = 20 (s)`\n- Độ sâu của đáy biển là:\n  `h = v × t = 1500 × 20 = 30 000 (m) = 30 (km)`\n\n*(Cách khác: Tổng quãng đường đi và về `s = 1500 × 40 = 60 000 m ⇒ h = s / 2 = 30 000 m = 30 km`.)*\n\n**Đáp số:** **30 000 m** (hay **30 km**).",
+      "keyPoints": [
+        "Chia đôi thời gian (hoặc chia đôi tổng quãng đường) vì siêu âm đi xuống đáy biển rồi phản xạ ngược lại tàu",
+        "h = (1500 × 40) / 2 = 30 000 m = 30 km"
+      ],
+      "explanation": "Trong bài toán đo độ sâu bằng âm phản xạ, sóng âm đi hết quãng đường bằng 2 lần độ sâu (2h = v × t_tổng) nên h = (v × t_tổng) / 2."
+    },
+    {
+      "id": "khtn7_ck1_tl15",
+      "subject": "khoa_hoc_tu_nhien",
+      "term": "HK1_CuoiKy",
+      "category": "Ôn tập cuối HK1",
+      "examGroupId": "khtn7_cuoi_hk1",
+      "type": "short_essay",
+      "topic": "Tự luận — Dạng 3: Sóng âm, Tần số và Âm phản xạ",
+      "question": "Câu 15. Tính khoảng cách ngắn nhất từ người nói đến bức tường để nghe được tiếng vang. Biết tốc độ truyền âm trong không khí là 340 m/s.",
+      "modelAnswer": "**Lời giải:**\n- Để nghe được tiếng vang, âm phản xạ phải đến tai chậm hơn âm truyền trực tiếp ít nhất là `t = 1/15 s`.\n- Trong thời gian đó, sóng âm truyền từ người nói đến bức tường rồi phản xạ quay ngược trở lại tai người (tổng quãng đường `s = 2d`):\n  `2d = v × t = 340 × (1/15) = 340 / 15 ≈ 22,67 (m)`\n- Khoảng cách ngắn nhất từ người nói đến bức tường là:\n  `d = (v × t) / 2 = 340 / 30 ≈ 11,33 (m)`\n\n**Đáp số:** Khoảng **11,33 m** (xấp xỉ **11,3 m**).",
+      "keyPoints": [
+        "Nêu điều kiện nghe được tiếng vang: t ≥ 1/15 s",
+        "Âm truyền đi và phản xạ về hết quãng đường 2d = v × t",
+        "Tính d = (340 × 1/15) / 2 ≈ 11,33 m"
+      ],
+      "explanation": "Âm phản xạ đi qua lại giữa người nói và bức tường nên khoảng cách tối thiểu d = (v × t) / 2 = (340 × 1/15) / 2 ≈ 11,33 m."
+    }
+  ]
+}

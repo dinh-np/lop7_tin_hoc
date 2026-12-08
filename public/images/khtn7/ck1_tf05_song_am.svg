@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="Đồ thị dao động âm Hình 1 và Hình 2 trên màn hình dao động kí">
+  <rect width="760" height="220" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Vạch ngăn giữa 2 màn hình dao động kí -->
+  <line x1="380" y1="16" x2="380" y2="204" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- ═══ HÌNH 1: Tần số cao (6 chu kì), biên độ A = 48px ═══ -->
+  <g transform="translate(26, 22)">
+    <rect x="0" y="0" width="328" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <!-- Đường gióng biên độ (+A, 0, -A) -->
+    <line x1="6" y1="22" x2="322" y2="22" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="6" y1="70" x2="322" y2="70" stroke="#94a3b8" stroke-width="1.2"/>
+    <line x1="6" y1="118" x2="322" y2="118" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Sóng sin 6 chu kì (mỗi chu kì ~52px, từ x=8 đến x=320) -->
+    <path d="M 8 70
+             C 15 22, 27 22, 34 70
+             C 41 118, 53 118, 60 70
+             C 67 22, 79 22, 86 70
+             C 93 118, 105 118, 112 70
+             C 119 22, 131 22, 138 70
+             C 145 118, 157 118, 164 70
+             C 171 22, 183 22, 190 70
+             C 197 118, 209 118, 216 70
+             C 223 22, 235 22, 242 70
+             C 249 118, 261 118, 268 70
+             C 275 22, 287 22, 294 70
+             C 301 118, 313 118, 320 70"
+          fill="none" stroke="#1d4ed8" stroke-width="2.8" stroke-linecap="round"/>
+
+    <text x="164" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Hình 1</text>
+  </g>
+
+  <!-- ═══ HÌNH 2: Tần số thấp (2.5 chu kì), CÙNG biên độ A = 48px ═══ -->
+  <g transform="translate(406, 22)">
+    <rect x="0" y="0" width="328" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <!-- Đường gióng biên độ (+A, 0, -A) bằng hệt Hình 1 -->
+    <line x1="6" y1="22" x2="322" y2="22" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="6" y1="70" x2="322" y2="70" stroke="#94a3b8" stroke-width="1.2"/>
+    <line x1="6" y1="118" x2="322" y2="118" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Sóng sin 2.5 chu kì (mỗi chu kì = 124.8px, nửa chu kì = 62.4px, từ x=8 đến x=320) -->
+    <path d="M 8 70
+             C 26 22, 52.4 22, 70.4 70
+             C 88.4 118, 114.8 118, 132.8 70
+             C 150.8 22, 177.2 22, 195.2 70
+             C 213.2 118, 239.6 118, 257.6 70
+             C 275.6 22, 302 22, 320 70"
+          fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round"/>
+
+    <text x="164" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Hình 2</text>
+  </g>
+</svg>

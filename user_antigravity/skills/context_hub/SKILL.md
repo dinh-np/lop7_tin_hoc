@@ -31,12 +31,13 @@ User là **phụ huynh** — muốn giám sát kết quả học của con từ 
 | `src/data/terms.js` | Chuẩn 4 kỳ ôn tập (`HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`) |
 | `src/data/questionBank.js` | Index, `getQuestionsForSubject(id, part, term)`, `getTermsForSubject(id)`, `hasEssayQuestions(id, term)`, `hasTrueFalseQuestions(id, term)`, `syncSubjectData()` |
 | `src/data/*Questions.js` | Loader từng môn; một số đọc JSON trong `src/data/subjects/` |
+| `src/data/subjects/khtn7.json`, `khtn7_cuoi_hk1.json` | KHTN 7: 64 câu Giữa HK1 + 61 câu Cuối HK1 (40 TN + 6 Đ/S + 15 TL, kèm 4 SVG `public/images/khtn7/`) = 125 câu |
 | `src/data/subjects/gdcd7.json`, `gdcd7_cuoi_hk1.json` | GDCD 7: 46 câu Giữa HK1 + 2 đề Cuối HK1 (Đề 01, Đề 02 — 30 câu) |
 | `src/data/subjects/ls_dl7_cuoi_hk1.json` | Lịch sử & Địa lí 7: 49 câu Ôn tập cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | `src/data/subjects/gd_dia_phuong7_cuoi_hk1.json` | GD địa phương 7: 26 câu trắc nghiệm Ôn tập cuối HK1 (2 chuyên đề TP.HCM) |
 | `src/data/subjects/nguvan7.json` | 6 đề Ngữ văn (reading_passage + câu hỏi) |
 | `src/data/subjects/congnghe7.json`, `congnghe7_cuoi_hk1.json`| Công nghệ 7: 46 câu Giữa HK1 + 60 câu Cuối HK1 (50 TN + 5 Đ/S + 5 TL) = 106 câu |
-| `src/components/TrueFalseQuestion.jsx` | Component độc lập xử lý câu hỏi Đúng / Sai |
+| `src/components/TrueFalseQuestion.jsx` | Component độc lập xử lý câu hỏi Đúng / Sai (hỗ trợ `context` & `image`) |
 | `src/lib/trueFalse.js` | Helper chuẩn hóa & tính điểm Đúng / Sai theo Bộ GD&ĐT |
 | `src/lib/firebase.js` | `saveSubmission()`, `saveWrongAnswers()`, `isFirebaseConfigured`, `fetchSubjectDataFromFirestore()` |
 | `src/lib/gemini.js` | `diagnoseWrongAnswer()`, `batchDiagnose()` |
@@ -56,7 +57,7 @@ Chứa `VITE_GEMINI_API_KEY` (dạng `AQ.xxx`) và 6 biến `VITE_FIREBASE_*`. K
 |----|-----|---------|
 | `tin_hoc` | Tin học 💻 | ✅ 70 câu |
 | `pet_b1` | PET B1 English 🎓 | ✅ 20 câu mẫu |
-| `khoa_hoc_tu_nhien` | KHTN 🔬 | ✅ 64 câu |
+| `khoa_hoc_tu_nhien` | KHTN 🔬 | ✅ 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
 | `lich_su_dia_li` | Lịch sử & Địa lí 🗺️ | ✅ 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | `gdcd` | GDCD 🏛️ | ✅ 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
 | `ngu_van` | Ngữ văn 📖 | ✅ 53 câu tự luận (6 đề) |

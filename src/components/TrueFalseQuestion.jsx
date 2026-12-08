@@ -40,6 +40,8 @@ export default function TrueFalseQuestion({
 }) {
   const items = Array.isArray(question?.items) ? question.items : [];
   const context = getContext(question);
+  const image = question?.image || '';
+  const hasContextPanel = Boolean(context || image);
   const isControlled = mode === 'exam' || mode === 'result';
 
   const [localAnswers, setLocalAnswers] = useState({}); // { a: true, b: false }
@@ -96,10 +98,13 @@ export default function TrueFalseQuestion({
   const answeredCount = items.filter((item, idx) => answers[getItemKey(item, idx)] !== undefined).length;
 
   return (
-    <div className={`tf-question tf-mode-${mode} ${context ? 'has-context' : ''}`}>
-      {/* ─── Ngữ cảnh (trái / trên) ─── */}
-      {context && (
-        <section className={`tf-context ${contextOpen ? 'open' : 'closed'}`} aria-label="Văn bản đọc hiểu / Ngữ cảnh">
+    <div className={`tf-question tf-mode-${mode} ${hasContextPanel ? 'has-context' : ''} ${image ? 'has-image' : ''}`}>
+      {/* ─── Ngữ cảnh / Hình minh họa (trái hoặc trên) ─── */}
+      {hasContextPanel && (
+        <section
+          className={`tf-context ${contextOpen ? 'open' : 'closed'}`}
+          aria-label={image && !context ? 'Hình minh họa' : 'Văn bản đọc hiểu / Ngữ cảnh'}
+        >
           <button
             type="button"
             className="tf-context-toggle no-select"
@@ -107,10 +112,25 @@ export default function TrueFalseQuestion({
             aria-expanded={contextOpen}
             onClick={() => setContextOpen((o) => !o)}
           >
-            <span>📜 Văn bản đọc hiểu / Ngữ cảnh</span>
+            <span>
+              {image && !context
+                ? '🖼️ Hình minh họa / Sơ đồ'
+                : image
+                ? '📜 Ngữ cảnh & Hình minh họa'
+                : '📜 Văn bản đọc hiểu / Ngữ cảnh'}
+            </span>
             <span className="tf-context-chevron">{contextOpen ? '🔼 Thu gọn' : '🔽 Mở rộng'}</span>
           </button>
-          <div className="tf-context-body">{context}</div>
+          <div className="tf-context-body">
+            {context && <div className="tf-context-text">{context}</div>}
+            {image && (
+              <img
+                src={image}
+                alt={question.imageAlt || 'Hình minh họa câu hỏi'}
+                className="tf-context-img"
+              />
+            )}
+          </div>
         </section>
       )}
 

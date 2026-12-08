@@ -24,6 +24,8 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 **Cập nhật 2026-12-08**:
 - Nạp trọn bộ **60 câu hỏi** môn **Công nghệ 7 – Ôn tập cuối HK1** tại `src/data/subjects/congnghe7_cuoi_hk1.json` (`50` TN + `5` Đúng/Sai + `5` Tự luận, ID `cn7_ck1_tn01..50`, `tf01..05`, `tl01..05`, đối chiếu chuẩn SGK KNTT) song song với **46 câu Giữa HK1** cũ (`congnghe7.json`, giữ nguyên 100%) → tổng **106 câu / 2 kỳ**.
 - Chuẩn hóa `congNgheQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`, fallback `topic` cho dữ liệu cũ) và loại bỏ nhánh ghi đè doc cũ `congnghe_7_hk1` trong `syncSubjectData()` của `questionBank.js`.
+- Nạp trọn bộ **61 câu hỏi** môn **Khoa học Tự nhiên 7 – Ôn tập cuối HK1** tại `src/data/subjects/khtn7_cuoi_hk1.json` (`40` TN + `6` Đúng/Sai + `15` Tự luận, ID `khtn7_ck1_tn01..40`, `tf01..06`, `tl01..15`, đối chiếu chuẩn SGK KNTT) song song với **64 câu Giữa HK1** cũ (`khtn7.json`, giữ nguyên 100%) → tổng **125 câu / 2 kỳ**; chuẩn hóa `khoaHocTuNhienQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`, fallback `topic: q.topic || q.part || category`).
+- Bổ sung 4 hình vẽ SVG trực quan tại `public/images/khtn7/` (`ck1_tf01_nacl.svg`, `ck1_tf02_o2.svg`, `ck1_tf05_song_am.svg`, `ck1_tl07_do_thi_st.svg`) và hỗ trợ hiển thị `question.image` trong `TrueFalseQuestion.jsx/.css` (hiển thị toàn chiều rộng khi có hình sơ đồ/đồ thị, tránh lặp thẻ `<img>` ở `Quiz.jsx`, `Exam.jsx`, `Review.jsx`).
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
@@ -46,7 +48,7 @@ src/
 │   ├── NguVanExamPicker.css  ← CSS thẻ chọn đề + topbar/drawer/split 39/61 khi thi theo đề
 │   ├── Review.jsx            ← sổ tay câu sai (per-subject localStorage, lọc theo kỳ & phần)
 │   ├── QuestionRenderer.jsx  ← multiple_choice / calculation / short_essay (+ hiện keyPoints)
-│   ├── TrueFalseQuestion.jsx ← dạng câu Đúng/Sai độc lập (2 cột responsive)
+│   ├── TrueFalseQuestion.jsx ← dạng câu Đúng/Sai độc lập (2 cột responsive; hỗ trợ hiển thị `question.image`)
 │   ├── SplitView.jsx         ← bọc nội dung làm bài; nếu có `passage` → 2 cột (≥768px)
 │   └── PassagePanel.jsx/.css ← khung văn bản đọc hiểu (sticky, thu gọn/mở rộng trên mobile)
 ├── data/
@@ -55,14 +57,14 @@ src/
 │   ├── questionBank.js       ← index, getQuestionsForSubject(id, part, term), getTermsForSubject(), hasEssayQuestions(), hasTrueFalseQuestions()
 │   ├── tinHocQuestions.js    ← 70 câu
 │   ├── petB1Questions.js     ← 20 câu mẫu
-│   ├── khoaHocTuNhienQuestions.js ← từ subjects/khtn7.json (64 câu)
+│   ├── khoaHocTuNhienQuestions.js ← từ subjects/khtn7.json (64 Giữa HK1) + khtn7_cuoi_hk1.json (61 Cuối HK1) = 125 câu
 │   ├── lichSuDiaLiQuestions.js    ← từ subjects/ls_dl7_cuoi_hk1.json (49 câu Cuối HK1: 44 TN + 1 Đ/S + 4 TL)
 │   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (30 Cuối HK1 / 2 đề) = 76 câu
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 câu tự luận, 6 đề)
 │   ├── toanQuestions.js           ← từ subjects/toan7.js (102 câu, 6 đề)
 │   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 Giữa HK1) + congnghe7_cuoi_hk1.json (60 Cuối HK1) = 106 câu
 │   ├── gdDiaPhuongQuestions.js    ← từ subjects/gd_dia_phuong7_cuoi_hk1.json (26 câu Cuối HK1)
-│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, toan7, congnghe7, congnghe7_cuoi_hk1)
+│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, khtn7_cuoi_hk1, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, toan7, congnghe7, congnghe7_cuoi_hk1)
 ├── lib/
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
 │   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
@@ -86,7 +88,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 |----|-----|------|---------|
 | tin_hoc | Tin học | 💻 | 70 câu |
 | pet_b1 | PET B1 English | 🎓 | 20 câu mẫu |
-| khoa_hoc_tu_nhien | KHTN | 🔬 | 64 câu |
+| khoa_hoc_tu_nhien | KHTN | 🔬 | 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
 | lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | gdcd | GDCD | 🏛️ | 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
 | ngu_van | Ngữ văn | 📖 | 53 câu tự luận / 6 đề giữa kì I |

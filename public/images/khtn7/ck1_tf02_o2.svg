@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" role="img" aria-label="Sơ đồ mô tả quá trình hình thành liên kết cộng hóa trị trong phân tử khí oxygen O2">
+  <defs>
+    <marker id="arrow-o2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="820" height="260" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ═══ 1. NGUYÊN TỬ O THỨ NHẤT (+8: 2, 6) ═══ -->
+  <g transform="translate(110, 126)">
+    <circle r="34" fill="none" stroke="#64748b" stroke-width="1.7"/>
+    <circle r="64" fill="none" stroke="#64748b" stroke-width="1.7"/>
+    <circle r="20" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0c4a6e">+8</text>
+
+    <!-- Lớp 1: 2e -->
+    <circle cx="0" cy="-34" r="4.5" fill="#0284c7"/>
+    <circle cx="0" cy="34" r="4.5" fill="#0284c7"/>
+
+    <!-- Lớp 2: 6e (2e trên, 2e dưới, 2e trái/phải) -->
+    <circle cx="-32" cy="-55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="32" cy="-55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="-64" cy="0" r="4.5" fill="#0284c7"/>
+    <circle cx="-32" cy="55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="32" cy="55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="64" cy="0" r="4.5" fill="#0284c7"/>
+
+    <text x="0" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">O</text>
+    <text x="0" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">(2, 6)</text>
+  </g>
+
+  <!-- Dấu + -->
+  <text x="210" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#334155">+</text>
+
+  <!-- ═══ 2. NGUYÊN TỬ O THỨ HAI (+8: 2, 6) ═══ -->
+  <g transform="translate(310, 126)">
+    <circle r="34" fill="none" stroke="#64748b" stroke-width="1.7"/>
+    <circle r="64" fill="none" stroke="#64748b" stroke-width="1.7"/>
+    <circle r="20" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0c4a6e">+8</text>
+
+    <!-- Lớp 1: 2e -->
+    <circle cx="0" cy="-34" r="4.5" fill="#0284c7"/>
+    <circle cx="0" cy="34" r="4.5" fill="#0284c7"/>
+
+    <!-- Lớp 2: 6e -->
+    <circle cx="-32" cy="-55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="32" cy="-55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="64" cy="0" r="4.5" fill="#0284c7"/>
+    <circle cx="-32" cy="55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="32" cy="55.4" r="4.5" fill="#0284c7"/>
+    <circle cx="-64" cy="0" r="4.5" fill="#0284c7"/>
+
+    <text x="0" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">O</text>
+    <text x="0" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">(2, 6)</text>
+  </g>
+
+  <!-- Mũi tên -->
+  <line x1="408" y1="126" x2="462" y2="126" stroke="#334155" stroke-width="4" marker-end="url(#arrow-o2)"/>
+
+  <!-- ═══ 3. PHÂN TỬ O2 (Góp chung 2 cặp electron) ═══ -->
+  <g transform="translate(640, 126)">
+    <!-- Highlight vùng dùng chung (giao của 2 vòng tròn r=66 tại x=-46 và x=+46) -->
+    <ellipse cx="0" cy="0" rx="22" ry="48" fill="#fef3c7" opacity="0.9"/>
+
+    <!-- Nguyên tử O trái (tâm -46, 0) -->
+    <circle cx="-46" cy="0" r="34" fill="none" stroke="#64748b" stroke-width="1.7"/>
+    <circle cx="-46" cy="0" r="66" fill="none" stroke="#0284c7" stroke-width="1.9"/>
+    <circle cx="-46" cy="0" r="19" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="-46" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0c4a6e">+8</text>
+
+    <!-- Nguyên tử O phải (tâm +46, 0) -->
+    <circle cx="46" cy="0" r="34" fill="none" stroke="#64748b" stroke-width="1.7"/>
+    <circle cx="46" cy="0" r="66" fill="none" stroke="#0284c7" stroke-width="1.9"/>
+    <circle cx="46" cy="0" r="19" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="46" y="6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0c4a6e">+8</text>
+
+    <!-- Lớp 1 của O trái (2e) -->
+    <circle cx="-46" cy="-34" r="4.3" fill="#0284c7"/>
+    <circle cx="-46" cy="34" r="4.3" fill="#0284c7"/>
+    <!-- Lớp 1 của O phải (2e) -->
+    <circle cx="46" cy="-34" r="4.3" fill="#0284c7"/>
+    <circle cx="46" cy="34" r="4.3" fill="#0284c7"/>
+
+    <!-- 4e lớp ngoài KHÔNG dùng chung của O trái -->
+    <circle cx="-92.7" cy="-46.7" r="4.3" fill="#0284c7"/>
+    <circle cx="-112" cy="-12" r="4.3" fill="#0284c7"/>
+    <circle cx="-112" cy="12" r="4.3" fill="#0284c7"/>
+    <circle cx="-92.7" cy="46.7" r="4.3" fill="#0284c7"/>
+
+    <!-- 4e lớp ngoài KHÔNG dùng chung của O phải -->
+    <circle cx="92.7" cy="-46.7" r="4.3" fill="#0284c7"/>
+    <circle cx="112" cy="-12" r="4.3" fill="#0284c7"/>
+    <circle cx="112" cy="12" r="4.3" fill="#0284c7"/>
+    <circle cx="92.7" cy="46.7" r="4.3" fill="#0284c7"/>
+
+    <!-- 2 cặp electron dùng chung (4e màu cam nổi bật ở vùng giao) -->
+    <circle cx="-7" cy="-16" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="7" cy="-16" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="-7" cy="16" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="7" cy="16" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+
+    <text x="0" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">O₂</text>
+    <text x="0" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#b45309" font-weight="600">2 cặp electron dùng chung</text>
+  </g>
+</svg>

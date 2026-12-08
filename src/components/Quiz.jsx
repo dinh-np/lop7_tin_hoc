@@ -143,7 +143,7 @@ export default function Quiz({ subjectId, part = 'all', term = 'all', termLabel 
       <SplitView passage={isTrueFalse ? null : currentQuestion.passage}>
       {/* Question */}
       {!isTrueFalse && <p className="question-text">{currentQuestion.question}</p>}
-      {currentQuestion.image && (
+      {!isTrueFalse && currentQuestion.image && (
         <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
       )}
 

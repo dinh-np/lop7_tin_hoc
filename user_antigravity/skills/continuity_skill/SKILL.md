@@ -42,7 +42,8 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] Migrate Supabase → Firebase Firestore (Offline-First)
 - [x] Gemini AI integration (post-exam analysis, chỉ câu TN)
 - [x] Dữ liệu hoàn thiện **10/10 môn**:
-  - Tin học (70), PET B1 (20), KHTN (64), Ngữ văn (53 câu / 6 đề)
+  - Tin học (70), PET B1 (20), Ngữ văn (53 câu / 6 đề)
+  - Khoa học Tự nhiên (125 câu: 64 *Ôn tập giữa HK1* + 61 *Ôn tập cuối HK1* [40 TN + 6 Đ/S + 15 TL] tại `khtn7_cuoi_hk1.json`, kèm 4 hình SVG tại `public/images/khtn7/`)
   - Lịch sử & Địa lí (49 câu *Ôn tập cuối HK1*: 44 TN + 1 Đ/S + 4 TL tại `ls_dl7_cuoi_hk1.json`)
   - GDCD (76 câu: 46 câu *Ôn tập giữa HK1* + 30 câu *Ôn tập cuối HK1* gồm Đề 01 & Đề 02 qua `GdcdExam`)
   - Toán (102 câu: 72 TN + 30 TL / 6 đề thi qua `ToanExam`)
@@ -53,7 +54,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] Nâng cấp `Exam.jsx` chế độ thi trọn bộ 1 đề (`examId`) hỗ trợ đủ Trắc nghiệm, Đúng/Sai và Tự luận + lưu `test_id` lên Firebase
 - [x] Tách Phần Trắc nghiệm / Đúng & Sai / Tự luận kèm bộ đếm số câu trên giao diện Dashboard
 - [x] Nâng cấp toàn diện dạng bài Đúng / Sai (`TrueFalseQuestion.jsx/.css`):
-  - Bố cục 2 cột (≥768px): ngữ cảnh vàng sticky bên trái, các nhận định với nút Đúng (xanh lục) / Sai (đỏ) bên phải.
+  - Bố cục 2 cột (≥768px): ngữ cảnh vàng sticky bên trái, các nhận định với nút Đúng (xanh lục) / Sai (đỏ) bên phải; hỗ trợ hiển thị `question.image` toàn chiều rộng khi có hình sơ đồ/đồ thị.
   - Phản hồi tức thì trong Luyện tập kèm giải thích "Tại sao Đúng / Sai".
   - Chấm điểm chuẩn Bộ GD&ĐT (1 ý: 0.1, 2 ý: 0.25, 3 ý: 0.5, 4 ý: 1.0) qua `lib/trueFalse.js`.
   - Tích hợp mượt mà vào Thi thử (`Exam.jsx`), Sổ tay sai (`Review.jsx`), và lưu an toàn lên Firebase.
@@ -63,7 +64,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] Memory files (PROJECT_MEMORY, context_hub, continuity_skill, project_context, them-cau-hoi)
 
 ## Việc còn lại (TODO)
-- [ ] Tiếp tục nạp các đề thi **Ôn tập cuối HK1** cho các môn còn lại (Toán, Ngữ văn, KHTN, Tin học, Tiếng Anh...) khi có tài liệu.
+- [ ] Tiếp tục nạp các đề thi **Ôn tập cuối HK1** cho các môn còn lại (Toán, Ngữ văn, Tin học, Tiếng Anh...) khi có tài liệu.
 - [ ] Giai đoạn tiếp theo: mở rộng kỳ **Ôn tập giữa HK2** (`HK2_GiuaKy`) và **Ôn tập cuối HK2** (`HK2_CuoiKy`) theo đúng chuẩn `src/data/terms.js`.
 - [ ] Cân nhắc code-split nếu bundle > 500 kB tiếp tục tăng.
 

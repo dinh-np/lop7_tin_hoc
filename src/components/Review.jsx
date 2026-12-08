@@ -115,7 +115,7 @@ export default function Review({ subjectId, part = 'all', term = 'all', termLabe
 
       <SplitView passage={isTrueFalse ? null : currentQuestion.passage}>
       {!isTrueFalse && <p className="question-text">{currentQuestion.question}</p>}
-      {currentQuestion.image && (
+      {!isTrueFalse && currentQuestion.image && (
         <img src={currentQuestion.image} alt="Hình minh họa" className="question-img" />
       )}
 
