@@ -10,12 +10,11 @@ import { getSubject } from './data/subjects';
 import {
   getQuestionsForSubject,
   getTermsForSubject,
-  hasEssayQuestions,
-  hasTrueFalseQuestions,
   syncSubjectData,
 } from './data/questionBank';
 import { gdcdTestMeta } from './data/gdcdQuestions';
 import { toanTestMeta } from './data/toanQuestions';
+import { nguVanTestMeta } from './data/nguVanQuestions';
 import { enablePersistentStorage } from './lib/storagePersist';
 import './styles/theme.css';
 
@@ -96,28 +95,32 @@ function App() {
       : 'all';
   const activeTermInfo = subjectTerms.find((t) => t.id === activeTerm) || null;
 
-  const splitParts = selectedSubject ? hasEssayQuestions(selectedSubject, activeTerm) : false;
-  const hasTF = selectedSubject ? hasTrueFalseQuestions(selectedSubject, activeTerm) : false;
+  const mcqCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'mcq', activeTerm).length : 0;
+  const tfCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'tf', activeTerm).length : 0;
+  const essayCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'essay', activeTerm).length : 0;
+  const activePartTypes = (mcqCount > 0 ? 1 : 0) + (tfCount > 0 ? 1 : 0) + (essayCount > 0 ? 1 : 0);
+  const showPartTabs = activePartTypes > 1;
+  const defaultPart = mcqCount > 0 ? 'mcq' : tfCount > 0 ? 'tf' : essayCount > 0 ? 'essay' : 'all';
+
   const hasGdcdExamPapers =
     selectedSubject === 'gdcd' &&
     gdcdTestMeta.some((m) => m.isExamPaper && (activeTerm === 'all' || m.term === activeTerm));
   const hasToanExamPapers =
     selectedSubject === 'toan' &&
     toanTestMeta.some((m) => m.isExamPaper && (activeTerm === 'all' || m.term === activeTerm));
+  const hasNguVanExamPapers =
+    selectedSubject === 'ngu_van' &&
+    nguVanTestMeta.some((m) => m.isExamPaper && (activeTerm === 'all' || m.term === activeTerm));
   const usesExamPicker =
     mode === 'exam' &&
-    (selectedSubject === 'ngu_van' || hasToanExamPapers || hasGdcdExamPapers);
+    (hasNguVanExamPapers || hasToanExamPapers || hasGdcdExamPapers);
   const effectivePartChoice =
-    partChoice === 'essay' && !splitParts
-      ? 'mcq'
-      : partChoice === 'tf' && !hasTF
-      ? 'mcq'
+    (partChoice === 'mcq' && mcqCount === 0) ||
+    (partChoice === 'tf' && tfCount === 0) ||
+    (partChoice === 'essay' && essayCount === 0)
+      ? defaultPart
       : partChoice;
-  const part = splitParts || hasTF ? effectivePartChoice : 'all';
-
-  const mcqCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'mcq', activeTerm).length : 0;
-  const tfCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'tf', activeTerm).length : 0;
-  const essayCount = selectedSubject ? getQuestionsForSubject(selectedSubject, 'essay', activeTerm).length : 0;
+  const part = showPartTabs ? effectivePartChoice : 'all';
 
   return (
     <div className="app">
@@ -212,16 +215,18 @@ function App() {
               </button>
             </nav>
 
-            {/* Tách riêng Trắc nghiệm / Tự luận (ẩn khi đang ở màn hình chọn đề thi trọn vẹn) */}
-            {!usesExamPicker && (splitParts || hasTF) && (
+            {/* Tách riêng Trắc nghiệm / Đúng-Sai / Tự luận (chỉ hiện khi có ≥2 dạng câu hỏi và không ở màn hình chọn đề) */}
+            {!usesExamPicker && showPartTabs && (
               <nav className="nav" style={{ marginBottom: 12 }}>
-                <button
-                  className={`nav-btn ${effectivePartChoice === 'mcq' ? 'active' : ''}`}
-                  onClick={() => setPartChoice('mcq')}
-                >
-                  🔘 Phần Trắc nghiệm ({mcqCount})
-                </button>
-                {hasTF && (
+                {mcqCount > 0 && (
+                  <button
+                    className={`nav-btn ${effectivePartChoice === 'mcq' ? 'active' : ''}`}
+                    onClick={() => setPartChoice('mcq')}
+                  >
+                    🔘 Phần Trắc nghiệm ({mcqCount})
+                  </button>
+                )}
+                {tfCount > 0 && (
                   <button
                     className={`nav-btn ${effectivePartChoice === 'tf' ? 'active' : ''}`}
                     onClick={() => setPartChoice('tf')}
@@ -229,7 +234,7 @@ function App() {
                     ⚖️ Đúng / Sai ({tfCount})
                   </button>
                 )}
-                {splitParts && (
+                {essayCount > 0 && (
                   <button
                     className={`nav-btn ${effectivePartChoice === 'essay' ? 'active' : ''}`}
                     onClick={() => setPartChoice('essay')}
@@ -252,8 +257,15 @@ function App() {
                 />
               )}
               {mode === 'exam' && (
-                selectedSubject === 'ngu_van'
-                  ? <NguVanExam key={`exam-${selectedSubject}-${refreshKey}`} subjectId={selectedSubject} />
+                hasNguVanExamPapers
+                  ? (
+                    <NguVanExam
+                      key={`exam-${selectedSubject}-${activeTerm}-${refreshKey}`}
+                      subjectId={selectedSubject}
+                      term={activeTerm}
+                      termLabel={activeTermInfo?.label || ''}
+                    />
+                  )
                   : hasToanExamPapers
                   ? (
                     <ToanExam
