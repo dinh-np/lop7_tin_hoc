@@ -26,6 +26,8 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Chuẩn hóa `congNgheQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`, fallback `topic` cho dữ liệu cũ) và loại bỏ nhánh ghi đè doc cũ `congnghe_7_hk1` trong `syncSubjectData()` của `questionBank.js`.
 - Nạp trọn bộ **61 câu hỏi** môn **Khoa học Tự nhiên 7 – Ôn tập cuối HK1** tại `src/data/subjects/khtn7_cuoi_hk1.json` (`40` TN + `6` Đúng/Sai + `15` Tự luận, ID `khtn7_ck1_tn01..40`, `tf01..06`, `tl01..15`, đối chiếu chuẩn SGK KNTT) song song với **64 câu Giữa HK1** cũ (`khtn7.json`, giữ nguyên 100%) → tổng **125 câu / 2 kỳ**; chuẩn hóa `khoaHocTuNhienQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`, fallback `topic: q.topic || q.part || category`).
 - Bổ sung 4 hình vẽ SVG trực quan tại `public/images/khtn7/` (`ck1_tf01_nacl.svg`, `ck1_tf02_o2.svg`, `ck1_tf05_song_am.svg`, `ck1_tl07_do_thi_st.svg`) và hỗ trợ hiển thị `question.image` trong `TrueFalseQuestion.jsx/.css` (hiển thị toàn chiều rộng khi có hình sơ đồ/đồ thị, tránh lặp thẻ `<img>` ở `Quiz.jsx`, `Exam.jsx`, `Review.jsx`).
+- Nạp trọn bộ **8 đề Toán 7 – Ôn tập cuối HK1** tại `src/data/subjects/toan7_cuoi_hk1.json` (**144 câu**: `96` TN + `48` TL, 90 phút/đề, ID `toan7_ck1_de01_tn01..tl06` → `de08`, chuẩn Unicode toán học sạch không LaTeX thô, đối chiếu SGK Toán 7 KNTT) song song với **6 đề Giữa HK1** cũ (`toan7.js`, 102 câu, 60 phút/đề, giữ nguyên 100%) → tổng **246 câu / 14 đề / 2 kỳ**; tạo **41 hình vẽ & biểu đồ SVG** trong `public/images/math7_ck1/`.
+- Chuẩn hóa `toanQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`) và nâng cấp `ToanExam.jsx` + `App.jsx` theo chuẩn `GdcdExam.jsx` (lọc đề theo kỳ đang chọn, mặc định mở `Ôn tập cuối HK1`).
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
@@ -43,7 +45,7 @@ src/
 │   ├── Exam.jsx              ← thi thử + Firebase save + AI analysis; props: examId, examTitle, durationMinutes
 │   │                            (có examId → layout compact: topbar sticky + drawer danh sách câu, KHÔNG shuffle)
 │   ├── NguVanExam.jsx        ← Ngữ văn: màn chọn 1 trong 6 đề → render <Exam examId=.../>
-│   ├── ToanExam.jsx          ← Toán: màn chọn 1 trong 6 đề → render <Exam examId=.../>
+│   ├── ToanExam.jsx          ← Toán: chọn đề thi thử theo kỳ (Giữa HK1: 6 đề 60', Cuối HK1: 8 đề 90') → render <Exam examId=.../>
 │   ├── GdcdExam.jsx          ← GDCD: chọn đề thi thử theo kỳ (Cuối HK1: Đề 01, Đề 02...) → render <Exam examId=.../>
 │   ├── NguVanExamPicker.css  ← CSS thẻ chọn đề + topbar/drawer/split 39/61 khi thi theo đề
 │   ├── Review.jsx            ← sổ tay câu sai (per-subject localStorage, lọc theo kỳ & phần)
@@ -61,10 +63,10 @@ src/
 │   ├── lichSuDiaLiQuestions.js    ← từ subjects/ls_dl7_cuoi_hk1.json (49 câu Cuối HK1: 44 TN + 1 Đ/S + 4 TL)
 │   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (30 Cuối HK1 / 2 đề) = 76 câu
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 câu tự luận, 6 đề)
-│   ├── toanQuestions.js           ← từ subjects/toan7.js (102 câu, 6 đề)
+│   ├── toanQuestions.js           ← từ subjects/toan7.js (102 Giữa HK1 / 6 đề) + toan7_cuoi_hk1.json (144 Cuối HK1 / 8 đề) = 246 câu
 │   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 Giữa HK1) + congnghe7_cuoi_hk1.json (60 Cuối HK1) = 106 câu
 │   ├── gdDiaPhuongQuestions.js    ← từ subjects/gd_dia_phuong7_cuoi_hk1.json (26 câu Cuối HK1)
-│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, khtn7_cuoi_hk1, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, toan7, congnghe7, congnghe7_cuoi_hk1)
+│   └── subjects/             ← file JSON/JS nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, khtn7_cuoi_hk1, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, toan7, toan7_cuoi_hk1, congnghe7, congnghe7_cuoi_hk1)
 ├── lib/
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
 │   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
@@ -92,7 +94,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | gdcd | GDCD | 🏛️ | 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
 | ngu_van | Ngữ văn | 📖 | 53 câu tự luận / 6 đề giữa kì I |
-| toan | Toán | 📐 | 102 câu (72 TN + 30 TL) / 6 đề |
+| toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
 | tieng_anh | Tiếng Anh | 🇬🇧 | 114 câu (tải từ Firestore) |
 | cong_nghe | Công nghệ | ⚙️ | 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | gd_dia_phuong | GD địa phương | 🏠 | 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |

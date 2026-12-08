@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+  <title>Hai góc đối đỉnh O1 và O2</title>
+  <rect x="1" y="1" width="338" height="148" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+
+  <line x1="55" y1="40" x2="285" y2="112" stroke="#0f172a" stroke-width="2"/>
+  <line x1="55" y1="112" x2="285" y2="40" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="170" cy="76" r="3" fill="#0f172a"/>
+  <text x="170" y="102" text-anchor="middle" class="lbl">O</text>
+  <path d="M 196.8 84.2 A 28 28 0 0 0 196.8 67.8" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="208" y="81" class="ang">1</text>
+  <path d="M 143.2 67.8 A 28 28 0 0 0 143.2 84.2" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="125" y="81" class="val">2</text>
+
+</svg>

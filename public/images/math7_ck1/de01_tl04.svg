@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" width="380" height="210">
+  <title>Hình de01_tl04.svg</title>
+  <rect x="1" y="1" width="378" height="208" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+  <line x1="48" y1="72" x2="325" y2="72" stroke="#0f172a" stroke-width="2"/>
+  <line x1="48" y1="148" x2="325" y2="148" stroke="#0f172a" stroke-width="2"/>
+  <line x1="235" y1="26" x2="125" y2="194" stroke="#0f172a" stroke-width="2"/>
+  <text x="334" y="77" class="lbl">a</text>
+  <text x="334" y="153" class="lbl">b</text>
+  <text x="245" y="38" class="lbl">c</text>
+  <circle cx="205" cy="72" r="3" fill="#0f172a"/>
+  <text x="183" y="62" class="lbl">A</text>
+  <circle cx="155" cy="148" r="3" fill="#0f172a"/>
+  <text x="131" y="138" class="lbl">B</text>
+  <path d="M 227.0 72.0 A 22 22 0 0 0 217.0 53.6" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="239.3" y="58.4" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#2563eb">65°</text>
+  <path d="M 177.0 148.0 A 22 22 0 0 0 167.0 129.6" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="189.3" y="134.4" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#dc2626">x</text>
+</svg>

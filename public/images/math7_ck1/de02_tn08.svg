@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 185" width="360" height="185">
+  <title>Đường trung trực d của AB</title>
+  <rect x="1" y="1" width="358" height="183" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+
+  <line x1="65" y1="142" x2="295" y2="142" stroke="#0f172a" stroke-width="2"/>
+  <line x1="180" y1="24" x2="180" y2="162" stroke="#2563eb" stroke-width="2"/>
+  <line x1="180" y1="54" x2="65" y2="142" stroke="#0f172a" stroke-width="2"/>
+  <line x1="180" y1="54" x2="295" y2="142" stroke="#0f172a" stroke-width="2"/>
+  <polyline points="180,130 192,130 192,142" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+    <line x1="122.5" y1="136.0" x2="122.5" y2="148.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="237.5" y1="136.0" x2="237.5" y2="148.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="180" cy="54" r="3" fill="#0f172a"/>
+  <text x="166" y="34" class="lbl" fill="#2563eb">d</text>
+  <text x="164" y="56" class="lbl">M</text>
+  <text x="52" y="156" class="lbl">A</text>
+  <text x="164" y="160" class="lbl">O</text>
+  <text x="302" y="156" class="lbl">B</text>
+  <text x="102" y="92" text-anchor="middle" class="ang">x + 2</text>
+  <text x="252" y="92" text-anchor="middle" class="val">7</text>
+
+</svg>

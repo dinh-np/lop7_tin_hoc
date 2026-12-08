@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280">
+  <title>Mức độ yêu thích các loại sách (200 học sinh)</title>
+  <rect x="1" y="1" width="458" height="278" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+  <text x="230.0" y="26" text-anchor="middle" class="title">Mức độ yêu thích các loại sách (200 học sinh)</text>
+  <path d="M 230 152 L 230.00 64.00 A 88 88 0 0 1 313.69 124.81 Z" fill="#93c5fd" stroke="#ffffff" stroke-width="2"/>
+  <text x="259.0" y="109.1" text-anchor="middle" class="txt-b">Văn học</text>
+  <text x="259.0" y="126.1" text-anchor="middle" class="txt-b">20%</text>
+  <path d="M 230 152 L 313.69 124.81 A 88 88 0 0 1 178.27 223.19 Z" fill="#86efac" stroke="#ffffff" stroke-width="2"/>
+  <text x="259.0" y="188.9" text-anchor="middle" class="txt-b">Giải trí</text>
+  <text x="259.0" y="205.9" text-anchor="middle" class="txt-b">40%</text>
+  <path d="M 230 152 L 178.27 223.19 A 88 88 0 0 1 178.27 80.81 Z" fill="#fde68a" stroke="#ffffff" stroke-width="2"/>
+  <text x="180.7" y="150.0" text-anchor="middle" class="txt-b">Khoa học</text>
+  <text x="180.7" y="167.0" text-anchor="middle" class="ang">(?%)</text>
+  <path d="M 230 152 L 178.27 80.81 A 88 88 0 0 1 230.00 64.00 Z" fill="#fca5a5" stroke="#ffffff" stroke-width="2"/>
+  <polyline points="206.9,80.9 197.2,51.2 179.2,51.2" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <text x="174.2" y="55.2" text-anchor="end" class="txt-b">Kỹ năng sống (10%)</text>
+  <circle cx="230" cy="152" r="88" fill="none" stroke="#334155" stroke-width="1.5"/>
+</svg>

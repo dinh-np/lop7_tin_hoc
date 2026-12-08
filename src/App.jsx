@@ -15,6 +15,7 @@ import {
   syncSubjectData,
 } from './data/questionBank';
 import { gdcdTestMeta } from './data/gdcdQuestions';
+import { toanTestMeta } from './data/toanQuestions';
 import { enablePersistentStorage } from './lib/storagePersist';
 import './styles/theme.css';
 
@@ -100,9 +101,12 @@ function App() {
   const hasGdcdExamPapers =
     selectedSubject === 'gdcd' &&
     gdcdTestMeta.some((m) => m.isExamPaper && (activeTerm === 'all' || m.term === activeTerm));
+  const hasToanExamPapers =
+    selectedSubject === 'toan' &&
+    toanTestMeta.some((m) => m.isExamPaper && (activeTerm === 'all' || m.term === activeTerm));
   const usesExamPicker =
     mode === 'exam' &&
-    (selectedSubject === 'ngu_van' || selectedSubject === 'toan' || hasGdcdExamPapers);
+    (selectedSubject === 'ngu_van' || hasToanExamPapers || hasGdcdExamPapers);
   const effectivePartChoice =
     partChoice === 'essay' && !splitParts
       ? 'mcq'
@@ -250,8 +254,15 @@ function App() {
               {mode === 'exam' && (
                 selectedSubject === 'ngu_van'
                   ? <NguVanExam key={`exam-${selectedSubject}-${refreshKey}`} subjectId={selectedSubject} />
-                  : selectedSubject === 'toan'
-                  ? <ToanExam key={`exam-${selectedSubject}-${refreshKey}`} subjectId={selectedSubject} />
+                  : hasToanExamPapers
+                  ? (
+                    <ToanExam
+                      key={`exam-${selectedSubject}-${activeTerm}-${refreshKey}`}
+                      subjectId={selectedSubject}
+                      term={activeTerm}
+                      termLabel={activeTermInfo?.label || ''}
+                    />
+                  )
                   : hasGdcdExamPapers
                   ? (
                     <GdcdExam

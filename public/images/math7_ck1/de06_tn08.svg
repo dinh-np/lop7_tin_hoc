@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <title>Tam giác ABE và ACF với góc ABE = góc ACF</title>
+  <rect x="1" y="1" width="318" height="198" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+
+  <polygon points="160,30 78,168 242,168" fill="#eff6ff" fill-opacity="0.35" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="78" y1="168" x2="205" y2="106" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="242" y1="168" x2="115" y2="106" stroke="#2563eb" stroke-width="1.8"/>
+  <path d="M 103.2 155.7 A 28 28 0 0 0 92.4 144.0" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <path d="M 227.6 144.0 A 28 28 0 0 0 216.8 155.7" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="160" y="22" text-anchor="middle" class="lbl">A</text>
+  <text x="64" y="180" class="lbl">B</text>
+  <text x="248" y="180" class="lbl">C</text>
+  <text x="98" y="106" class="lbl">F</text>
+  <text x="212" y="106" class="lbl">E</text>
+
+</svg>

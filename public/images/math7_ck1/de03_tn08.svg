@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185">
+  <title>AC cắt BD tại O với OA = OC</title>
+  <rect x="1" y="1" width="318" height="183" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+
+  <polygon points="95,38 225,38 160,94" fill="#eff6ff" fill-opacity="0.5" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="95,150 225,150 160,94" fill="#fef3c7" fill-opacity="0.45" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="131.4" y1="61.5" x2="123.6" y2="70.5" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="196.4" y1="117.5" x2="188.6" y2="126.5" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="160" cy="94" r="3" fill="#0f172a"/>
+  <text x="80" y="36" class="lbl">A</text>
+  <text x="234" y="36" class="lbl">B</text>
+  <text x="234" y="158" class="lbl">C</text>
+  <text x="78" y="158" class="lbl">D</text>
+  <text x="174" y="99" class="lbl">O</text>
+
+</svg>

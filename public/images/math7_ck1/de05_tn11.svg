@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 265" width="480" height="265">
+  <title>Số lượt bạn đọc đến thư viện trong năm ngày</title>
+  <rect x="1" y="1" width="478" height="263" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+  <text x="240.0" y="24" text-anchor="middle" class="title">Số lượt bạn đọc đến thư viện trong năm ngày</text>
+  <line x1="62" y1="38" x2="62" y2="217" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="62,33 58,41 66,41" fill="#334155"/>
+  <text x="56" y="32" text-anchor="start" class="axis-lbl" font-weight="600">Số lượt</text>
+  <line x1="62" y1="217" x2="440" y2="217" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="445,217 437,213 437,221" fill="#334155"/>
+  <text x="448" y="221" text-anchor="start" class="axis-lbl" font-weight="600">Ngày</text>
+  <line x1="58" y1="217.0" x2="62" y2="217.0" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="221.0" text-anchor="end" class="axis-lbl">30</text>
+  <line x1="62" y1="186.3" x2="422" y2="186.3" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="58" y1="186.3" x2="62" y2="186.3" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="190.3" text-anchor="end" class="axis-lbl">40</text>
+  <line x1="62" y1="155.5" x2="422" y2="155.5" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="58" y1="155.5" x2="62" y2="155.5" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="159.5" text-anchor="end" class="axis-lbl">50</text>
+  <line x1="62" y1="124.8" x2="422" y2="124.8" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="58" y1="124.8" x2="62" y2="124.8" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="128.8" text-anchor="end" class="axis-lbl">60</text>
+  <line x1="62" y1="94.1" x2="422" y2="94.1" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="58" y1="94.1" x2="62" y2="94.1" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="98.1" text-anchor="end" class="axis-lbl">70</text>
+  <line x1="62" y1="63.4" x2="422" y2="63.4" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="58" y1="63.4" x2="62" y2="63.4" stroke="#334155" stroke-width="1.4"/>
+  <text x="54" y="67.4" text-anchor="end" class="axis-lbl">80</text>
+  <polyline points="108.7,170.9 175.3,124.8 242.0,149.4 308.7,94.1 375.3,115.6" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="108.7" y1="217" x2="108.7" y2="221" stroke="#334155" stroke-width="1.3"/>
+  <text x="108.7" y="237" text-anchor="middle" class="axis-lbl">Thứ Hai</text>
+  <circle cx="108.7" cy="170.9" r="4.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="108.7" y="160.9" text-anchor="middle" class="val">45</text>
+  <line x1="175.3" y1="217" x2="175.3" y2="221" stroke="#334155" stroke-width="1.3"/>
+  <text x="175.3" y="237" text-anchor="middle" class="axis-lbl">Thứ Ba</text>
+  <circle cx="175.3" cy="124.8" r="4.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="175.3" y="114.8" text-anchor="middle" class="val">60</text>
+  <line x1="242.0" y1="217" x2="242.0" y2="221" stroke="#334155" stroke-width="1.3"/>
+  <text x="242.0" y="237" text-anchor="middle" class="axis-lbl">Thứ Tư</text>
+  <circle cx="242.0" cy="149.4" r="4.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="242.0" y="139.4" text-anchor="middle" class="val">52</text>
+  <line x1="308.7" y1="217" x2="308.7" y2="221" stroke="#334155" stroke-width="1.3"/>
+  <text x="308.7" y="237" text-anchor="middle" class="axis-lbl">Thứ Năm</text>
+  <circle cx="308.7" cy="94.1" r="4.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="308.7" y="84.1" text-anchor="middle" class="val">70</text>
+  <line x1="375.3" y1="217" x2="375.3" y2="221" stroke="#334155" stroke-width="1.3"/>
+  <text x="375.3" y="237" text-anchor="middle" class="axis-lbl">Thứ Sáu</text>
+  <circle cx="375.3" cy="115.6" r="4.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="375.3" y="105.6" text-anchor="middle" class="val">63</text>
+</svg>

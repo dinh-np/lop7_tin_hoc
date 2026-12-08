@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 160" width="540" height="160">
+  <title>Đường trung trực</title>
+  <rect x="1" y="1" width="538" height="158" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>
+    .lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; font-weight: 600; }
+    .txt { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; }
+    .title { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 14.5px; fill: #0f172a; font-weight: 700; }
+    .val { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #1d4ed8; font-weight: 700; }
+    .ang { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 13px; fill: #dc2626; font-weight: 700; }
+    .axis-lbl { font-family: Segoe UI, Roboto, Arial, sans-serif; font-size: 12px; fill: #475569; }
+  </style>
+  <line x1="30" y1="92" x2="124" y2="92" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="30" cy="92" r="2.5" fill="#0f172a"/>
+  <circle cx="124" cy="92" r="2.5" fill="#0f172a"/>
+  <text x="28" y="110" text-anchor="middle" class="lbl">M</text>
+  <text x="126" y="110" text-anchor="middle" class="lbl">N</text>
+  <line x1="77.0" y1="30" x2="77.0" y2="122" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="77.0,83 86.0,83 86.0,92" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="63.0" y="42" class="lbl" fill="#2563eb">d</text>
+  <line x1="53.5" y1="87.0" x2="53.5" y2="97.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="100.5" y1="87.0" x2="100.5" y2="97.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="77" y="144" text-anchor="middle" class="txt-b">Hình 1</text>
+  <line x1="162" y1="92" x2="256" y2="92" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="162" cy="92" r="2.5" fill="#0f172a"/>
+  <circle cx="256" cy="92" r="2.5" fill="#0f172a"/>
+  <text x="160" y="110" text-anchor="middle" class="lbl">M</text>
+  <text x="258" y="110" text-anchor="middle" class="lbl">N</text>
+  <line x1="225.0" y1="30" x2="197.0" y2="122" stroke="#2563eb" stroke-width="2"/>
+  <text x="211.0" y="42" class="lbl" fill="#2563eb">d</text>
+  <line x1="185.5" y1="87.0" x2="185.5" y2="97.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="232.5" y1="87.0" x2="232.5" y2="97.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="209" y="144" text-anchor="middle" class="txt-b">Hình 2</text>
+  <line x1="294" y1="92" x2="388" y2="92" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="294" cy="92" r="2.5" fill="#0f172a"/>
+  <circle cx="388" cy="92" r="2.5" fill="#0f172a"/>
+  <text x="292" y="110" text-anchor="middle" class="lbl">M</text>
+  <text x="390" y="110" text-anchor="middle" class="lbl">N</text>
+  <line x1="328" y1="30" x2="328" y2="122" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="328,83 337,83 337,92" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="314" y="42" class="lbl" fill="#2563eb">d</text>
+  <text x="341" y="144" text-anchor="middle" class="txt-b">Hình 3</text>
+  <line x1="426" y1="92" x2="520" y2="92" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="426" cy="92" r="2.5" fill="#0f172a"/>
+  <circle cx="520" cy="92" r="2.5" fill="#0f172a"/>
+  <text x="424" y="110" text-anchor="middle" class="lbl">M</text>
+  <text x="522" y="110" text-anchor="middle" class="lbl">N</text>
+  <line x1="476" y1="30" x2="448" y2="122" stroke="#2563eb" stroke-width="2"/>
+  <text x="462" y="42" class="lbl" fill="#2563eb">d</text>
+  <text x="473" y="144" text-anchor="middle" class="txt-b">Hình 4</text>
+</svg>
