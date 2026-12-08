@@ -1,0 +1,1003 @@
+{
+  "test_id": "congnghe_7_hk1_cuoiky",
+  "title": "Công nghệ 7 - Ôn tập cuối HK1",
+  "subject": "cong_nghe",
+  "term": "HK1_CuoiKy",
+  "category": "Ôn tập cuối HK1",
+  "grade": 7,
+  "time_limit_minutes": 45,
+  "is_active": true,
+  "questions": [
+    {
+      "id": "cn7_ck1_tn01",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Vai trò cung cấp lương thực, thực phẩm của trồng trọt là cung cấp sản phẩm nào sau đây?",
+      "options": [
+        "A. Lúa, ngô, rau xanh.",
+        "B. Sợi bông, gỗ.",
+        "C. Cao su, mía đường.",
+        "D. Cà phê, chè."
+      ],
+      "answer": 0,
+      "explanation": "Lúa, ngô (lương thực) và rau xanh (thực phẩm) là các sản phẩm trực tiếp cung cấp lương thực, thực phẩm cho con người. Sợi bông, gỗ, cao su, mía đường, cà phê, chè chủ yếu là nguyên liệu cho công nghiệp chế biến hoặc xuất khẩu."
+    },
+    {
+      "id": "cn7_ck1_tn02",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Sản phẩm nào của trồng trọt cung cấp nguyên liệu cho công nghiệp chế biến?",
+      "options": [
+        "A. Thịt, trứng, sữa.",
+        "B. Mía, bông, chè.",
+        "C. Tôm, cá, mực.",
+        "D. Than đá, dầu mỏ."
+      ],
+      "answer": 1,
+      "explanation": "Mía (chế biến đường), bông (dệt may), chè (chế biến trà) là các sản phẩm của ngành trồng trọt dùng làm nguyên liệu cho công nghiệp chế biến."
+    },
+    {
+      "id": "cn7_ck1_tn03",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Hoạt động trồng trọt giúp cải thiện môi trường sống bằng cách nào?",
+      "options": [
+        "A. Hấp thụ khí CO₂, nhả khí O₂.",
+        "B. Tăng lượng khí thải nhà kính.",
+        "C. Làm tăng xói mòn đất đai.",
+        "D. Giảm độ ẩm của không khí."
+      ],
+      "answer": 0,
+      "explanation": "Cây xanh quang hợp hấp thụ khí các-bô-níc (CO₂) và thải ra khí ô-xi (O₂), giúp điều hòa không khí, giảm hiệu ứng nhà kính và cải thiện môi trường sống."
+    },
+    {
+      "id": "cn7_ck1_tn04",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Nhóm cây trồng nào sau đây thuộc nhóm cây lương thực?",
+      "options": [
+        "A. Bắp cải, cà chua.",
+        "B. Cam, bưởi, xoài.",
+        "C. Lúa, ngô, khoai, sắn.",
+        "D. Cà phê, cao su, hồ tiêu."
+      ],
+      "answer": 2,
+      "explanation": "Lúa, ngô, khoai, sắn là các cây trồng cung cấp tinh bột chủ yếu, thuộc nhóm cây lương thực (SGK Công nghệ 7 KNTT, Bài 1)."
+    },
+    {
+      "id": "cn7_ck1_tn05",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Cây trồng nào thuộc nhóm cây công nghiệp?",
+      "options": [
+        "A. Cao su, cà phê.",
+        "B. Lúa nước, khoai lang.",
+        "C. Rau muống, xà lách.",
+        "D. Hoa hồng, hoa cúc."
+      ],
+      "answer": 0,
+      "explanation": "Cao su và cà phê là cây công nghiệp lâu năm, sản phẩm dùng làm nguyên liệu chế biến công nghiệp và xuất khẩu."
+    },
+    {
+      "id": "cn7_ck1_tn06",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Nhóm cây nào cung cấp vitamin, chất khoáng và chất xơ chủ yếu cho bữa ăn hằng ngày?",
+      "options": [
+        "A. Cây cảnh.",
+        "B. Cây lương thực.",
+        "C. Cây rau, cây ăn quả.",
+        "D. Cây công nghiệp."
+      ],
+      "answer": 2,
+      "explanation": "Cây rau và cây ăn quả là nguồn cung cấp giàu vitamin, chất khoáng và chất xơ thiết yếu cho bữa ăn hằng ngày."
+    },
+    {
+      "id": "cn7_ck1_tn07",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Người trực tiếp lai tạo giống cây trồng mới và nghiên cứu kĩ thuật canh tác thuộc nghề nào?",
+      "options": [
+        "A. Nhà khoa học cây trồng.",
+        "B. Kĩ thuật viên lâm nghiệp.",
+        "C. Bác sĩ thú y.",
+        "D. Kĩ sư nuôi trồng thủy sản."
+      ],
+      "answer": 0,
+      "explanation": "Nhà khoa học cây trồng (hoặc kĩ sư trồng trọt) chuyên nghiên cứu chọn tạo giống cây trồng mới, nghiên cứu dinh dưỡng và kĩ thuật canh tác hiệu quả."
+    },
+    {
+      "id": "cn7_ck1_tn08",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Công việc chính của người làm nghề trồng hoa, cây cảnh là gì?",
+      "options": [
+        "A. Tạo dáng, chăm sóc cây làm đẹp không gian.",
+        "B. Khai thác gỗ rừng tự nhiên.",
+        "C. Chế biến thức ăn gia súc.",
+        "D. Sửa chữa máy nông nghiệp."
+      ],
+      "answer": 0,
+      "explanation": "Nghề trồng hoa, cây cảnh tập trung nhân giống, cắt tỉa tạo dáng và chăm sóc cây để trang trí, làm đẹp cảnh quan và không gian sống."
+    },
+    {
+      "id": "cn7_ck1_tn09",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò, nhóm cây trồng và nghề nghiệp trồng trọt",
+      "question": "Phẩm chất cần thiết nhất của người lao động trong nghề trồng trọt là gì?",
+      "options": [
+        "A. Có năng khiếu hội họa xuất sắc.",
+        "B. Giỏi giao tiếp ngoại ngữ thương mại.",
+        "C. Thích làm việc ngoài trời.",
+        "D. Yêu thiên nhiên, cần cù, chịu khó."
+      ],
+      "answer": 3,
+      "explanation": "Theo SGK Công nghệ 7 KNTT, người lao động trong nghề trồng trọt cần có tình yêu thiên nhiên, yêu thích cây trồng, đức tính cần cù, kiên trì và chịu khó."
+    },
+    {
+      "id": "cn7_ck1_tn10",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Công việc nào giúp làm tơi xốp lớp đất mặt và vùi lấp cỏ dại?",
+      "options": [
+        "A. Cày đất.",
+        "B. Lên luống.",
+        "C. Bón phân thúc.",
+        "D. Tỉa cành."
+      ],
+      "answer": 0,
+      "explanation": "Cày đất là công việc xáo trộn lớp đất mặt ở độ sâu khoảng 20 – 30 cm giúp đất tơi xốp, thoáng khí và vùi lấp cỏ dại."
+    },
+    {
+      "id": "cn7_ck1_tn11",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Mục đích chính của việc bừa và đập đất sau khi cày là gì?",
+      "options": [
+        "A. Tạo rãnh thoát nước sâu giữa các hàng cây.",
+        "B. Cắt đứt rễ cọc của cây trồng lâu năm.",
+        "C. Làm nhỏ đất, thu gom cỏ dại và san phẳng mặt ruộng.",
+        "D. Tiêu diệt toàn bộ vi sinh vật trong đất."
+      ],
+      "answer": 2,
+      "explanation": "Bừa và đập đất nhằm làm nhỏ các tảng đất sau khi cày, trộn đều phân bón, thu gom cỏ dại và san phẳng mặt ruộng."
+    },
+    {
+      "id": "cn7_ck1_tn12",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Lên luống thường được áp dụng cho nhóm cây trồng nào?",
+      "options": [
+        "A. Cây rau màu, cây hoa, cây ăn quả.",
+        "B. Cây lúa nước trên ruộng ngập nước.",
+        "C. Cây rừng phòng hộ đầu nguồn.",
+        "D. Cây bèo hoa dâu trên mặt ao."
+      ],
+      "answer": 0,
+      "explanation": "Lên luống thường áp dụng cho các cây trồng cạn như cây rau màu, cây hoa và một số cây ăn quả để dễ chăm sóc, thoát nước tốt và tránh ngập úng."
+    },
+    {
+      "id": "cn7_ck1_tn13",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Biện pháp chăm sóc nào giúp loại bỏ cây mọc dày, cây yếu trên luống?",
+      "options": [
+        "A. Tỉa cây, dặm cây.",
+        "B. Làm cỏ, vun xới.",
+        "C. Tưới nước, tiêu nước.",
+        "D. Bón phân hóa học."
+      ],
+      "answer": 0,
+      "explanation": "Tỉa cây là nhổ bỏ bớt cây yếu, cây bị bệnh hoặc mọc quá dày; dặm cây là trồng bổ sung vào chỗ trống để đảm bảo đúng mật độ và khoảng cách."
+    },
+    {
+      "id": "cn7_ck1_tn14",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Loại phân bón nào thường được ưu tiên dùng để bón lót?",
+      "options": [
+        "A. Phân hữu cơ, phân lân.",
+        "B. Phân đạm ure dễ tan.",
+        "C. Phân kali dạng lỏng.",
+        "D. Phân bón lá vi lượng."
+      ],
+      "answer": 0,
+      "explanation": "Phân hữu cơ (ủ hoai mục) và phân lân tan chậm, phân giải từ từ nên thường dùng để bón lót trước khi gieo trồng, giúp cải tạo đất và cung cấp dinh dưỡng lâu dài."
+    },
+    {
+      "id": "cn7_ck1_tn15",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Bón phân cho cây trước khi gieo trồng được gọi là gì?",
+      "options": [
+        "A. Bón thúc.",
+        "B. Phun qua lá.",
+        "C. Bón lót.",
+        "D. Tưới nhỏ giọt."
+      ],
+      "answer": 2,
+      "explanation": "Bón lót là bón phân vào đất trước khi gieo trồng nhằm cung cấp chất dinh dưỡng sẵn cho cây con ngay từ khi mới mọc. Bón thúc là bón trong thời gian sinh trưởng của cây."
+    },
+    {
+      "id": "cn7_ck1_tn16",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Phương pháp tưới nước nào tiết kiệm nước nhất cho cây trồng vùng khô hạn?",
+      "options": [
+        "A. Tưới xả tràn.",
+        "B. Tưới theo rãnh.",
+        "C. Tưới nhỏ giọt.",
+        "D. Tưới thủ công."
+      ],
+      "answer": 2,
+      "explanation": "Tưới nhỏ giọt cung cấp nước từ từ trực tiếp vào vùng rễ cây, giảm tối đa lượng nước bay hơi và thất thoát nên tiết kiệm nước nhất ở vùng khô hạn."
+    },
+    {
+      "id": "cn7_ck1_tn17",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Sử dụng ong mắt đỏ để tiêu diệt sâu đục thân thuộc biện pháp phòng trừ nào?",
+      "options": [
+        "A. Biện pháp sinh học.",
+        "B. Biện pháp hóa học.",
+        "C. Biện pháp thủ công.",
+        "D. Biện pháp canh tác."
+      ],
+      "answer": 0,
+      "explanation": "Ong mắt đỏ là sinh vật có ích (thiên địch) kí sinh trứng sâu đục thân. Dùng thiên địch để tiêu diệt sâu hại là biện pháp sinh học."
+    },
+    {
+      "id": "cn7_ck1_tn18",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Dùng bẫy đèn, vợt bắt sâu hoặc ngắt bỏ lá bị bệnh thuộc biện pháp nào?",
+      "options": [
+        "A. Biện pháp sinh học.",
+        "B. Biện pháp hóa học.",
+        "C. Biện pháp thủ công.",
+        "D. Biện pháp canh tác."
+      ],
+      "answer": 2,
+      "explanation": "Dùng tay bắt sâu, ngắt lá bị bệnh, dùng vợt hoặc đặt bẫy đèn, bẫy bả là các cách làm trực tiếp thuộc biện pháp thủ công."
+    },
+    {
+      "id": "cn7_ck1_tn19",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Vì sao cần lên luống cao khi trồng rau màu vào mùa mưa?",
+      "options": [
+        "A. Giúp dễ thoát nước, tránh ngập úng thối rễ.",
+        "B. Giúp giữ nước ngập mặt luống liên tục.",
+        "C. Ngăn ánh sáng mặt trời chiếu vào lá.",
+        "D. Hạn chế sự phát triển của bộ rễ cây."
+      ],
+      "answer": 0,
+      "explanation": "Lên luống cao kèm rãnh thoát nước giúp nước mưa tiêu thoát nhanh, tránh ngập úng gây ngạt rễ và thối rễ cho rau màu."
+    },
+    {
+      "id": "cn7_ck1_tn20",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Tác dụng quan trọng nhất của việc xới xáo đất quanh gốc cây định kì là gì?",
+      "options": [
+        "A. Làm đứt toàn bộ rễ tơ hút nước của cây.",
+        "B. Tăng độ chua và độ mặn cho tầng đất mặt.",
+        "C. Giúp đất thoáng khí, giữ ẩm và diệt cỏ dại.",
+        "D. Rửa trôi hết chất dinh dưỡng xuống tầng sâu."
+      ],
+      "answer": 2,
+      "explanation": "Xới xáo đất định kì giúp phá váng, làm đất tơi xốp thoáng khí, giảm bốc hơi nước (giữ ẩm), hạn chế cỏ dại và giúp rễ cây hô hấp, hút dinh dưỡng tốt."
+    },
+    {
+      "id": "cn7_ck1_tn21",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Vì sao bón lót nên dùng phân hữu cơ đã ủ hoai mục thay vì phân tươi?",
+      "options": [
+        "A. Phân tươi có giá thành cao hơn phân ủ hoai.",
+        "B. Phân ủ hoai làm đất bị chai cứng nhanh hơn.",
+        "C. Phân tươi làm cây ra hoa quá sớm.",
+        "D. Tránh mầm bệnh, hạt cỏ dại và không gây xót rễ."
+      ],
+      "answer": 3,
+      "explanation": "Quá trình ủ hoai mục sinh nhiệt giúp tiêu diệt mầm bệnh, trứng sâu hại, hạt cỏ dại và phân giải chất hữu cơ để tránh sinh nhiệt gây xót rễ cây trồng."
+    },
+    {
+      "id": "cn7_ck1_tn22",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Gieo trồng đúng thời vụ mang lại lợi ích nào sau đây?",
+      "options": [
+        "A. Cây sinh trưởng tốt, né tránh được sâu bệnh và thời tiết bất lợi.",
+        "B. Cây không cần tưới nước và bón phân vẫn cho năng suất cao.",
+        "C. Tiết kiệm hoàn toàn chi phí làm đất và hạt giống ban đầu.",
+        "D. Rút ngắn thời gian sinh trưởng của cây xuống còn một nửa."
+      ],
+      "answer": 0,
+      "explanation": "Gieo trồng đúng thời vụ giúp cây gặp điều kiện khí hậu (nhiệt độ, ánh sáng, độ ẩm) thích hợp nhất, sinh trưởng khỏe mạnh, tránh sâu bệnh hại và thiên tai."
+    },
+    {
+      "id": "cn7_ck1_tn23",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Tại sao khi gieo hạt cần đảm bảo đúng mật độ và khoảng cách?",
+      "options": [
+        "A. Giúp cỏ dại mọc nhanh hơn để che bóng cho cây trồng.",
+        "B. Giúp cây nhận đủ ánh sáng và dinh dưỡng để phát triển đồng đều.",
+        "C. Giảm lượng oxygen cung cấp cho bộ rễ dưới mặt đất.",
+        "D. Tăng độ ẩm quá mức để nấm bệnh dễ phát sinh."
+      ],
+      "answer": 1,
+      "explanation": "Đảm bảo mật độ và khoảng cách hợp lí giúp các cây không che khuất nhau, nhận đủ ánh sáng, nước và dinh dưỡng để sinh trưởng đồng đều, cho năng suất cao."
+    },
+    {
+      "id": "cn7_ck1_tn24",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Sau khi gieo hạt, nếu gặp mưa lớn gây đóng váng mặt đất thì cần làm gì?",
+      "options": [
+        "A. Xới nhẹ phá váng để hạt dễ nảy mầm và rễ hô hấp.",
+        "B. Bón ngay lượng lớn phân đạm để kích thích cây.",
+        "C. Phủ kín nilon đen lên mặt luống trong 1 tháng.",
+        "D. Tưới thêm thật nhiều nước cho đất nhão ra."
+      ],
+      "answer": 0,
+      "explanation": "Lớp váng cứng trên mặt đất cản trở không khí xuống rễ và khiến mầm khó chui lên. Cần xới nhẹ phá váng để đất thoáng khí, hạt dễ nảy mầm và rễ hô hấp tốt."
+    },
+    {
+      "id": "cn7_ck1_tn25",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Nhược điểm lớn nhất của biện pháp hóa học trong phòng trừ sâu, bệnh là gì?",
+      "options": [
+        "A. Tác dụng diệt trừ sâu bệnh chậm, tốn nhiều công sức.",
+        "B. Không thể áp dụng trên diện tích sản xuất nông nghiệp lớn.",
+        "C. Chỉ diệt được côn trùng lớn, không diệt được nấm bệnh.",
+        "D. Gây ô nhiễm môi trường, độc hại cho người và tiêu diệt thiên địch."
+      ],
+      "answer": 3,
+      "explanation": "Thuốc bảo vệ thực vật hóa học có nhược điểm lớn nhất là dễ gây ô nhiễm đất, nước, không khí, ảnh hưởng xấu đến sức khỏe con người và làm chết các sinh vật có ích (thiên địch)."
+    },
+    {
+      "id": "cn7_ck1_tn26",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Vì sao biện pháp sinh học được khuyến khích trong nông nghiệp sạch?",
+      "options": [
+        "A. An toàn cho sức khỏe con người và bảo vệ cân bằng sinh thái.",
+        "B. Tiêu diệt tức thì 100% sâu bệnh chỉ sau vài phút.",
+        "C. Không cần hiểu biết về đặc điểm sinh học của sâu hại.",
+        "D. Có thể thay thế hoàn toàn việc bón phân và tưới nước."
+      ],
+      "answer": 0,
+      "explanation": "Biện pháp sinh học không để lại dư lượng hóa chất độc hại trên nông sản, an toàn cho con người, vật nuôi và bảo vệ cân bằng hệ sinh thái."
+    },
+    {
+      "id": "cn7_ck1_tn27",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Ở giai đoạn cây con đang phát triển thân, lá mạnh, nên ưu tiên bón thúc loại phân nào?",
+      "options": [
+        "A. Phân đạm.",
+        "B. Phân kali.",
+        "C. Phân lân.",
+        "D. Vôi bột."
+      ],
+      "answer": 0,
+      "explanation": "Phân đạm (N) thúc đẩy quá trình sinh trưởng dinh dưỡng, giúp cây phát triển thân, cành và lá mạnh mẽ ở giai đoạn cây con."
+    },
+    {
+      "id": "cn7_ck1_tn28",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Trước khi cây ăn quả bước vào giai đoạn ra hoa, đậu quả, cần tăng cường loại phân nào?",
+      "options": [
+        "A. Phân lân và phân kali.",
+        "B. Chỉ bón thật nhiều phân đạm.",
+        "C. Phân hữu cơ chưa ủ hoai.",
+        "D. Chỉ tưới nước lã, không bón phân."
+      ],
+      "answer": 0,
+      "explanation": "Phân lân giúp kích thích phân hóa mầm hoa, phát triển rễ; phân kali giúp tăng khả năng đậu quả, giảm rụng quả và nâng cao độ ngọt, chất lượng quả."
+    },
+    {
+      "id": "cn7_ck1_tn29",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Tại sao không nên bón phân hóa học vào lúc trời nắng gắt giữa trưa?",
+      "options": [
+        "A. Phân dễ bay hơi hoặc làm cháy lá, xót rễ cây trồng.",
+        "B. Cây hấp thụ quá nhiều dinh dưỡng dẫn đến ngộ độc.",
+        "C. Phân hóa học sẽ biến thành chất độc làm chết đất.",
+        "D. Ánh nắng làm phân kết tủa thành đá cứng."
+      ],
+      "answer": 0,
+      "explanation": "Vào giữa trưa nắng gắt, nhiệt độ cao làm một số loại phân (như đạm) dễ bay hơi gây thất thoát, đồng thời nồng độ muối phân tăng cao khi nước bốc hơi nhanh dễ gây cháy lá, xót rễ."
+    },
+    {
+      "id": "cn7_ck1_tn30",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Thu hoạch sản phẩm trồng trọt",
+      "question": "Phương pháp thu hoạch nào thường áp dụng cho các loại củ như khoai lang, sắn, lạc?",
+      "options": [
+        "A. Hái.",
+        "B. Đào, nhổ.",
+        "C. Cắt.",
+        "D. Gặt."
+      ],
+      "answer": 1,
+      "explanation": "Các loại cây lấy củ nằm dưới mặt đất như khoai lang, khoai tây, sắn, lạc được thu hoạch bằng phương pháp đào hoặc nhổ."
+    },
+    {
+      "id": "cn7_ck1_tn31",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Thu hoạch sản phẩm trồng trọt",
+      "question": "Các loại rau ăn lá (cải xanh, rau muống) thường được thu hoạch bằng cách nào?",
+      "options": [
+        "A. Đập và tuốt hạt.",
+        "B. Đào sâu dưới đất.",
+        "C. Cắt hoặc nhổ.",
+        "D. Chặt ngang thân gỗ."
+      ],
+      "answer": 2,
+      "explanation": "Rau ăn lá (cải xanh, rau muống, mồng tơi...) thường được thu hoạch bằng cách cắt ngọn/thân hoặc nhổ cả cây."
+    },
+    {
+      "id": "cn7_ck1_tn32",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Thu hoạch sản phẩm trồng trọt",
+      "question": "Yêu cầu cơ bản khi thu hoạch sản phẩm trồng trọt là gì?",
+      "options": [
+        "A. Thu hoạch càng sớm càng tốt khi quả còn xanh non.",
+        "B. Chất đống nông sản tươi ngoài trời nắng nhiều ngày.",
+        "C. Đúng độ chín, nhanh gọn, cẩn thận, hạn chế tổn thất.",
+        "D. Dùng lực mạnh để rút ngắn thời gian thu hái."
+      ],
+      "answer": 2,
+      "explanation": "Theo SGK Công nghệ 7 KNTT, thu hoạch sản phẩm trồng trọt phải đảm bảo đúng độ chín (đúng lúc), nhanh gọn và cẩn thận để giữ chất lượng và hạn chế tổn thất."
+    },
+    {
+      "id": "cn7_ck1_tn33",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Nhân giống vô tính cây trồng là hình thức tạo ra cây con từ bộ phận nào của cây mẹ?",
+      "options": [
+        "A. Hạt phấn và noãn đã thụ tinh.",
+        "B. Cơ quan sinh dưỡng (rễ, thân, lá).",
+        "C. Hạt giống thu được từ quả chín.",
+        "D. Bào tử của các loài nấm kí sinh."
+      ],
+      "answer": 1,
+      "explanation": "Nhân giống vô tính (nhân giống sinh dưỡng) là phương pháp tạo cây mới từ một bộ phận cơ quan sinh dưỡng của cây mẹ như rễ, thân, cành hoặc lá."
+    },
+    {
+      "id": "cn7_ck1_tn34",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Phương pháp nào sau đây không phải là nhân giống vô tính cây trồng?",
+      "options": [
+        "A. Giâm cành.",
+        "B. Gieo hạt.",
+        "C. Chiết cành.",
+        "D. Ghép cây."
+      ],
+      "answer": 1,
+      "explanation": "Gieo hạt là phương pháp nhân giống hữu tính (từ hạt hình thành qua thụ tinh). Giâm cành, chiết cành, ghép cây và nuôi cấy mô là các phương pháp nhân giống vô tính."
+    },
+    {
+      "id": "cn7_ck1_tn35",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Ưu điểm nổi bật của cây trồng nhân giống vô tính so với gieo hạt là gì?",
+      "options": [
+        "A. Tạo ra nhiều biến dị di truyền hoàn toàn khác cây mẹ.",
+        "B. Giữ nguyên đặc tính tốt của cây mẹ và nhanh cho thu hoạch.",
+        "C. Bộ rễ cọc ăn rất sâu nên chống chịu bão tốt hơn.",
+        "D. Hệ số nhân giống luôn cao nhất trong mọi phương pháp."
+      ],
+      "answer": 1,
+      "explanation": "Cây nhân giống vô tính giữ nguyên được các đặc tính quý của cây mẹ (quả ngon, hoa đẹp...) và thời gian cho hoa, quả sớm hơn so với trồng từ hạt."
+    },
+    {
+      "id": "cn7_ck1_tn36",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Cắt một đoạn cành bánh tẻ từ cây mẹ rồi cắm xuống đất ẩm cho ra rễ là phương pháp nào?",
+      "options": [
+        "A. Giâm cành.",
+        "B. Chiết cành.",
+        "C. Ghép mắt.",
+        "D. Nuôi cấy mô."
+      ],
+      "answer": 0,
+      "explanation": "Giâm cành là cắt một đoạn cành bánh tẻ (đủ mắt, mầm) từ cây mẹ rồi cắm vào giá thể/đất ẩm để cành ra rễ và phát triển thành cây con."
+    },
+    {
+      "id": "cn7_ck1_tn37",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Bóc một khoanh vỏ trên cành cây mẹ, bó bầu đất ẩm cho ra rễ rồi mới cắt đem trồng là phương pháp nào?",
+      "options": [
+        "A. Giâm cành.",
+        "B. Chiết cành.",
+        "C. Ghép mắt.",
+        "D. Gieo hạt."
+      ],
+      "answer": 1,
+      "explanation": "Chiết cành là làm cho cành ra rễ ngay trên cây mẹ bằng cách khoanh vỏ, bó bầu đất ẩm, khi rễ phát triển đủ mới cắt rời đem trồng."
+    },
+    {
+      "id": "cn7_ck1_tn38",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Trong phương pháp ghép cây, bộ phận phía dưới cung cấp nước và muối khoáng được gọi là gì?",
+      "options": [
+        "A. Cành ghép.",
+        "B. Gốc ghép.",
+        "C. Mắt ghép.",
+        "D. Bầu chiết."
+      ],
+      "answer": 1,
+      "explanation": "Trong ghép cây, gốc ghép là phần cây phía dưới có bộ rễ khỏe giúp hút nước và muối khoáng nuôi sống cành ghép/mắt ghép phía trên."
+    },
+    {
+      "id": "cn7_ck1_tn39",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Thu hoạch sản phẩm trồng trọt",
+      "question": "Rau ăn lá nên thu hoạch vào thời điểm nào để giữ được độ tươi ngon nhất?",
+      "options": [
+        "A. Giữa trưa nắng gắt.",
+        "B. Sáng sớm hoặc chiều mát.",
+        "C. Ngay sau khi vừa phun thuốc trừ sâu.",
+        "D. Lúc mới mưa xong."
+      ],
+      "answer": 1,
+      "explanation": "Thu hoạch rau ăn lá vào sáng sớm hoặc chiều mát giúp hạn chế sự thoát hơi nước, tránh rau bị héo và giữ được độ tươi ngon, giòn ngọt lâu hơn."
+    },
+    {
+      "id": "cn7_ck1_tn40",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Khi giâm cành, vì sao cần cắt bỏ bớt phiến lá trên cành giâm?",
+      "options": [
+        "A. Giảm sự thoát hơi nước.",
+        "B. Tăng diện tích quang hợp để cành nhanh ra hoa.",
+        "C. Ngăn chặn sâu bệnh đẻ trứng.",
+        "D. Làm cành nhẹ hơn để dễ đứng thẳng trên mặt cát."
+      ],
+      "answer": 0,
+      "explanation": "Cành giâm mới cắt chưa có rễ hút nước; cắt bớt phiến lá giúp giảm sự thoát hơi nước qua lá, tránh làm cành bị héo khô trước khi kịp ra rễ."
+    },
+    {
+      "id": "cn7_ck1_tn41",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Nhân giống vô tính cây trồng",
+      "question": "Trong kĩ thuật chiết cành, vì sao phải cạo sạch lớp vỏ và lớp tượng tầng ở vết khoanh vỏ?",
+      "options": [
+        "A. Ngăn chất hữu cơ vận chuyển xuống dưới, kích thích ra rễ tại vết cắt.",
+        "B. Giúp nước từ rễ cây mẹ chảy tràn ra làm ướt bầu đất.",
+        "C. Làm cành chiết khô nhanh chóng để dễ cắt rời.",
+        "D. Tạo vết thương hở để vi khuẩn cố định đạm xâm nhập."
+      ],
+      "answer": 0,
+      "explanation": "Cạo sạch lớp vỏ (mạch rây) và lớp tượng tầng ngăn không cho mạch vỏ liền lại và chặn chất hữu cơ tổng hợp từ lá đi xuống thân, làm tích tụ dinh dưỡng tại mép cắt trên để kích thích hình thành rễ mới."
+    },
+    {
+      "id": "cn7_ck1_tn42",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Thu hoạch sản phẩm trồng trọt",
+      "question": "Vì sao các loại quả ăn tươi như cam, xoài, nhãn cần thu hái nhẹ nhàng, tránh dập nát?",
+      "options": [
+        "A. Vết dập tạo điều kiện cho vi sinh vật xâm nhập gây thối hỏng.",
+        "B. Quả bị dập sẽ chuyển sang vị mặn và mất hết nước.",
+        "C. Hái nhẹ nhàng giúp cây mẹ ra hoa ngay vào ngày hôm sau.",
+        "D. Tránh làm quả tiếp tục chín thêm trong quá trình vận chuyển."
+      ],
+      "answer": 0,
+      "explanation": "Quả bị trầy xước, dập nát sẽ mất lớp vỏ bảo vệ tự nhiên, tạo điều kiện cho nấm và vi khuẩn xâm nhập làm quả nhanh thối hỏng, giảm giá trị sử dụng và bảo quản."
+    },
+    {
+      "id": "cn7_ck1_tn43",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Vai trò nào của rừng giúp hạn chế lũ lụt, sạt lở đất và bảo vệ nguồn nước ngầm?",
+      "options": [
+        "A. Cung cấp gỗ quý hiếm cho xuất khẩu.",
+        "B. Điều hòa dòng chảy, giữ đất, chống xói mòn.",
+        "C. Tạo nguồn dược liệu phục vụ y học.",
+        "D. Phục vụ nghiên cứu khoa học và du lịch."
+      ],
+      "answer": 1,
+      "explanation": "Tán cây rừng cản bớt sức công phá của mưa, bộ rễ cây giữ đất chặt và thảm mục giữ nước giúp điều hòa dòng chảy, bổ sung nước ngầm, chống xói mòn, sạt lở và giảm lũ lụt."
+    },
+    {
+      "id": "cn7_ck1_tn44",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Rừng được ví như “lá phổi xanh” của Trái Đất vì chức năng nào sau đây?",
+      "options": [
+        "A. Tăng nhiệt độ trung bình của bầu khí quyển.",
+        "B. Cung cấp nhiều loại lâm sản ngoài gỗ.",
+        "C. Hấp thụ khí CO₂, bụi bẩn và cung cấp khí O₂.",
+        "D. Tạo môi trường sống cho động vật hoang dã."
+      ],
+      "answer": 2,
+      "explanation": "Nhờ quá trình quang hợp và tán lá dày, rừng hấp thụ lượng lớn khí CO₂, lọc sạch bụi bẩn và cung cấp khí O₂ duy trì sự sống, nên được ví như \"lá phổi xanh\" của Trái Đất."
+    },
+    {
+      "id": "cn7_ck1_tn45",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Loại rừng nào được sử dụng chủ yếu để bảo vệ nguồn nước, bảo vệ đất, chống xói mòn và hạn chế thiên tai?",
+      "options": [
+        "A. Rừng phòng hộ.",
+        "B. Rừng đặc dụng.",
+        "C. Rừng sản xuất.",
+        "D. Rừng nguyên sinh."
+      ],
+      "answer": 0,
+      "explanation": "Rừng phòng hộ (đầu nguồn, chắn gió chắn cát bay, chắn sóng lấn biển...) có chức năng chủ yếu là bảo vệ nguồn nước, bảo vệ đất, chống xói mòn và hạn chế thiên tai."
+    },
+    {
+      "id": "cn7_ck1_tn46",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Vườn quốc gia, khu bảo tồn thiên nhiên thuộc loại rừng nào ở Việt Nam?",
+      "options": [
+        "A. Rừng phòng hộ.",
+        "B. Rừng đặc dụng.",
+        "C. Rừng sản xuất.",
+        "D. Rừng chắn cát ven biển."
+      ],
+      "answer": 1,
+      "explanation": "Rừng đặc dụng bao gồm các vườn quốc gia, khu bảo tồn thiên nhiên, khu bảo vệ cảnh quan và khu rừng nghiên cứu thực nghiệm khoa học."
+    },
+    {
+      "id": "cn7_ck1_tn47",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Thời vụ trồng rừng thích hợp nhất ở các tỉnh miền Bắc nước ta là mùa nào?",
+      "options": [
+        "A. Mùa bão lũ cuối năm.",
+        "B. Mùa đông rét đậm.",
+        "C. Giữa mùa hè nắng hạn.",
+        "D. Mùa xuân và mùa thu."
+      ],
+      "answer": 3,
+      "explanation": "Theo SGK Công nghệ 7 KNTT, ở các tỉnh miền Bắc thời vụ trồng rừng thích hợp nhất là mùa xuân và mùa thu vì thời tiết mát mẻ, có mưa ẩm thuận lợi cho cây con bén rễ."
+    },
+    {
+      "id": "cn7_ck1_tn48",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Thời vụ trồng rừng chính ở các tỉnh miền Trung và miền Nam nước ta là mùa nào?",
+      "options": [
+        "A. Mùa mưa.",
+        "B. Mùa khô nắng nóng.",
+        "C. Giữa mùa hạn hán.",
+        "D. Mùa gió khô nóng."
+      ],
+      "answer": 0,
+      "explanation": "Ở các tỉnh miền Trung và miền Nam, mùa mưa cung cấp đủ độ ẩm cho đất nên là thời vụ trồng rừng chính giúp cây con đạt tỉ lệ sống cao."
+    },
+    {
+      "id": "cn7_ck1_tn49",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Vì sao khi trồng cây rừng có bầu đất cần xé bỏ vỏ bầu trước khi đặt cây xuống hố?",
+      "options": [
+        "A. Để rễ cây dễ dàng phát triển xuyên ra đất xung quanh và hút dinh dưỡng.",
+        "B. Để vỏ bầu phân hủy nhanh thành phân bón cho cây con.",
+        "C. Giúp tiết kiệm thời gian lấp đất sau khi đặt cây vào hố.",
+        "D. Ngăn chặn nước mưa thấm vào vùng rễ của cây rừng mới trồng."
+      ],
+      "answer": 0,
+      "explanation": "Vỏ bầu (thường bằng túi nilon) không tự phân hủy; cần xé bỏ vỏ bầu cẩn thận (tránh vỡ bầu) để rễ cây dễ vươn ra đất xung quanh hút nước, dinh dưỡng và giúp cây đứng vững."
+    },
+    {
+      "id": "cn7_ck1_tn50",
+      "part": "Phần I. Trắc nghiệm",
+      "type": "multiple_choice",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "question": "Vì sao cần trồng dặm cây rừng sau một thời gian trồng chính vụ?",
+      "options": [
+        "A. Tạo ra nhiều tầng tán khác nhau trong cùng một hố trồng.",
+        "B. Thay thế những cây bị chết, đảm bảo mật độ rừng theo thiết kế.",
+        "C. Giảm bớt số lượng cây trên một đơn vị diện tích đất rừng.",
+        "D. Thu hoạch sớm phần cây trồng dặm để làm củi đun."
+      ],
+      "answer": 1,
+      "explanation": "Sau khi trồng một thời gian có thể có một số cây bị chết do thời tiết hoặc sâu hại; trồng dặm nhằm thay thế cây chết, đảm bảo đúng mật độ rừng thiết kế."
+    },
+    {
+      "id": "cn7_ck1_tf01",
+      "part": "Phần II. Đúng / Sai",
+      "type": "true_false",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "context": "Câu 1. Một nhóm học sinh thực hiện dự án trồng rau cải xanh tại vườn trường. Trong quá trình chăm sóc, nhóm đưa ra một số nhận định. Các nhận định sau là đúng hay sai?",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Làm cỏ và vun xới giúp loại bỏ cây cạnh tranh dinh dưỡng và làm đất thoáng khí.",
+          "answer": true,
+          "explanation": "ĐÚNG: Làm cỏ giúp loại bỏ cỏ dại cạnh tranh nước, ánh sáng, dinh dưỡng và nơi trú ẩn của sâu bệnh; vun xới giúp đất tơi xốp, thoáng khí và giữ ẩm."
+        },
+        {
+          "key": "b",
+          "statement": "Bón lót là việc bón phân cho cây trong thời gian sinh trưởng để đáp ứng kịp thời nhu cầu dinh dưỡng.",
+          "answer": false,
+          "explanation": "SAI: Bón phân cho cây trong thời gian sinh trưởng là bón thúc. Bón lót là bón phân vào đất trước khi gieo trồng."
+        },
+        {
+          "key": "c",
+          "statement": "Tưới nước vào sáng sớm hoặc chiều mát giúp hạn chế hiện tượng sốc nhiệt và cháy lá cho rau.",
+          "answer": true,
+          "explanation": "ĐÚNG: Tưới nước vào sáng sớm hoặc chiều mát giúp cây hấp thụ nước tốt, giảm bay hơi và tránh sốc nhiệt, cháy lá do tưới giữa trưa nắng gắt."
+        },
+        {
+          "key": "d",
+          "statement": "Khi phát hiện một vài lá cải bị sâu ăn, nên phun ngay thuốc trừ sâu hóa học liều cao.",
+          "answer": false,
+          "explanation": "SAI: Khi mới có vài lá bị sâu ăn, nên ưu tiên bắt sâu thủ công, ngắt bỏ lá sâu hoặc dùng chế phẩm sinh học. Không lạm dụng thuốc hóa học liều cao vì gây độc cho người ăn rau và ô nhiễm môi trường."
+        }
+      ]
+    },
+    {
+      "id": "cn7_ck1_tf02",
+      "part": "Phần II. Đúng / Sai",
+      "type": "true_false",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "context": "Câu 2. Gia đình bác Minh trồng một vườn cây ăn quả (bưởi da xanh) theo hướng hữu cơ bền vững. Các nhận định về kĩ thuật chăm sóc vườn bưởi sau là đúng hay sai?",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Biện pháp sinh học sử dụng các sinh vật có ích (thiên địch) hoặc chế phẩm sinh học để phòng trừ sâu hại.",
+          "answer": true,
+          "explanation": "ĐÚNG: Đây là định nghĩa chính xác của biện pháp sinh học, rất phù hợp với sản xuất nông nghiệp hữu cơ bền vững."
+        },
+        {
+          "key": "b",
+          "statement": "Tỉa cành, tạo tán giúp vườn cây thông thoáng và tập trung dinh dưỡng nuôi quả.",
+          "answer": true,
+          "explanation": "ĐÚNG: Tỉa bỏ cành sâu bệnh, cành vượt, cành khuất tán giúp ánh sáng phân bố đều, giảm sâu bệnh và tập trung dinh dưỡng nuôi hoa, quả."
+        },
+        {
+          "key": "c",
+          "statement": "Bón phân hóa học càng nhiều thì quả bưởi càng ngọt và đất vườn càng màu mỡ lâu dài.",
+          "answer": false,
+          "explanation": "SAI: Bón thừa phân hóa học làm chai cứng, chua hóa đất, tiêu diệt hệ vi sinh vật đất, gây ô nhiễm nguồn nước và làm giảm chất lượng quả, trái ngược với hướng hữu cơ bền vững."
+        },
+        {
+          "key": "d",
+          "statement": "Việc bao trái bưởi bằng túi chuyên dụng là biện pháp cơ giới, vật lí giúp ngăn ruồi vàng đục quả và giảm lượng thuốc bảo vệ thực vật.",
+          "answer": true,
+          "explanation": "ĐÚNG: Bao trái ngăn trực tiếp côn trùng (như ruồi vàng) tiếp xúc đẻ trứng lên quả, giúp hạn chế sâu bệnh, mẫu mã quả đẹp và giảm dùng thuốc bảo vệ thực vật."
+        }
+      ]
+    },
+    {
+      "id": "cn7_ck1_tf03",
+      "part": "Phần II. Đúng / Sai",
+      "type": "true_false",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "context": "Câu 3. Khi tìm hiểu về quy trình làm đất và gieo trồng cây ngô trên đất đồi, các bạn học sinh thảo luận một số ý kiến. Các nhận định sau là đúng hay sai?",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Cày đất giúp xáo trộn lớp đất mặt, làm đất tơi xốp và vùi lấp cỏ dại.",
+          "answer": true,
+          "explanation": "ĐÚNG: Cày đất giúp xáo trộn lớp đất mặt, tăng độ tơi xốp thoáng khí và vùi lấp cỏ dại, tàn dư thực vật."
+        },
+        {
+          "key": "b",
+          "statement": "Bón lót thường sử dụng phân hữu cơ ủ hoai mục kết hợp với phân lân.",
+          "answer": true,
+          "explanation": "ĐÚNG: Phân hữu cơ ủ hoai mục và phân lân tan chậm, cung cấp dinh dưỡng ổn định ngay từ đầu nên rất thích hợp dùng để bón lót."
+        },
+        {
+          "key": "c",
+          "statement": "Trên đất dốc, nên lên luống chạy thẳng từ đỉnh đồi xuống chân đồi để nước mưa thoát thật nhanh.",
+          "answer": false,
+          "explanation": "SAI: Trên đất dốc không được lên luống dọc theo chiều dốc vì nước chảy xiết sẽ gây rửa trôi phân bón và xói mòn đất nghiêm trọng; cần lên luống theo đường đồng mức (vuông góc hướng dốc)."
+        },
+        {
+          "key": "d",
+          "statement": "Gieo hạt ngô đúng thời vụ giúp cây tận dụng tốt độ ẩm tự nhiên và tránh giai đoạn cao điểm của sâu đục thân.",
+          "answer": true,
+          "explanation": "ĐÚNG: Gieo trồng đúng thời vụ giúp cây phát triển trong điều kiện thời tiết thuận lợi, tận dụng độ ẩm tự nhiên và né tránh cao điểm phát sinh sâu bệnh."
+        }
+      ]
+    },
+    {
+      "id": "cn7_ck1_tf04",
+      "part": "Phần II. Đúng / Sai",
+      "type": "true_false",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "context": "Câu 4. Một đội thanh niên tình nguyện tham gia trồng mới và chăm sóc rừng phòng hộ ven biển. Các nhận định sau là đúng hay sai?",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Rừng phòng hộ ven biển có tác dụng chắn gió, chắn cát bay và ngăn sóng biển xâm thực.",
+          "answer": true,
+          "explanation": "ĐÚNG: Đây là chức năng bảo vệ cốt lõi của rừng phòng hộ ven biển đối với vùng đất và dân cư ven bờ."
+        },
+        {
+          "key": "b",
+          "statement": "Sau khi trồng rừng, cần thực hiện các công việc chăm sóc như làm cỏ, vun gốc, bón phân và trồng dặm.",
+          "answer": true,
+          "explanation": "ĐÚNG: Làm cỏ, xới đất vun gốc, bón phân, tỉa cành và trồng dặm là các công việc chăm sóc rừng thiết yếu sau khi trồng."
+        },
+        {
+          "key": "c",
+          "statement": "Cây rừng sau khi trồng từ 1 đến 3 năm đầu đã đủ lớn, không cần chăm sóc hay bảo vệ nữa.",
+          "answer": false,
+          "explanation": "SAI: 1 đến 3 năm đầu (thậm chí đến năm thứ 4) là giai đoạn cây rừng còn non yếu, dễ bị cỏ dại chèn ép và gia súc phá hoại nên càng phải chăm sóc và bảo vệ chặt chẽ."
+        },
+        {
+          "key": "d",
+          "statement": "Khi đặt cây con vào hố trồng, cần lấp đất và nén chặt quanh gốc để giữ cây đứng thẳng, tránh bị gió biển làm lung lay đứt rễ.",
+          "answer": true,
+          "explanation": "ĐÚNG: Lấp đất và nén chặt quanh gốc (kết hợp vun gốc) giúp rễ bám chắc vào đất, giữ cây đứng thẳng và hạn chế lung lay đứt rễ trước gió biển."
+        }
+      ]
+    },
+    {
+      "id": "cn7_ck1_tf05",
+      "part": "Phần II. Đúng / Sai",
+      "type": "true_false",
+      "topic": "Vai trò của rừng, phân loại rừng và trồng, chăm sóc rừng",
+      "context": "Câu 5. Các nhận định sau về các loại rừng và vai trò của rừng ở Việt Nam là đúng hay sai?",
+      "items": [
+        {
+          "key": "a",
+          "statement": "Việt Nam có ba loại rừng phổ biến là rừng phòng hộ, rừng đặc dụng và rừng sản xuất.",
+          "answer": true,
+          "explanation": "ĐÚNG: Theo mục đích sử dụng chủ yếu (SGK Công nghệ 7 KNTT), rừng ở Việt Nam được chia làm 3 loại: rừng phòng hộ, rừng đặc dụng và rừng sản xuất."
+        },
+        {
+          "key": "b",
+          "statement": "Rừng phòng hộ đầu nguồn có vai trò chính là điều hòa nguồn nước, chống xói mòn và hạn chế lũ lụt.",
+          "answer": true,
+          "explanation": "ĐÚNG: Rừng phòng hộ đầu nguồn giúp giữ nước, điều tiết dòng chảy, ngăn xói mòn, sạt lở đất và giảm thiểu lũ lụt cho vùng hạ lưu."
+        },
+        {
+          "key": "c",
+          "statement": "Rừng đặc dụng (như Vườn quốc gia Cúc Phương, Cát Tiên) được phép khai thác gỗ tự nhiên quy mô lớn để phát triển kinh tế.",
+          "answer": false,
+          "explanation": "SAI: Rừng đặc dụng dùng để bảo tồn thiên nhiên, đa dạng sinh học, di tích lịch sử – văn hóa và nghiên cứu khoa học; nghiêm cấm khai thác gỗ tự nhiên quy mô lớn (khai thác gỗ chủ yếu thuộc rừng sản xuất theo quy định)."
+        },
+        {
+          "key": "d",
+          "statement": "Mất rừng đầu nguồn là một trong những nguyên nhân trực tiếp làm gia tăng lũ quét và sạt lở đất ở vùng hạ lưu.",
+          "answer": true,
+          "explanation": "ĐÚNG: Khi rừng đầu nguồn bị mất, đất mất lớp phủ thực vật và hệ rễ giữ đất nên khi mưa lớn nước đổ dồn nhanh gây lũ quét và sạt lở đất nghiêm trọng ở hạ lưu."
+        }
+      ]
+    },
+    {
+      "id": "cn7_ck1_tl01",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Câu 1. Gia đình em có một mảnh đất nhỏ sau nhà dự định trồng rau ăn lá (rau cải hoặc rau muống) phục vụ bữa ăn hằng ngày. Em hãy đề xuất quy trình làm đất (các bước cơ bản) và giải thích vì sao cần làm cỏ, vun xới thường xuyên cho luống rau này.",
+      "modelAnswer": "**1. Quy trình làm đất cơ bản trồng rau ăn lá:**\n- **Bước 1 – Vệ sinh đồng ruộng (dọn đất):** Nhặt sạch rác, đá sỏi, tàn dư thực vật và cỏ dại trên mảnh đất.\n- **Bước 2 – Cày/cuốc xới đất:** Xới tơi lớp đất mặt sâu khoảng 15 – 20 cm, phơi ải đất (nếu có điều kiện) để diệt mầm bệnh và sâu hại trong đất.\n- **Bước 3 – Bừa/đập nhỏ đất và bón lót:** Đập nhỏ đất, san phẳng, trộn đều phân hữu cơ ủ hoai mục (kết hợp phân lân hoặc vôi bột khử chua nếu cần) vào đất.\n- **Bước 4 – Lên luống:** Lên luống cao khoảng 15 – 20 cm, rộng 0,8 – 1,2 m, tạo rãnh thoát nước giữa các luống và san phẳng mặt luống trước khi gieo trồng.\n\n**2. Giải thích vì sao cần làm cỏ, vun xới thường xuyên cho luống rau:**\n- **Làm cỏ:** Loại bỏ cỏ dại cạnh tranh chất dinh dưỡng, nước và ánh sáng với rau; đồng thời phá bỏ nơi trú ẩn của sâu, bệnh hại.\n- **Vun xới:** Làm đất mặt tơi xốp, thoáng khí giúp rễ rau hô hấp và hút dinh dưỡng tốt; giảm sự bốc hơi nước (giữ ẩm cho đất) và giúp cây rau đứng vững, sinh trưởng xanh tốt.",
+      "keyPoints": [
+        "Nêu đủ các bước làm đất theo trình tự: dọn sạch đất/cỏ → cày/cuốc xới đất → đập nhỏ đất, bón lót phân hữu cơ hoai mục → lên luống, tạo rãnh thoát nước.",
+        "Giải thích tác dụng làm cỏ: loại bỏ cạnh tranh dinh dưỡng, nước, ánh sáng và nơi trú ẩn của sâu bệnh.",
+        "Giải thích tác dụng vun xới: làm đất tơi xốp thoáng khí, giữ ẩm, giúp rễ hô hấp tốt và cây đứng vững."
+      ],
+      "explanation": "Đối chiếu SGK Công nghệ 7 KNTT (Bài 2 – Quy trình trồng trọt): cần trình bày đúng trình tự làm đất cho rau ăn lá và nêu đủ tác dụng của cả hai việc làm cỏ và vun xới."
+    },
+    {
+      "id": "cn7_ck1_tl02",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Câu 2. Vườn rau của nhà bạn Lan xuất hiện nhiều sâu ăn lá, bố bạn định mua thuốc trừ sâu hóa học về phun để diệt sâu cho nhanh. Dựa vào kiến thức đã học, em hãy khuyên bố bạn Lan nên áp dụng những biện pháp phòng trừ sâu hại nào an toàn hơn cho sức khỏe gia đình và giải thích lí do.",
+      "modelAnswer": "**1. Các biện pháp an toàn hơn nên khuyên bố bạn Lan áp dụng:**\n- **Biện pháp thủ công:** Bắt sâu trực tiếp bằng tay (vào sáng sớm hoặc chiều tối), ngắt bỏ những lá có nhiều trứng sâu hoặc bị sâu ăn nặng; dùng lưới chắn côn trùng hoặc bẫy dính màu vàng.\n- **Biện pháp sinh học:** Sử dụng chế phẩm sinh học (như chế phẩm vi khuẩn *Bt*, nấm xanh, dung dịch tỏi – ớt – gừng tự nhiên) hoặc bảo vệ các thiên địch có ích trong vườn (ong kí sinh, bọ rùa, chim ăn sâu).\n- **Biện pháp canh tác (phòng ngừa lâu dài):** Vệ sinh vườn rau sạch sẽ sau mỗi vụ, làm đất kĩ, luân canh các loại rau khác nhau và bón phân cân đối giúp rau khỏe mạnh.\n\n**2. Giải thích lí do không nên vội dùng thuốc trừ sâu hóa học cho vườn rau gia đình:**\n- Rau ăn lá có thời gian sinh trưởng ngắn, dùng trực tiếp cho bữa ăn gia đình hằng ngày nên rất dễ tồn dư hóa chất độc hại nếu không đảm bảo thời gian cách li.\n- Thuốc hóa học gây hại cho sức khỏe người phun và người ăn, làm ô nhiễm đất, nguồn nước, không khí và tiêu diệt cả các sinh vật có ích (thiên địch) trong vườn.\n- Các biện pháp thủ công, sinh học và canh tác an toàn tuyệt đối cho gia đình, thân thiện môi trường và giúp tạo nguồn rau sạch bền vững.",
+      "keyPoints": [
+        "Đề xuất biện pháp thủ công: bắt sâu bằng tay, ngắt lá sâu/ổ trứng, dùng bẫy hoặc lưới chắn.",
+        "Đề xuất biện pháp sinh học: dùng chế phẩm sinh học (Bt, dung dịch tỏi – ớt – gừng) và bảo vệ thiên địch.",
+        "Đề xuất biện pháp canh tác phòng ngừa: vệ sinh vườn, làm đất kĩ, luân canh rau.",
+        "Giải thích lí do: tránh dư lượng thuốc độc hại trên rau ăn hằng ngày, bảo vệ sức khỏe gia đình, môi trường và thiên địch."
+      ],
+      "explanation": "Cần ưu tiên nguyên tắc phòng trừ tổng hợp an toàn (canh tác → thủ công → sinh học), hạn chế tối đa biện pháp hóa học trên vườn rau ăn gia đình."
+    },
+    {
+      "id": "cn7_ck1_tl03",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Câu 3. Sau một trận mưa lớn kéo dài, ruộng ngô mới gieo của nhà bác Tư bị đọng nước ở các rãnh và bề mặt luống bị đóng váng cứng. Em hãy vận dụng kiến thức chăm sóc cây trồng để đề xuất 2 việc cần làm ngay giúp cây ngô sinh trưởng bình thường và giải thích tác dụng của từng việc.",
+      "modelAnswer": "**2 việc cần làm ngay cho ruộng ngô của bác Tư:**\n\n1. **Tiêu nước (khơi thông rãnh thoát nước ngay lập tức):**\n   - *Tác dụng:* Rút hết nước ứ đọng ở các rãnh và mặt luống, tránh tình trạng đất bị ngập úng gây thiếu ô-xi làm thối hạt mới gieo hoặc ngạt rễ, thối rễ cây ngô non.\n\n2. **Xới nhẹ phá váng bề mặt luống (khi đất vừa se mặt):**\n   - *Tác dụng:* Phá vỡ lớp váng cứng do mưa lớn gây ra giúp đất tơi xốp, thoáng khí trở lại, tạo điều kiện cho hạt ngô dễ nảy mầm chui lên khỏi mặt đất và bộ rễ hô hấp, hút nước – dinh dưỡng bình thường *(đồng thời kiểm tra, trồng dặm nếu có hạt bị thối hỏng)*.",
+      "keyPoints": [
+        "Việc 1: Tiêu nước, khơi thông rãnh thoát nước.",
+        "Tác dụng việc 1: chống ngập úng, tránh thiếu ô-xi gây thối hạt mới gieo và ngạt/thối rễ cây ngô non.",
+        "Việc 2: Xới nhẹ phá váng mặt luống khi đất vừa ráo/se mặt.",
+        "Tác dụng việc 2: làm đất thoáng khí, giúp hạt dễ nảy mầm chui lên và bộ rễ hô hấp bình thường."
+      ],
+      "explanation": "Đề yêu cầu đúng 2 việc cấp bách tương ứng với 2 hiện tượng nêu trong đề (đọng nước ở rãnh → tiêu nước; mặt luống đóng váng cứng → xới nhẹ phá váng) kèm giải thích rõ tác dụng từng việc."
+    },
+    {
+      "id": "cn7_ck1_tl04",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Câu 5 (theo đề cương). Nêu công thức tính số hạt giống (cây con) cần chuẩn bị, giải thích ý nghĩa các đại lượng và cho ví dụ tính toán minh họa.",
+      "modelAnswer": "**1. Công thức tính số hạt giống (cây con) cần chuẩn bị:**\n\n> **Số hạt giống (cây con) = S / (a × b)**\n\n**Trong đó:**\n- **S**: Diện tích đất cần trồng *(đơn vị: m²)*.\n- **a**: Khoảng cách giữa các cây trên cùng một hàng *(đơn vị: m)*.\n- **b**: Khoảng cách giữa các hàng *(đơn vị: m)*.\n\n*(Lưu ý: Nếu đề bài cho a, b theo cm thì phải đổi về đơn vị **mét (m)** trước khi thay vào công thức; thực tế sản xuất thường chuẩn bị dự phòng thêm khoảng 5–10% để trồng dặm.)*\n\n**2. Ví dụ vận dụng minh họa:**\n- Một mảnh vườn có diện tích `S = 20 m²`, trồng rau cải với khoảng cách cây cách cây `a = 0,2 m` (20 cm), hàng cách hàng `b = 0,25 m` (25 cm).\n- Số cây giống cần chuẩn bị là: `20 / (0,2 × 0,25) = 20 / 0,05 = 400 (cây)`.",
+      "keyPoints": [
+        "Viết đúng công thức: Số hạt giống (cây con) = S / (a × b).",
+        "Giải thích đúng 3 đại lượng và đơn vị chuẩn: S (diện tích đất, m²), a (khoảng cách giữa các cây, m), b (khoảng cách giữa các hàng, m).",
+        "Lưu ý quy đổi cùng đơn vị mét (m) trước khi tính và vận dụng thay số chính xác."
+      ],
+      "explanation": "Ghi nhớ chính xác công thức trong khung đề cương trang 6 và luôn kiểm tra đổi đơn vị a, b từ cm sang m trước khi tính."
+    },
+    {
+      "id": "cn7_ck1_tl05",
+      "part": "Phần III. Tự luận",
+      "type": "short_essay",
+      "topic": "Quy trình trồng trọt, chăm sóc và phòng trừ sâu bệnh",
+      "question": "Câu 6 (theo đề cương). Tính chi phí trồng và chăm sóc cây trong gia đình theo bảng sau:\n1. Đất trồng: 60 000 VNĐ/Bịch × 2 bịch\n2. Cây giống: 15 000 VNĐ/Túi × 5 túi\n3. Phân bón: 25 000 VNĐ/Túi × 2 túi\n4. Bình tưới: 30 000 VNĐ/Bình × 1 bình\n5. Thuốc bảo vệ thực vật: 40 000 VNĐ/Chai × 1 chai\n6. Xẻng: 20 000 VNĐ/Cái × 2 cái\nHãy tính thành tiền từng loại chi phí và tổng cộng.",
+      "modelAnswer": "**Công thức:** `Thành tiền = Đơn giá × Số lượng`\n\n| STT | Các loại chi phí | Đơn vị tính | Đơn giá | Số lượng | Thành tiền |\n| :-: | :--- | :-: | --: | :-: | --: |\n| 1 | Đất trồng | Bịch | 60 000 VNĐ | 2 | **120 000 VNĐ** |\n| 2 | Cây giống | Túi | 15 000 VNĐ | 5 | **75 000 VNĐ** |\n| 3 | Phân bón | Túi | 25 000 VNĐ | 2 | **50 000 VNĐ** |\n| 4 | Bình tưới | Bình | 30 000 VNĐ | 1 | **30 000 VNĐ** |\n| 5 | Thuốc bảo vệ thực vật | Chai | 40 000 VNĐ | 1 | **40 000 VNĐ** |\n| 6 | Xẻng | Cái | 20 000 VNĐ | 2 | **40 000 VNĐ** |\n| | **Tổng cộng** | | | | **355 000 VNĐ** |\n\n**Phép cộng kiểm tra:**\n`120 000 + 75 000 + 50 000 + 30 000 + 40 000 + 40 000 = 355 000 VNĐ`.",
+      "keyPoints": [
+        "Đất trồng: 60 000 × 2 = 120 000 VNĐ.",
+        "Cây giống: 15 000 × 5 = 75 000 VNĐ.",
+        "Phân bón: 25 000 × 2 = 50 000 VNĐ.",
+        "Bình tưới: 30 000 × 1 = 30 000 VNĐ.",
+        "Thuốc bảo vệ thực vật: 40 000 × 1 = 40 000 VNĐ.",
+        "Xẻng: 20 000 × 2 = 40 000 VNĐ.",
+        "Tổng cộng chính xác: 355 000 VNĐ."
+      ],
+      "explanation": "Áp dụng Thành tiền = Đơn giá × Số lượng cho từng dòng, sau đó cộng cả 6 khoản được tổng chi phí là 355 000 VNĐ."
+    }
+  ]
+}

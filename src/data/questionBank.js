@@ -91,16 +91,8 @@ export const syncSubjectData = async (subjectId) => {
   }
   // Lịch sử & Địa lí 7 hiện dùng bộ đề cương Cuối HK1 tại src/data/subjects/ls_dl7_cuoi_hk1.json
   // Không tải doc cũ 'ls_dl_7_gki' từ Firestore để tránh ghi đè mất dữ liệu Ôn tập cuối HK1.
-  if (subjectId === 'cong_nghe') {
-    const questionsFromDb = await fetchSubjectDataFromFirestore('congnghe_7_hk1');
-    if (questionsFromDb && questionsFromDb.multiple_choice) {
-      const mcq = (questionsFromDb.multiple_choice || []).map(q => ({ ...q, type: 'multiple_choice', subject: 'cong_nghe' }));
-      const tf = (questionsFromDb.true_false || []).map(q => ({ ...q, type: 'true_false', subject: 'cong_nghe' }));
-      const essay = (questionsFromDb.short_essay || []).map(q => ({ ...q, type: 'short_essay', subject: 'cong_nghe' }));
-      questionsBySubject[subjectId] = [...mcq, ...tf, ...essay];
-      return true;
-    }
-  }
+  // Công nghệ 7 hiện dùng bộ dữ liệu phân kỳ local (congnghe7.json + congnghe7_cuoi_hk1.json)
+  // Không tải doc cũ 'congnghe_7_hk1' từ Firestore để tránh ghi đè mất dữ liệu Ôn tập cuối HK1.
   // TODO: Hỗ trợ thêm các môn khác nếu cần
   return false;
 };

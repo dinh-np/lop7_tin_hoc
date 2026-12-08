@@ -22,7 +22,7 @@ questionBank.js (index)
   │                                  mỗi câu có examId + passage)
   ├── toanQuestions.js           → 'toan'              (subjects/toan7.js, 102 câu / 6 đề)
   ├── tiengAnhQuestions          → 'tieng_anh'         (tải tự động từ Firestore `tienganh7_gki`)
-  ├── congNgheQuestions.js       → 'cong_nghe'         (subjects/congnghe7.json: 40 TN + 4 Đ/S + 2 TL)
+  ├── congNgheQuestions.js       → 'cong_nghe'         (subjects/congnghe7.json [46 Giữa HK1] + congnghe7_cuoi_hk1.json [60 Cuối HK1])
   └── gdDiaPhuongQuestions.js    → 'gd_dia_phuong'     (subjects/gd_dia_phuong7_cuoi_hk1.json [26 câu Cuối HK1])
 
 getQuestionsForSubject(subjectId, part='all'|'mcq'|'essay'|'tf', term='all') → Question[]

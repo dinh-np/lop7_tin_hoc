@@ -35,7 +35,7 @@ User là **phụ huynh** — muốn giám sát kết quả học của con từ 
 | `src/data/subjects/ls_dl7_cuoi_hk1.json` | Lịch sử & Địa lí 7: 49 câu Ôn tập cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | `src/data/subjects/gd_dia_phuong7_cuoi_hk1.json` | GD địa phương 7: 26 câu trắc nghiệm Ôn tập cuối HK1 (2 chuyên đề TP.HCM) |
 | `src/data/subjects/nguvan7.json` | 6 đề Ngữ văn (reading_passage + câu hỏi) |
-| `src/data/subjects/congnghe7.json`| Đề cương Công nghệ 7 (40 TN + 4 Đ/S + 2 TL) |
+| `src/data/subjects/congnghe7.json`, `congnghe7_cuoi_hk1.json`| Công nghệ 7: 46 câu Giữa HK1 + 60 câu Cuối HK1 (50 TN + 5 Đ/S + 5 TL) = 106 câu |
 | `src/components/TrueFalseQuestion.jsx` | Component độc lập xử lý câu hỏi Đúng / Sai |
 | `src/lib/trueFalse.js` | Helper chuẩn hóa & tính điểm Đúng / Sai theo Bộ GD&ĐT |
 | `src/lib/firebase.js` | `saveSubmission()`, `saveWrongAnswers()`, `isFirebaseConfigured`, `fetchSubjectDataFromFirestore()` |
@@ -62,7 +62,7 @@ Chứa `VITE_GEMINI_API_KEY` (dạng `AQ.xxx`) và 6 biến `VITE_FIREBASE_*`. K
 | `ngu_van` | Ngữ văn 📖 | ✅ 53 câu tự luận (6 đề) |
 | `toan` | Toán 📐 | ✅ 102 câu (72 TN + 30 TL / 6 đề) |
 | `tieng_anh` | Tiếng Anh 🇬🇧 | ✅ 114 câu (sync từ Firestore `tienganh7_gki`) |
-| `cong_nghe` | Công nghệ ⚙️ | ✅ 46 câu (40 TN + 4 Đ/S + 2 TL) |
+| `cong_nghe` | Công nghệ ⚙️ | ✅ 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | `gd_dia_phuong` | GD địa phương 🏠 | ✅ 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |
 
 ## Luồng hoạt động app

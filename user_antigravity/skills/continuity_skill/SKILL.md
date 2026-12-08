@@ -36,7 +36,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 | Deploy | `git push` lên `main` → Vercel tự deploy |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 07/12/2026)
+## Những gì đã hoàn thành (tính đến 08/12/2026)
 - [x] Tái cấu trúc app thành cổng đa môn (10 môn + PET B1)
 - [x] SubjectPicker, Quiz, Exam, Review — hỗ trợ `subjectId` (+ `part` mcq/essay/tf + `term` theo kỳ học)
 - [x] Migrate Supabase → Firebase Firestore (Offline-First)
@@ -47,7 +47,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
   - GDCD (76 câu: 46 câu *Ôn tập giữa HK1* + 30 câu *Ôn tập cuối HK1* gồm Đề 01 & Đề 02 qua `GdcdExam`)
   - Toán (102 câu: 72 TN + 30 TL / 6 đề thi qua `ToanExam`)
   - Tiếng Anh (114 câu tải qua Firestore SDK `tienganh7_gki`)
-  - Công nghệ (46 câu: 40 TN + 4 Đ/S + 2 TL)
+  - Công nghệ (106 câu: 46 *Ôn tập giữa HK1* + 60 *Ôn tập cuối HK1* [50 TN + 5 Đ/S + 5 TL] tại `congnghe7_cuoi_hk1.json`)
   - GD địa phương (26 câu *Ôn tập cuối HK1*: 2 chuyên đề TP.HCM tại `gd_dia_phuong7_cuoi_hk1.json`)
 - [x] Hệ thống phân loại theo 4 kỳ ôn tập (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`), lọc tách bạch kỳ ở Luyện Tập / Thi Thử / Sổ Tay Sai, mặc định mở kỳ mới nhất
 - [x] Nâng cấp `Exam.jsx` chế độ thi trọn bộ 1 đề (`examId`) hỗ trợ đủ Trắc nghiệm, Đúng/Sai và Tự luận + lưu `test_id` lên Firebase
@@ -63,9 +63,8 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] Memory files (PROJECT_MEMORY, context_hub, continuity_skill, project_context, them-cau-hoi)
 
 ## Việc còn lại (TODO)
-- [ ] Tiếp tục nạp các đề thi **Ôn tập cuối HK1** cho GDCD (Đề 03+ vào `src/data/subjects/gdcd7_cuoi_hk1.json`) và các môn khác khi có file `.docx`.
+- [ ] Tiếp tục nạp các đề thi **Ôn tập cuối HK1** cho các môn còn lại (Toán, Ngữ văn, KHTN, Tin học, Tiếng Anh...) khi có tài liệu.
 - [ ] Giai đoạn tiếp theo: mở rộng kỳ **Ôn tập giữa HK2** (`HK2_GiuaKy`) và **Ôn tập cuối HK2** (`HK2_CuoiKy`) theo đúng chuẩn `src/data/terms.js`.
-- [ ] Môn Công nghệ: Tinh chỉnh sync Firestore để tải và bóc tách mảng `questions` hỗn hợp từ Firestore (nhận diện qua `type`), đồng bộ với các môn khác.
 - [ ] Cân nhắc code-split nếu bundle > 500 kB tiếp tục tăng.
 
 ## Quy tắc ứng xử

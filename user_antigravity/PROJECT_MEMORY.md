@@ -21,6 +21,9 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Thay thế dữ liệu Giữa HK1 cũ (`ls_dl7.json`) của môn **Lịch sử & Địa lí 7** bằng bộ đề cương **Ôn tập cuối HK1 (2026–2027)** tại `src/data/subjects/ls_dl7_cuoi_hk1.json` (**49 câu**: 44 TN [22 LS + 22 ĐL] + 1 Đúng/Sai + 4 Tự luận, đối chiếu chuẩn SGK KNTT).
 - Chuẩn hóa `lichSuDiaLiQuestions.js` theo mẫu phân loại kỳ `terms.js` (`HK1_CuoiKy` / `"Ôn tập cuối HK1"`), loại bỏ nhánh sync doc cũ `ls_dl_7_gki` trong `questionBank.js` để tránh Firestore ghi đè dữ liệu mới.
 - Nạp trọn bộ **26 câu trắc nghiệm** môn **Giáo dục địa phương 7 – Ôn tập cuối HK1** (`gd_dia_phuong7_cuoi_hk1.json` + loader `gdDiaPhuongQuestions.js`, 2 chuyên đề: *Lịch sử TP.HCM X–XVI* [15 câu] và *Bảo tồn di sản văn hóa TP.HCM* [11 câu], ID `gddp7_ck1_tn01..26`) → hoàn thiện **10/10 môn sẵn sàng**.
+**Cập nhật 2026-12-08**:
+- Nạp trọn bộ **60 câu hỏi** môn **Công nghệ 7 – Ôn tập cuối HK1** tại `src/data/subjects/congnghe7_cuoi_hk1.json` (`50` TN + `5` Đúng/Sai + `5` Tự luận, ID `cn7_ck1_tn01..50`, `tf01..05`, `tl01..05`, đối chiếu chuẩn SGK KNTT) song song với **46 câu Giữa HK1** cũ (`congnghe7.json`, giữ nguyên 100%) → tổng **106 câu / 2 kỳ**.
+- Chuẩn hóa `congNgheQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`, fallback `topic` cho dữ liệu cũ) và loại bỏ nhánh ghi đè doc cũ `congnghe_7_hk1` trong `syncSubjectData()` của `questionBank.js`.
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
@@ -57,9 +60,9 @@ src/
 │   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (30 Cuối HK1 / 2 đề) = 76 câu
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 câu tự luận, 6 đề)
 │   ├── toanQuestions.js           ← từ subjects/toan7.js (102 câu, 6 đề)
-│   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 câu: 40 TN + 4 Đ/S + 2 TL)
+│   ├── congNgheQuestions.js       ← từ subjects/congnghe7.json (46 Giữa HK1) + congnghe7_cuoi_hk1.json (60 Cuối HK1) = 106 câu
 │   ├── gdDiaPhuongQuestions.js    ← từ subjects/gd_dia_phuong7_cuoi_hk1.json (26 câu Cuối HK1)
-│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, toan7, congnghe7)
+│   └── subjects/             ← file JSON nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, toan7, congnghe7, congnghe7_cuoi_hk1)
 ├── lib/
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
 │   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
@@ -89,7 +92,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | ngu_van | Ngữ văn | 📖 | 53 câu tự luận / 6 đề giữa kì I |
 | toan | Toán | 📐 | 102 câu (72 TN + 30 TL) / 6 đề |
 | tieng_anh | Tiếng Anh | 🇬🇧 | 114 câu (tải từ Firestore) |
-| cong_nghe | Công nghệ | ⚙️ | 46 câu (40 TN + 4 Đ/S + 2 TL) |
+| cong_nghe | Công nghệ | ⚙️ | 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | gd_dia_phuong | GD địa phương | 🏠 | 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |
 
 ## Cấu trúc câu hỏi chuẩn
@@ -121,8 +124,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 - Luyện tập: chọn ý nào → hiện kết quả + hộp "Tại sao Đúng/Sai" ngay; nút "Kiểm tra đáp án" hiện tất cả; sai ≥1 ý → nút "📌 Thêm vào Sổ Tay Sai" (không tự thêm).
 - Thi thử: answers[idx] = `{a:true,b:false,...}`; chấm theo thang Bộ GD (1 ý 0.1, 2 ý 0.25, 3 ý 0.5, 4 ý 1 điểm câu) qua `scoreTrueFalse()`; MCQ/tự luận vẫn 1/0.
 - Sổ tay sai: làm đúng cả 4 ý → tự gỡ khỏi `wrongQ_${subjectId}`.
-- `syncSubjectData('cong_nghe')` chỉ dùng Firestore nếu doc có dạng `{multiple_choice,true_false,short_essay}`; hiện `fetchSubjectDataFromFirestore` chỉ trả `questions[]` nên Công nghệ dùng JSON local `congnghe7.json`.
-- **TODO (user đồng ý để sau)**: tinh chỉnh sync Công nghệ để nhận mảng `questions` hỗn hợp từ Firestore (phân loại theo field `type`), đồng bộ cách làm với các môn khác.
+- Công nghệ 7 hiện dùng 100% dữ liệu phân kỳ local (`congnghe7.json` + `congnghe7_cuoi_hk1.json`); đã loại bỏ nhánh ghi đè `congnghe_7_hk1` trong `syncSubjectData()` để dữ liệu Cuối HK1 không bị Firestore ghi đè.
 
 ### Ngữ văn (đặc thù)
 JSON nguồn `src/data/subjects/nguvan7.json` = mảng 6 đề:
