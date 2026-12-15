@@ -2,33 +2,38 @@
   "skills": [
     {
       "name": "them-cau-hoi",
+      "description": "Thêm câu hỏi mới cho các môn học (Trắc nghiệm, Tính toán, Tự luận, Đúng/Sai) theo chuẩn phân kỳ terms.js",
       "path": "user_antigravity/skills/them-cau-hoi/SKILL.md"
     },
     {
       "name": "firebase-firestore",
-      "description": "Setup Firebase Firestore offline-first, xem kết quả thi, debug kết nối",
+      "description": "Setup Firebase Firestore Offline-First (submissions, wrong_answers, lessons, brainstorms), nén ảnh 2 tầng & debug kết nối",
       "path": "user_antigravity/skills/firebase-firestore/SKILL.md"
     },
     {
       "name": "deploy-vercel",
+      "description": "Deploy dự án lên Vercel qua GitHub auto-deploy, cấu hình env vars và kiểm tra 3 phân hệ PWA sau deploy",
       "path": "user_antigravity/skills/deploy-vercel/SKILL.md"
     },
     {
       "name": "gemini-ai",
+      "description": "Tích hợp & debug Gemini 2.0 Flash chẩn đoán câu trắc nghiệm sai sau khi nộp bài thi",
       "path": "user_antigravity/skills/gemini-ai/SKILL.md"
     },
     {
       "name": "context_hub",
+      "description": "Hub tổng hợp toàn bộ context dự án Cổng Ôn Tập Lớp 7 (3 Tab chính, 10 môn / 962 câu local, Tech Stack)",
       "path": "user_antigravity/skills/context_hub/SKILL.md"
     },
     {
       "name": "continuity_skill",
+      "description": "Checklist & quy trình duy trì mạch làm việc liên tục qua các phiên làm việc",
       "path": "user_antigravity/skills/continuity_skill/SKILL.md"
     },
     {
       "name": "project_context",
+      "description": "Chi tiết kỹ thuật từng component, data flow, schema Firestore và hệ thống 3 Tab (Luyện tập, Bài giảng, Động não)",
       "path": "user_antigravity/skills/project_context/SKILL.md"
     }
   ]
 }
-

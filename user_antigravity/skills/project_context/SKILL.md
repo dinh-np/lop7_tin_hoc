@@ -8,22 +8,21 @@ description: >-
 
 # Project Context – Chi Tiết Kỹ Thuật
 
-## Data Flow
+## Data Flow & Kiến trúc 3 Phân hệ
 
 ```
-questionBank.js (index)
-  ├── tinHocQuestions.js         → 'tin_hoc'
-  ├── petB1Questions.js          → 'pet_b1'
-  ├── khoaHocTuNhienQuestions.js → 'khoa_hoc_tu_nhien' (subjects/khtn7.json [64 Giữa HK1] + khtn7_cuoi_hk1.json [61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL])
-  ├── lichSuDiaLiQuestions.js    → 'lich_su_dia_li'    (subjects/ls_dl7_cuoi_hk1.json [49 câu Cuối HK1: 44 TN + 1 Đ/S + 4 TL])
-  ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json [46 Giữa HK1] + subjects/gdcd7_cuoi_hk1.json [30 Cuối HK1 / 2 đề])
-  ├── terms.js                   → chuẩn 4 kỳ học (HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy)
-  ├── nguVanQuestions.js         → 'ngu_van'           (subjects/nguvan7.json, flatten 6 đề,
-  │                                  mỗi câu có examId + passage)
-  ├── toanQuestions.js           → 'toan'              (subjects/toan7.js, 102 câu / 6 đề)
-  ├── tiengAnhQuestions          → 'tieng_anh'         (tải tự động từ Firestore `tienganh7_gki`)
+questionBank.js (index — 962 câu local / 10 môn)
+  ├── tinHocQuestions.js         → 'tin_hoc'           (70 câu TN)
+  ├── petB1Questions.js          → 'pet_b1'            (20 câu mẫu có field skill)
+  ├── toanQuestions.js           → 'toan'              (subjects/toan7.js [102 Giữa HK1 / 6 đề] + toan7_cuoi_hk1.json [144 Cuối HK1 / 8 đề, 41 SVG])
+  ├── nguVanQuestions.js         → 'ngu_van'           (subjects/nguvan7.json [53 Giữa HK1 / 6 đề] + nguvan7_cuoi_hk1.json [78 Cuối HK1 / 10 đề])
+  ├── khoaHocTuNhienQuestions.js → 'khoa_hoc_tu_nhien' (subjects/khtn7.json [64 Giữa HK1] + khtn7_cuoi_hk1.json [61 Cuối HK1, 4 SVG])
+  ├── tiengAnhQuestions.js       → 'tieng_anh'         (subjects/tienganh7_cuoi_hk1.json [113 Cuối HK1, 6 SVG] + ghép song song Firestore `tienganh7_gki`)
   ├── congNgheQuestions.js       → 'cong_nghe'         (subjects/congnghe7.json [46 Giữa HK1] + congnghe7_cuoi_hk1.json [60 Cuối HK1])
-  └── gdDiaPhuongQuestions.js    → 'gd_dia_phuong'     (subjects/gd_dia_phuong7_cuoi_hk1.json [26 câu Cuối HK1])
+  ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json [46 Giữa HK1] + gdcd7_cuoi_hk1.json [30 Cuối HK1 / 2 đề])
+  ├── lichSuDiaLiQuestions.js    → 'lich_su_dia_li'    (subjects/ls_dl7_cuoi_hk1.json [49 Cuối HK1: 44 TN + 1 Đ/S + 4 TL])
+  ├── gdDiaPhuongQuestions.js    → 'gd_dia_phuong'     (subjects/gd_dia_phuong7_cuoi_hk1.json [26 Cuối HK1])
+  └── terms.js                   → chuẩn 4 kỳ học (HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy)
 
 getQuestionsForSubject(subjectId, part='all'|'mcq'|'essay'|'tf', term='all') → Question[]
 getTermsForSubject(subjectId) → { id, label, shortLabel, count, examGroupId }[]
@@ -31,165 +30,144 @@ hasEssayQuestions(subjectId, term='all') → true nếu có tự luận trong k�
 hasTrueFalseQuestions(subjectId, term='all') → true nếu có câu đúng/sai trong kỳ
 
 App.jsx
-  └── selectedSubject + selectedTerm state (tự mặc định mở kỳ mới nhất khi môn có term)
-      ├── null → <SubjectPicker onSelect={...} />
-      └── subjectId
-          ├── thanh chọn kỳ (nếu môn có term, VD: GDCD: Ôn tập giữa HK1 | Ôn tập cuối HK1)
-          ├── tabs: "🔘 Phần Trắc nghiệm (N)" | "⚖️ Đúng / Sai (N)" | "✍️ Phần Tự luận (N)" (ẩn khi đang chọn đề thi trọn vẹn)
-          ├── <Quiz subjectId part term termLabel />
-          ├── mode 'exam': NguVanExam | ToanExam | GdcdExam (nếu kỳ có đề chuẩn) | <Exam subjectId part term termLabel testId />
-          └── <Review subjectId part term termLabel />
-
-Quiz / Review / Exam:
-  - Câu Đúng/Sai: render bằng <TrueFalseQuestion mode="..." />
-  - Câu Trắc nghiệm / Tự luận: bọc trong <SplitView passage={q.passage}>
+  ├── mainSection state: 'practice' (mặc định) | 'lessons' | 'brainstorm'
+  │   └── Thanh 3 Tab chính (.main-section-tabs) ngay dưới Header
+  │
+  ├── Khi selectedSubject === null:
+  │   └── <SubjectPicker section={mainSection} countsBySubject={...} onSelect={...} />
+  │
+  ├── Khi mainSection === 'practice' & có subjectId:
+  │   ├── Thanh chọn kỳ (nếu môn có ≥2 kỳ, tự mặc định mở kỳ mới nhất HK1_CuoiKy)
+  │   ├── Thanh chọn phần: chỉ hiển thị khi activePartTypes > 1 ("🔘 Phần Trắc nghiệm" | "⚖️ Đúng / Sai" | "✍️ Phần Tự luận")
+  │   ├── mode 'quiz'   → <Quiz subjectId part term termLabel />
+  │   ├── mode 'exam'   → NguVanExam | ToanExam | GdcdExam (nếu kỳ có đề chuẩn) | <Exam subjectId part term termLabel testId />
+  │   └── mode 'review' → <Review subjectId part term termLabel />
+  │
+  ├── Khi mainSection === 'lessons' & có subjectId (React.lazy + Suspense):
+  │   └── <LessonsHub subjectId onBack /> → <LessonViewerEditor lesson subjectId onBack />
+  │
+  └── Khi mainSection === 'brainstorm' & có subjectId (React.lazy + Suspense):
+      └── <BrainstormHub subjectId onBack />
+            ├── type 'mindmap' → <MindMapEditor /> (@xyflow/react)
+            ├── type 'canvas'  → <WhiteboardCanvas /> (@excalidraw/excalidraw)
+            └── type 'outline' → <QuickOutlineEditor />
 ```
 
 ## localStorage Schema
 ```
-wrongQ_tin_hoc    → [1, 5, 12, ...]     (array of question ids)
-wrongQ_pet_b1     → ['pet_3', 'pet_7']
-wrongQ_ngu_van    → ['v7_d1_c3', ...]
+wrongQ_tin_hoc    → [1, 5, 12, ...]           (array of question ids)
+wrongQ_toan       → ['toan7_ck1_de01_tn03']
+wrongQ_ngu_van    → ['v7_d1_c3', 'nv7_ck1_de01_c02']
+wrongQ_tieng_anh  → ['ta7_ck1_p1_01', ...]
 ```
 
-## Firestore Schema (thay Supabase)
+## Firestore Schema (Offline-First)
 ```
-submissions/   subject, mode, score, correct_count, wrong_count, time_spent_seconds, submitted_at
-wrong_answers/ submission_id, question_id, question_text, question_topic,
-               student_answer, correct_answer, explanation, error_reason_type, ai_diagnostic
-```
-Chi tiết xem `PROJECT_MEMORY.md`. (Supabase đã deprecated.)
+submissions/
+  subject, mode, test_id, score, correct_count, wrong_count, time_spent_seconds, submitted_at
 
-## Gemini API chi tiết
+wrong_answers/
+  submission_id, question_id, question_text, question_topic,
+  student_answer, correct_answer, explanation, error_reason_type, ai_diagnostic, submitted_at
 
-### Endpoint
-```
-POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={KEY}
-Content-Type: application/json
+lessons/
+  subject, chapter, title, summary,
+  content_json (JSON.stringify của TipTap doc — tránh lỗi nested arrays của Firestore),
+  content_text (plain text phục vụ tìm kiếm nhanh),
+  is_pinned, size_bytes (< 850 KB), created_at, updated_at, updated_at_ms
 
-{
-  "contents": [{ "parts": [{ "text": "..." }] }],
-  "generationConfig": { "temperature": 0.7, "maxOutputTokens": 300 }
-}
-```
-
-### Response parse
-```js
-data?.candidates?.[0]?.content?.parts?.[0]?.text
+brainstorms/
+  subject, type ('mindmap' | 'canvas' | 'outline'), topic, title,
+  data_serialized (JSON.stringify của nodes/edges, Excalidraw elements/files hoặc items),
+  meta_label (VD: '12 nhánh', '8 đối tượng', '15 mục'),
+  is_pinned, size_bytes (< 850 KB), created_at, updated_at, updated_at_ms
 ```
 
-### Giới hạn trong app
-- Tối đa 5 câu/lần (`wrongs.slice(0, 5)`), chỉ câu trắc nghiệm
-- Delay 300ms giữa requests
-- Timeout: không set (browser default)
+## Smart Image Pipeline (`src/lib/imageProcessor.js`)
+- Nén mọi ảnh tải lên qua HTML5 Canvas sang `image/webp` (`maxWidth: 1200px`, `quality: 0.78`).
+- **2 tầng lưu trữ tự động**:
+  1. **Tầng 1 (Firebase Storage)**: Upload lên `lessons/{subjectId}/{timestamp}.webp` với **timeout 3.5 giây**. Nếu Storage chưa bật hoặc mạng lỗi, ghi nhớ cờ fallback trong phiên (`storageUnavailableInSession = true`) để các lần chèn ảnh sau không bị chờ.
+  2. **Tầng 2 (Inline WebP DataURL)**: Nén gọn (`maxWidth: 960px`, ~60–140 KB/ảnh) nhúng trực tiếp vào document Firestore để hoạt động 100% offline.
+- **Chốt chặn dung lượng**: `MAX_SAFE_FIRESTORE_BYTES = 850 * 1024` (~850 KB, dưới ngưỡng 1 MB của Firestore) áp dụng cho cả `lessons` và `brainstorms` (kể cả Excalidraw có dán ảnh).
 
-## Component Props
+## Định dạng văn bản nhẹ (`src/lib/formatText.jsx`)
+- `renderFormattedText(text)` chuyển `__chuỗi__` thành `<u>chuỗi</u>` (dùng cho phần gạch chân phát âm / từ gạch chân môn Tiếng Anh) và `**chuỗi**` thành `<strong>chuỗi</strong>`, không dùng `dangerouslySetInnerHTML`.
+- Được tích hợp trong `Quiz.jsx`, `Exam.jsx`, `Review.jsx` và `QuestionRenderer.jsx`.
+
+## Gemini API chi tiết (`src/lib/gemini.js`)
+- **Endpoint**: `POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={KEY}`
+- **Giới hạn**: Tối đa 5 câu/lần (`mcWrongs.slice(0, 5)`), chỉ áp dụng cho câu trắc nghiệm có `options`, delay 300ms giữa các request, max 300 output tokens.
+
+## Component Props chính
+
+### `<SubjectPicker section countsBySubject onSelect />`
+- Tái sử dụng 10 thẻ môn học từ `SUBJECTS` cho cả 3 Tab (`practice` → `X câu hỏi`, `lessons` → `X bài giảng`, `brainstorm` → `X ghi chú`).
+- Ở Tab `lessons` và `brainstorm`, cả 10 môn luôn mở sẵn sàng để tạo bài giảng/ghi chú đầu tiên bất cứ lúc nào.
 
 ### `<Quiz subjectId part term termLabel />`
-- Đọc questions từ `getQuestionsForSubject(subjectId, part, term)`
-- Nếu kỳ có ≥2 đề chuẩn (`examTitle`), hiện dropdown lọc theo đề trước khi lọc theo `topic`
-- Hiện badge `.tag.term` (kỳ ôn tập), `.tag.exam-paper` (số đề nếu có), `.tag.topic`
-- Lưu sai vào `wrongQ_${subjectId}`
-- Câu có `passage` → hiện bài đọc qua `SplitView`
+- Đọc câu hỏi từ `getQuestionsForSubject(subjectId, part, term)`.
+- Nếu kỳ có ≥2 đề chuẩn (`examTitle`), hiện dropdown lọc theo đề trước khi lọc theo `topic`.
+- Câu Đúng/Sai render qua `<TrueFalseQuestion mode="practice" />`; câu có `passage` bọc qua `<SplitView>`.
 
 ### `<Exam subjectId part term? termLabel? testId? examId? examTitle? durationMinutes? />`
-- Không `examId`: random 30 câu trong đúng kỳ đang chọn, timer 45 phút (đỏ <1', vàng <5')
-- Có `examId` (Ngữ văn / Toán / GDCD Cuối HK1): lọc đúng đề, giữ thứ tự, timer `durationMinutes`,
-  layout compact (topbar sticky + drawer danh sách câu); hỗ trợ đủ cả 3 dạng câu hỏi (Trắc nghiệm, Đúng/Sai, Tự luận) và không lặp tiền tố `A.` nếu option đã có sẵn
-- Sau nộp: `saveSubmission()` (gửi kèm `testId: examId || testId`) + `saveWrongAnswers()` + `batchDiagnose()` (chỉ câu TN)
-- Tự luận tính đúng khi HS bấm "Tôi đã nắm được"
+- Không `examId`: random 30 câu trong kỳ đang chọn, timer 45 phút.
+- Có `examId`: giữ nguyên thứ tự câu của đề, timer `durationMinutes` (45' / 60' / 90'), topbar sticky + drawer danh sách câu, hỗ trợ đồng thời Trắc nghiệm + Đúng/Sai + Tự luận.
 
-### `<GdcdExam subjectId term termLabel />`
-- Hiển thị danh sách đề thi chuẩn của GDCD theo kỳ (`gdcdTestMeta.filter(m => m.isExamPaper && m.term === term)`)
-- Hiện badge số đề, tên đề (`Ôn tập cuối HK1 - Đề 01`, `Đề 02`...), số câu (`12 TN + 3 TL`), thời gian (45'), và phạm vi bài học
-- Click thẻ → render `<Exam examId=... examTitle=... durationMinutes=45 term=... termLabel=... testId=... />`
-
-### `<NguVanExam subjectId />`
-- 6 thẻ chọn đề (tên, thời gian, số câu từ `nguVanTestMeta`)
-- "← Chọn đề khác" có confirm
-
-### `<ToanExam subjectId />`
-- 6 thẻ chọn đề môn Toán lớp 7 Giữa kì 1 (102 câu: 72 TN + 30 TL)
-- Chọn đề để render `<Exam examId=... />`
+### `<NguVanExam />`, `<ToanExam />`, `<GdcdExam />` (nhận `subjectId, term, termLabel`)
+- Lọc danh sách đề chuẩn theo đúng `term` đang chọn (`HK1_CuoiKy` mặc định hoặc `HK1_GiuaKy`).
+- Toán: 8 đề Cuối HK1 (90') + 6 đề Giữa HK1 (60'). Ngữ văn: 10 đề Cuối HK1 (90') + 6 đề Giữa HK1 (90'). GDCD: 2 đề Cuối HK1 (45').
 
 ### `<TrueFalseQuestion question subjectId mode value onChange onComplete showBookmark />`
-- Component độc lập xử lý câu hỏi Đúng / Sai (`type: 'true_false'`), hỗ trợ hiển thị cả `context`/`passage` và `question.image` (câu có hình sơ đồ/đồ thị hiển thị toàn chiều rộng để dễ quan sát).
-- `mode`:
-  - `'practice'`: làm từng ý, hiện phản hồi ngay khi chọn ("Chính xác" / "Chưa đúng") kèm hộp "Tại sao Đúng/Sai", nút "Kiểm tra đáp án" hiện tất cả, nút "Thêm vào Sổ Tay Sai".
-  - `'review'`: dùng trong màn hình Sổ Tay Sai, tự động xóa khỏi localStorage khi HS làm đúng toàn bộ 4 ý.
-  - `'exam'`: dùng trong lúc thi thử, không lộ đáp án, trạng thái điều khiển qua `value` / `onChange`.
-  - `'result'`: màn hình kết quả sau khi nộp bài thi, hiển thị đáp án chuẩn và phân tích từng ý.
-- Tính điểm: Thang điểm Bộ GD&ĐT quy chuẩn cho 4 ý (1 ý = 0.1, 2 ý = 0.25, 3 ý = 0.5, 4 ý = 1.0) qua `scoreTrueFalse()` trong `lib/trueFalse.js`.
+- Xử lý độc lập `type: 'true_false'`, hỗ trợ cả `context`/`passage` và `question.image` (hiển thị sơ đồ/đồ thị rõ nét toàn chiều rộng).
+- Chấm điểm chuẩn Bộ GD&ĐT (1 ý = 0.1, 2 ý = 0.25, 3 ý = 0.5, 4 ý = 1.0) qua `scoreTrueFalse()`.
 
-### `<SplitView passage>` / `<PassagePanel passage>`
-- ≥768px: grid 2 cột, bài thơ sticky bên trái
-- <768px: bài thơ ở trên, nút Thu gọn/Mở rộng
+### Phân hệ `📖 Bài giảng` (`src/components/lessons/`)
+- `LessonsHub.jsx`: Danh sách bài giảng realtime theo môn (`subscribeLessons`), tìm kiếm theo tiêu đề/nội dung, lọc theo chương, ghim bài quan trọng, xóa có hộp thoại xác nhận.
+- `LessonViewerEditor.jsx`: Mặc định mở **Reader Mode** thoáng mắt; bấm **"✏️ Chỉnh sửa"** trên thanh đầu để bật TipTap Editor, thanh đo dung lượng (`% / 850 KB`) và nút Lưu.
+- `lessonExtensions.jsx` + `LessonNodeViews.jsx`: Custom extensions TipTap cho `CalloutExtension` (4 kiểu hộp ghi chú), `MathInlineExtension` (KaTeX), `LessonImageExtension` (width `50%|75%|100%` + caption), `VideoEmbedExtension` (YouTube/Vimeo/MP4).
 
-### `<Review subjectId part term termLabel />`
-- Đọc `wrongQ_${subjectId}` từ localStorage, lọc hiển thị theo `part` và `term`
-- Hiện badge `.tag.term` và `.tag.exam-paper` trên mỗi câu sai
-- Trả lời đúng → xóa khỏi danh sách
-- Nút "Xóa tất cả" có confirm dialog và chỉ xóa các câu đang hiển thị (không xóa nhầm câu sai của kỳ/phần khác)
-
-### `<SubjectPicker onSelect={fn} />`
-- Hiển thị SUBJECTS array từ subjects.js
-- Badge "Sẵn sàng" nếu count > 0
-- Badge "Sắp có" (xám) nếu count = 0
-- PET B1 card có style tối đặc biệt
-
-## CSS Design System (theme.css)
-
-### CSS Variables
-```css
---primary: #2563eb      /* blue */
---success: #16a34a      /* green */
---danger: #dc2626       /* red */
---warning: #d97706      /* amber */
---bg: #f0f4f8           /* page background */
---surface: #ffffff      /* card background */
---radius-lg: 16px
---shadow: 0 4px 16px rgba(0,0,0,.08)
-```
-
-### Component classes
-- `.card` — container trắng có border, shadow
-- `.option-btn` — nút lựa chọn câu hỏi
-- `.option-btn.correct` / `.incorrect` — sau khi trả lời
-- `.ai-panel` — khung tím gradient cho Gemini AI
-- `.score-circle.pass` / `.fail` — kết quả thi
-- `.palette-btn.answered` — câu trong palette đã trả lời
-- `.timer.warning` / `.danger` — đồng hồ đổi màu
-- `.term-banner` / `.term-bar` / `.term-pill(.active)` — thanh chọn kỳ ôn tập (`min-height: 48px`)
-- `.tag.term` / `.tag.exam-paper` — badge kỳ ôn tập & số đề thi
+### Phân hệ `🧠 Động não` (`src/components/brainstorm/`)
+- `BrainstormHub.jsx`: Quản lý ghi chú theo môn (`subscribeBrainstorms`), chọn tạo mới 1 trong 3 công cụ, lọc theo loại, Auto-save (debounce 2.5s) + nút Lưu thủ công + chế độ Toàn màn hình.
+- `MindMapEditor.jsx`: Sơ đồ tư duy `@xyflow/react` hỗ trợ thêm nhánh con, sửa nhãn trực tiếp, thu gọn/mở rộng nhánh, đổi 6 màu nhánh và nhập nhanh từ văn bản thụt dòng.
+- `WhiteboardCanvas.jsx`: Bảng trắng `@excalidraw/excalidraw` (`langCode="vi-VN"`), thanh dán nhanh Sticky Notes 5 màu, tự nén ảnh dán vào bảng và kiểm tra `< 850 KB`.
+- `QuickOutlineEditor.jsx`: Dàn ý phân cấp nhanh thân thiện bàn phím & cảm ứng iPad (`Tab`/`Shift+Tab` hoặc nút `⬅️`/`➡️`, tích hoàn thành, tô nổi bật).
 
 ## Package.json dependencies (chính)
 ```json
 {
-  "dependencies": { "react": "^19", "react-dom": "^19", "firebase": "...",
-                    "react-markdown": "...", "remark-gfm": "..." },
-  "devDependencies": { "@vitejs/plugin-react": "...", "vite": "^8", "oxlint": "..." }
+  "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.0",
+    "@tiptap/extension-color": "^3.22.3",
+    "@tiptap/extension-highlight": "^3.22.3",
+    "@tiptap/extension-placeholder": "^3.22.3",
+    "@tiptap/extension-table": "^3.22.3",
+    "@tiptap/extension-task-item": "^3.22.3",
+    "@tiptap/extension-task-list": "^3.22.3",
+    "@tiptap/extension-text-align": "^3.22.3",
+    "@tiptap/extension-text-style": "^3.22.3",
+    "@tiptap/extension-underline": "^3.22.3",
+    "@tiptap/react": "^3.22.3",
+    "@tiptap/starter-kit": "^3.22.3",
+    "@xyflow/react": "^12.10.2",
+    "firebase": "^12.11.0",
+    "katex": "^0.16.45",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "oxlint": "^1.57.0",
+    "vite": "^8.0.2"
+  }
 }
 ```
 
 ## Git & Deploy
-
-### Repository
-- GitHub: `dinh-np/lop7_tin_hoc`
-- Vercel project: `lop7-tin-hoc`
-
-### .gitignore (đã thêm)
-```
-node_modules/
-dist/
-*.local          ← .env.local không bị push
-user_data/       ← file docx riêng tư
-supabase/.branches
-supabase/.temp
-.vercel
-```
-
-### Deploy checklist
-1. `npm run build` → 0 errors
-2. `git push` → Vercel auto-deploy
-3. Vercel Dashboard → có đủ `VITE_GEMINI_API_KEY` + 6 biến `VITE_FIREBASE_*`
-4. Kiểm tra collection `submissions` trên Firebase Console sau khi thi thử
+- **GitHub**: `dinh-np/lop7_tin_hoc` (branch `main`)
+- **Vercel**: `lop7-tin-hoc` (`https://lop7-tin-hoc.vercel.app/`)
+- **Deploy checklist**:
+  1. `npm run lint` → 0 errors
+  2. `npm run build` → 0 errors
+  3. `git push origin main` → Vercel tự động build & deploy

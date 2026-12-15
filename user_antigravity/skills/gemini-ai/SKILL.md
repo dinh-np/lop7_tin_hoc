@@ -39,9 +39,10 @@ isGeminiConfigured
 ```jsx
 import { batchDiagnose, isGeminiConfigured } from '../lib/gemini';
 
-// Sau khi nộp bài:
-if (isGeminiConfigured && wrongs.length > 0) {
-  const analyses = await batchDiagnose(wrongs.slice(0, 5));
+// Sau khi nộp bài (chỉ lọc các câu trắc nghiệm có options, tối đa 5 câu):
+const mcWrongs = wrongs.filter((w) => Array.isArray(w.question?.options));
+if (isGeminiConfigured && mcWrongs.length > 0) {
+  const analyses = await batchDiagnose(mcWrongs.slice(0, 5));
   setAiAnalyses(analyses);
 }
 ```

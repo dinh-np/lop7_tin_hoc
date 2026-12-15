@@ -28,7 +28,7 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Bổ sung 4 hình vẽ SVG trực quan tại `public/images/khtn7/` (`ck1_tf01_nacl.svg`, `ck1_tf02_o2.svg`, `ck1_tf05_song_am.svg`, `ck1_tl07_do_thi_st.svg`) và hỗ trợ hiển thị `question.image` trong `TrueFalseQuestion.jsx/.css` (hiển thị toàn chiều rộng khi có hình sơ đồ/đồ thị, tránh lặp thẻ `<img>` ở `Quiz.jsx`, `Exam.jsx`, `Review.jsx`).
 - Nạp trọn bộ **8 đề Toán 7 – Ôn tập cuối HK1** tại `src/data/subjects/toan7_cuoi_hk1.json` (**144 câu**: `96` TN + `48` TL, 90 phút/đề, ID `toan7_ck1_de01_tn01..tl06` → `de08`, chuẩn Unicode toán học sạch không LaTeX thô, đối chiếu SGK Toán 7 KNTT) song song với **6 đề Giữa HK1** cũ (`toan7.js`, 102 câu, 60 phút/đề, giữ nguyên 100%) → tổng **246 câu / 14 đề / 2 kỳ**; tạo **41 hình vẽ & biểu đồ SVG** trong `public/images/math7_ck1/`.
 - Chuẩn hóa `toanQuestions.js` theo `terms.js` (`HK1_GiuaKy` & `HK1_CuoiKy`) và nâng cấp `ToanExam.jsx` + `App.jsx` theo chuẩn `GdcdExam.jsx` (lọc đề theo kỳ đang chọn, mặc định mở `Ôn tập cuối HK1`).
-- Nạp trọn bộ **10 đề Ngữ văn 7 – Ôn tập cuối HK1** tại `src/data/subjects/nguvan7_cuoi_hk1.json` (**78 câu**: `68` Đọc hiểu tản văn/tùy bút + `10` Phần II. Viết bài văn biểu cảm, 90 phút/đề, ID `nv7_ck1_de01_c01..viet` → `de10`, `reading_passage` ghi tên tác phẩm, tác giả, tóm tắt ngắn, chú thích từ khó và chỉ dẫn trang đề cương PDF, đối chiếu SGK Ngữ văn 7 KNTT) song song với **6 đề Giữa HK1** cũ (`nguvan7.json`, 53 câu, giữ nguyên 100%) → tổng **131 câu / 16 đề / 2 kỳ** (toàn app 10 môn = **963 câu**).
+- Nạp trọn bộ **10 đề Ngữ văn 7 – Ôn tập cuối HK1** tại `src/data/subjects/nguvan7_cuoi_hk1.json` (**78 câu**: `68` Đọc hiểu tản văn/tùy bút + `10` Phần II. Viết bài văn biểu cảm, 90 phút/đề, ID `nv7_ck1_de01_c01..viet` → `de10`, `reading_passage` ghi tên tác phẩm, tác giả, tóm tắt ngắn, chú thích từ khó và chỉ dẫn trang đề cương PDF, đối chiếu SGK Ngữ văn 7 KNTT) song song với **6 đề Giữa HK1** cũ (`nguvan7.json`, 53 câu, giữ nguyên 100%) → tổng **131 câu / 16 đề / 2 kỳ**.
 - Chuẩn hóa `nguVanQuestions.js` theo `terms.js`, nâng cấp `NguVanExam.jsx` lọc đề theo kỳ, và sửa logic chia dạng câu hỏi ở `App.jsx` để môn thuần tự luận (`mcqCount === 0`) mở thẳng câu tự luận không bị kẹt ở tab Trắc nghiệm (0) rỗng.
 - Nạp trọn bộ **Tiếng Anh 7 – Ôn tập cuối HK1** tại `src/data/subjects/tienganh7_cuoi_hk1.json` + loader `src/data/tiengAnhQuestions.js` (**113 câu / 8 phần**: `73` TN + `3` Đúng/Sai [12 ý] + `37` Tự luận, ID `ta7_ck1_p1_01..p8_17`, đối chiếu SGK Global Success) và tạo **6 hình SVG** trong `public/images/english7_ck1/` (4 biển báo câu 42–45 + 2 khung từ điển *lifestyle*, *community*).
 - Bổ sung helper nhẹ `src/lib/formatText.jsx` (`renderFormattedText`) hỗ trợ gạch chân `<u>` cho `__text__` (phát âm/cụm gạch chân) và `<strong>` cho `**text**` trên `Quiz.jsx`, `Exam.jsx`, `Review.jsx`, `QuestionRenderer.jsx`; nâng cấp `syncSubjectData('tieng_anh')` trong `questionBank.js` sang ghép song song `HK1_GiuaKy` (Firestore `tienganh7_gki`, chuẩn hóa chống trùng ID) + `HK1_CuoiKy` (local offline-first) — tuyệt đối không ghi đè mất dữ liệu local. Toàn app 10 môn đạt **962 câu local** (cộng thêm Giữa HK1 Tiếng Anh từ Firestore khi đồng bộ).
@@ -144,27 +144,19 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 - Sổ tay sai: làm đúng cả 4 ý → tự gỡ khỏi `wrongQ_${subjectId}`.
 - Công nghệ 7 hiện dùng 100% dữ liệu phân kỳ local (`congnghe7.json` + `congnghe7_cuoi_hk1.json`); đã loại bỏ nhánh ghi đè `congnghe_7_hk1` trong `syncSubjectData()` để dữ liệu Cuối HK1 không bị Firestore ghi đè.
 
-### Ngữ văn (đặc thù)
-JSON nguồn `src/data/subjects/nguvan7.json` = mảng 6 đề:
-`{ id:'van7_de_01', title, subject, term, time_limit_minutes:90, reading_passage, questions:[{id, part, type:'short_essay', question, modelAnswer, keyPoints}] }`.
-`nguVanQuestions.js` flatten và gắn vào mỗi câu: `subject:'ngu_van'`, `topic = exam.title`, `examId = exam.id`, `passage = reading_passage`.
-Đề 1–5 có 9 câu, đề 6 có 8 câu (tổng 53).
+### Ngữ văn, Toán & GDCD (thi theo đề chuẩn)
+- **Ngữ văn (`ngu_van`)**: `nguvan7.json` (Giữa HK1: 6 đề / 53 câu, 90') + `nguvan7_cuoi_hk1.json` (Cuối HK1: 10 đề / 78 câu = 68 Đọc hiểu + 10 Viết, 90') → tổng **131 câu / 16 đề**. `nguVanQuestions.js` flatten và gắn `term`, `category`, `examGroupId`, `examId`, `examTitle`, `examShortTitle`, `passage = reading_passage`.
+- **Toán (`toan`)**: `toan7.js` (Giữa HK1: 6 đề / 102 câu, 60') + `toan7_cuoi_hk1.json` (Cuối HK1: 8 đề / 144 câu = 96 TN + 48 TL, 90', kèm 41 hình SVG `public/images/math7_ck1/`) → tổng **246 câu / 14 đề**.
+- **GDCD (`gdcd`)**: `gdcd7.json` (Giữa HK1: 46 câu) + `gdcd7_cuoi_hk1.json` (Cuối HK1: 2 đề / 30 câu, 45') → tổng **76 câu**.
 
-## Phân loại theo kỳ học (Term) — GDCD & mở rộng đa môn
+## Phân loại theo kỳ học (Term) — Đa môn
 - Danh mục chuẩn tại `src/data/terms.js`: `HK1_GiuaKy` (*Ôn tập giữa HK1*), `HK1_CuoiKy` (*Ôn tập cuối HK1*), `HK2_GiuaKy` (*Ôn tập giữa HK2*), `HK2_CuoiKy` (*Ôn tập cuối HK2*).
-- Mỗi câu hỏi GDCD sau chuẩn hóa trong `gdcdQuestions.js` có: `term`, `category`, `examGroupId`; các đề thi chuẩn (`isExamPaper: true`) có thêm `examId`, `examTitle`, `examShortTitle`.
-- **GDCD hiện tại**:
-  - `src/data/subjects/gdcd7.json` → `HK1_GiuaKy` (*Ôn tập giữa HK1*, 46 câu = 40 TN + 6 TL, ID `gdcd7_tn01..40`, `gdcd7_tl01..06` — giữ nguyên 100%).
-  - `src/data/subjects/gdcd7_cuoi_hk1.json` → mảng các đề `HK1_CuoiKy` (*Ôn tập cuối HK1*, mỗi đề 12 TN + 3 TL, 45'):
-    - Đề 01 (`gdcd_7_hk1_cuoiky_de_01`, ID `gdcd7_ck1_de01_tn01..12`, `tl01..03`)
-    - Đề 02 (`gdcd_7_hk1_cuoiky_de_02`, ID `gdcd7_ck1_de02_tn01..12`, `tl01..03`)
-  - Thêm Đề 03+ Cuối HK1: nối thêm object vào mảng `gdcd7_cuoi_hk1.json`. Thêm Giữa HK2 / Cuối HK2: tạo file JSON riêng (`gdcd7_giua_hk2.json`, `gdcd7_cuoi_hk2.json`) rồi thêm vào `gdcdSources` trong `gdcdQuestions.js`.
-- **Giao diện**: Khi môn có ≥2 kỳ, `App.jsx` hiện thanh chọn kỳ (`min-height: 48px`) và tự mặc định mở kỳ mới nhất; `Exam` / `GdcdExam` / `Quiz` / `Review` chỉ lọc trong kỳ đang chọn, gửi kèm `test_id` lên Firestore.
+- Các môn đang có song song 2 kỳ (`HK1_GiuaKy` + `HK1_CuoiKy`): **Toán, Ngữ văn, KHTN, GDCD, Công nghệ, Tiếng Anh** (Tiếng Anh có `HK1_CuoiKy` local + `HK1_GiuaKy` ghép song song từ Firestore `tienganh7_gki`). Các môn `HK1_CuoiKy`: **Lịch sử & Địa lí, GD địa phương**.
+- **Giao diện**: Khi môn có ≥2 kỳ, `App.jsx` hiện thanh chọn kỳ (`min-height: 48px`) và tự mặc định mở kỳ mới nhất (`HK1_CuoiKy`); `Exam` / `NguVanExam` / `ToanExam` / `GdcdExam` / `Quiz` / `Review` chỉ lọc trong kỳ đang chọn, gửi kèm `test_id` lên Firestore.
 
-## Phân tách Trắc nghiệm / Tự luận
-- `hasEssayQuestions(subjectId)` = môn có CẢ hai loại → App hiện 2 tab "Phần Trắc nghiệm / Phần Tự luận".
-- `getQuestionsForSubject(id, 'mcq'|'essay'|'all')`.
-- Ngữ văn chỉ có tự luận → không chia tab; tab Thi Thử được thay bằng `NguVanExam`.
+## Phân tách Trắc nghiệm / Đúng-Sai / Tự luận
+- `App.jsx` đếm số dạng câu hỏi thực tế trong kỳ (`mcqCount`, `tfCount`, `essayCount`); chỉ hiện thanh tab chia phần khi có **từ 2 dạng câu hỏi trở lên**.
+- Môn chỉ có 1 dạng duy nhất (VD: Ngữ văn chỉ có `short_essay`, hoặc Tin học/GD địa phương chỉ có `multiple_choice`) mở thẳng nội dung, không hiện tab rỗng `(0)`.
 - Tự luận: HS tự đánh giá "Đã nắm được / Cần ôn thêm" (đúng nếu `mastered`); textarea tự giãn chiều cao.
 
 ## localStorage keys
@@ -212,10 +204,10 @@ VITE_FIREBASE_APP_ID=...
 ## Firebase flow (Offline-First & Data Sync)
 1. Sau nộp bài: `saveSubmission(data)` → `submissions`
 2. Có câu sai: `saveWrongAnswers(submissionId, wrongs.slice(0,20))` → `wrong_answers`
-3. Tải câu hỏi từ Firebase: Hàm `syncSubjectData(subjectId)` gọi `fetchSubjectDataFromFirestore` sử dụng `getDocFromServer` để ưu tiên Cloud, fallback về IndexedDB cache, ghi đè toàn bộ mảng câu hỏi trên UI.
-4. Offline: Firestore ghi IndexedDB, tự sync khi có mạng
-5. `persistentMultipleTabManager` tránh lỗi `failed-precondition` trên Safari
-6. Apple iOS/WebKit: Dùng `navigator.storage.persist()` để ngăn trình duyệt tự xóa IndexedDB cache khi đầy bộ nhớ.
+3. Bài giảng & Động não: `subscribeLessons` / `subscribeBrainstorms` dùng `onSnapshot` từ IndexedDB cache; CRUD qua `saveLessonRecord`, `deleteLessonRecord`, `saveBrainstormRecord`, `deleteBrainstormRecord` (kiểm tra an toàn `size_bytes < 850 KB`).
+4. Đồng bộ đề Tiếng Anh Giữa HK1: `syncSubjectData('tieng_anh')` gọi `fetchSubjectDataFromFirestore('tienganh7_gki')` và **ghép song song** (lọc trùng ID) với 113 câu Cuối HK1 local — tuyệt đối không ghi đè mất dữ liệu local.
+5. Offline: Firestore ghi IndexedDB, tự sync khi có mạng; `public/sw.js` (`sotay-v4`) cache thêm ảnh bài giảng từ Firebase Storage (`MEDIA_CACHE`).
+6. `persistentMultipleTabManager` tránh lỗi `failed-precondition` trên Safari; `navigator.storage.persist()` ngăn iOS/WebKit tự xóa IndexedDB cache.
 
 ## Thi thử
 - **Môn thường**: random 30 câu, 45 phút, sidebar phải (timer + palette) trên tablet/desktop.

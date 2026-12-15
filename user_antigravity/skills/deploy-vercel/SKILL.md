@@ -55,11 +55,11 @@ git push
 
 ## Kiểm tra sau deploy
 
-1. Mở URL Vercel → app load được không
-2. Chọn môn Tin học → **Thi Thử** → trả lời vài câu → Nộp bài
-3. Kết quả màn hình hiển thị → có dòng `☁️ Kết quả đã được lưu lên Firebase`
-4. Vào [Firebase Console](https://console.firebase.google.com/project/sotayontap-4c27e/firestore/data/submissions) → collection `submissions` có record mới
-5. **Test offline**: DevTools → Network → Offline → reload app → vẫn load được từ cache
+1. Mở URL Vercel (`https://lop7-tin-hoc.vercel.app/`) → kiểm tra thanh **3 Tab chính** dưới Header: `📝 Luyện tập & Thi thử`, `📖 Bài giảng`, `🧠 Động não`
+2. **Tab 📝 Luyện tập & Thi thử**: Chọn môn (VD: Toán / Tiếng Anh / Tin học) → **Thi Thử** → trả lời vài câu → Nộp bài → xác nhận có dòng `☁️ Kết quả đã được lưu lên Firebase` và bản ghi mới trong collection `submissions`
+3. **Tab 📖 Bài giảng**: Chọn 1 môn → tạo thử bài giảng mới (gõ văn bản, Callout, công thức KaTeX) → Lưu → kiểm tra mở lại ở **Reader Mode** sạch đẹp và đồng bộ trong collection `lessons`
+4. **Tab 🧠 Động não**: Chọn 1 môn → mở thử Sơ đồ tư duy / Bảng trắng Excalidraw / Ghi chú nhanh → Lưu → kiểm tra đồng bộ trong collection `brainstorms`
+5. **Test offline**: DevTools → Network → Offline → reload app → vẫn mở được câu hỏi, bài giảng và ghi chú từ IndexedDB + Service Worker (`sotay-v4`)
 
 ## Troubleshooting
 
@@ -71,4 +71,4 @@ git push
 | Gemini không hoạt động | Kiểm tra `VITE_GEMINI_API_KEY` trong Vercel env vars |
 | App không load offline | SW chưa install đủ — dùng thêm 1-2 lần online trước khi test offline |
 | Vercel CLI lỗi EPERM/ECONNRESET | Bỏ qua CLI, dùng `git push` thay thế — auto-deploy vẫn chạy bình thường |
-| Chunk size warning khi build | Bình thường (do Firebase SDK ~200KB gzip) — không ảnh hưởng chức năng |
+| Chunk size warning khi build | Đã tách chunk qua `React.lazy()` cho Bài giảng (TipTap/KaTeX) và Động não (React Flow/Excalidraw); riêng chunk vendor Excalidraw lớn nhưng chỉ tải khi mở Bảng trắng nên không ảnh hưởng tốc độ mở trang chủ |

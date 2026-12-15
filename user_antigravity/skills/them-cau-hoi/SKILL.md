@@ -127,6 +127,7 @@ keyPoints: ['Ý 1', 'Ý 2'],
 **Đặc điểm loại Đúng / Sai**:
 - Sử dụng component độc lập: `src/components/TrueFalseQuestion.jsx` + `TrueFalseQuestion.css` (không dùng QuestionRenderer để đảm bảo an toàn cho trắc nghiệm).
 - Giao diện 2 cột responsive (trên ≥768px): bên trái là hộp ngữ cảnh vàng `context`, bên phải là các ý a, b, c, d với 2 nút **Đúng (Đ)** (xanh lục `#22c55e`) và **Sai (S)** (đỏ `#ef4444`).
+- Hỗ trợ trường `image` (VD: `"/images/khtn7/ck1_tf01_nacl.svg"`): khi câu Đúng/Sai có `image`, sơ đồ/đồ thị được render sắc nét toàn chiều rộng bên trong `TrueFalseQuestion.jsx` (không bị lặp ảnh ở `Quiz`/`Exam`/`Review`).
 - Thang điểm chuẩn Bộ GD&ĐT: đúng 1 ý = 0.1, 2 ý = 0.25, 3 ý = 0.5, 4 ý = 1.0 (tính qua helper `src/lib/trueFalse.js`).
 
 
@@ -168,7 +169,7 @@ Mẫu 1 đề thi chuẩn (ví dụ thêm Đề 03 vào mảng `src/data/subject
 ```
 Khi thêm kỳ mới (VD: `gdcd7_giua_hk2.json`), tạo file JSON riêng rồi thêm vào mảng `gdcdSources` trong `src/data/gdcdQuestions.js` — không sửa câu hỏi hay ID cũ để giữ nguyên Sổ Tay Sai (`wrongQ_${subjectId}`).
 
-Môn có cả trắc nghiệm lẫn tự luận sẽ tự hiện 2 tab Trắc nghiệm / Tự luận (`hasEssayQuestions`). Môn thi theo đề sẽ dùng màn hình `ExamPicker` (như `ToanExam`, `NguVanExam`, `GdcdExam`).
+Môn có từ **2 dạng câu hỏi trở lên** trong kỳ đang chọn (`activePartTypes > 1`) sẽ tự hiện thanh tab chia phần (`Phần Trắc nghiệm` / `Đúng / Sai` / `Phần Tự luận`); môn chỉ có 1 dạng duy nhất (VD: Ngữ văn chỉ có `short_essay`) sẽ mở thẳng nội dung không hiện tab `(0)` rỗng. Môn thi theo đề chuẩn sẽ dùng màn hình `ExamPicker` lọc theo `term` (như `ToanExam`, `NguVanExam`, `GdcdExam`).
 
 ## Bước 4 – Đăng ký vào questionBank.js
 
@@ -199,7 +200,9 @@ Mở app → Home → card môn vừa thêm → badge **"Sẵn sàng"** xuất h
 
 ## Lưu ý quan trọng
 
-- `id` phải **UNIQUE** trong toàn bộ questionsBySubject (không trùng giữa các môn)
-- `answer` là **INDEX** (0, 1, 2, 3), không phải chữ cái A, B, C, D
+- `id` phải **UNIQUE** trong toàn bộ `questionsBySubject` (nên đặt prefix theo môn + kỳ, VD: `toan7_ck1_de01_tn01`, `ta7_ck1_p1_01`)
+- `answer` của trắc nghiệm là **INDEX** (`0, 1, 2, 3`), không phải chữ cái A, B, C, D
 - `explanation` là **bắt buộc** — Gemini AI dùng để bổ sung phân tích
-- `QuestionRenderer.jsx` tự động chọn UI đúng theo `type`
+- **Định dạng gạch chân / in đậm trong câu hỏi & phương án**: Dùng `__âm gạch chân__` để hiển thị `<u>...</u>` (rất hữu ích cho bài Pronunciation / cụm từ gạch chân môn Tiếng Anh) và `**từ khóa**` để in đậm qua `src/lib/formatText.jsx`
+- **Công thức Toán học trong JSON câu hỏi**: Ưu tiên ký hiệu Unicode toán học sạch (`∈, ∉, √, ≠, ≤, ≥, ≈, °, //, ⊥, △, ∠, ×, ·, ⇒, x², x³, |x|, a/b`) và bảng Markdown GFM trong `modelAnswer` thay vì chuỗi LaTeX thô vì `QuestionRenderer` không chạy KaTeX (KaTeX chỉ dùng trong Tab `📖 Bài giảng`)
+- **Hình vẽ minh họa / đồ thị / biển báo**: Tạo file SVG sắc nét trong `public/images/<mon_ky>/` (VD: `khtn7/`, `math7_ck1/`, `english7_ck1/`) và gắn đường dẫn bắt đầu bằng `"/images/..."` vào trường `image`

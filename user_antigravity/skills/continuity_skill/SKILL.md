@@ -17,11 +17,13 @@ Trước khi trả lời bất kỳ request nào, đọc theo thứ tự:
 
 ### Bước 2 – Kiểm tra trạng thái hiện tại
 ```powershell
-# Kiểm tra file quan trọng có tồn tại không
-Test-Path src/data/tinHocQuestions.js         # phải True
-Test-Path src/data/subjects/nguvan7.json      # phải True
-Test-Path src/lib/firebase.js                 # phải True
-Test-Path src/lib/gemini.js                   # phải True
+# Kiểm tra các file cốt lõi có tồn tại không
+Test-Path src/data/questionBank.js                    # phải True
+Test-Path src/data/subjects/toan7_cuoi_hk1.json       # phải True
+Test-Path src/components/lessons/LessonsHub.jsx       # phải True
+Test-Path src/components/brainstorm/BrainstormHub.jsx # phải True
+Test-Path src/lib/firebase.js                         # phải True
+Test-Path src/lib/imageProcessor.js                   # phải True
 ```
 
 ### Bước 3 – KHÔNG hỏi lại những điều đã biết
@@ -31,52 +33,48 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 |-----------|----------------|
 | Gemini key format | `AQ.xxx` — hợp lệ với Google AI Studio mới |
 | Database | Firebase Firestore, project `sotayontap-4c27e` (Supabase đã bỏ) |
-| Firebase | Đã test OK local + Vercel; 6 biến `VITE_FIREBASE_*` đã có trên Vercel |
-| Build | `npm run build` → `dist/` ✅ |
-| Deploy | `git push` lên `main` → Vercel tự deploy |
+| Firestore Rules | Đã mở quyền đọc/ghi cho các collection của app (`submissions`, `wrong_answers`, `lessons`, `brainstorms`) |
+| Quyền Sửa/Xóa Bài giảng & Động não | Cả bố và con cùng soạn bài & ghi chú → **không dùng khóa PIN/phân quyền**, chỉ cần mặc định mở Bài giảng ở Reader Mode và có hộp thoại xác nhận khi Xóa |
+| Build & Lint | `npm run lint` (0 errors) & `npm run build` → `dist/` ✅ |
+| Deploy | `git push` lên nhánh `main` → Vercel tự deploy (`https://lop7-tin-hoc.vercel.app/`) |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 08/12/2026)
-- [x] Tái cấu trúc app thành cổng đa môn (10 môn + PET B1)
-- [x] SubjectPicker, Quiz, Exam, Review — hỗ trợ `subjectId` (+ `part` mcq/essay/tf + `term` theo kỳ học)
-- [x] Migrate Supabase → Firebase Firestore (Offline-First)
-- [x] Gemini AI integration (post-exam analysis, chỉ câu TN)
-- [x] Dữ liệu hoàn thiện **10/10 môn**:
-  - Tin học (70), PET B1 (20), Ngữ văn (53 câu / 6 đề)
-  - Khoa học Tự nhiên (125 câu: 64 *Ôn tập giữa HK1* + 61 *Ôn tập cuối HK1* [40 TN + 6 Đ/S + 15 TL] tại `khtn7_cuoi_hk1.json`, kèm 4 hình SVG tại `public/images/khtn7/`)
-  - Lịch sử & Địa lí (49 câu *Ôn tập cuối HK1*: 44 TN + 1 Đ/S + 4 TL tại `ls_dl7_cuoi_hk1.json`)
-  - GDCD (76 câu: 46 câu *Ôn tập giữa HK1* + 30 câu *Ôn tập cuối HK1* gồm Đề 01 & Đề 02 qua `GdcdExam`)
-  - Toán (102 câu: 72 TN + 30 TL / 6 đề thi qua `ToanExam`)
-  - Tiếng Anh (114 câu tải qua Firestore SDK `tienganh7_gki`)
-  - Công nghệ (106 câu: 46 *Ôn tập giữa HK1* + 60 *Ôn tập cuối HK1* [50 TN + 5 Đ/S + 5 TL] tại `congnghe7_cuoi_hk1.json`)
-  - GD địa phương (26 câu *Ôn tập cuối HK1*: 2 chuyên đề TP.HCM tại `gd_dia_phuong7_cuoi_hk1.json`)
-- [x] Hệ thống phân loại theo 4 kỳ ôn tập (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`), lọc tách bạch kỳ ở Luyện Tập / Thi Thử / Sổ Tay Sai, mặc định mở kỳ mới nhất
-- [x] Nâng cấp `Exam.jsx` chế độ thi trọn bộ 1 đề (`examId`) hỗ trợ đủ Trắc nghiệm, Đúng/Sai và Tự luận + lưu `test_id` lên Firebase
-- [x] Tách Phần Trắc nghiệm / Đúng & Sai / Tự luận kèm bộ đếm số câu trên giao diện Dashboard
-- [x] Nâng cấp toàn diện dạng bài Đúng / Sai (`TrueFalseQuestion.jsx/.css`):
-  - Bố cục 2 cột (≥768px): ngữ cảnh vàng sticky bên trái, các nhận định với nút Đúng (xanh lục) / Sai (đỏ) bên phải; hỗ trợ hiển thị `question.image` toàn chiều rộng khi có hình sơ đồ/đồ thị.
-  - Phản hồi tức thì trong Luyện tập kèm giải thích "Tại sao Đúng / Sai".
-  - Chấm điểm chuẩn Bộ GD&ĐT (1 ý: 0.1, 2 ý: 0.25, 3 ý: 0.5, 4 ý: 1.0) qua `lib/trueFalse.js`.
-  - Tích hợp mượt mà vào Thi thử (`Exam.jsx`), Sổ tay sai (`Review.jsx`), và lưu an toàn lên Firebase.
-- [x] Ngữ văn: SplitView 2 cột (bài thơ sticky), keyPoints tự chấm
-- [x] Ngữ văn / Toán: Thi thử theo từng đề (chọn đề, không shuffle), topbar sticky + drawer danh sách câu
-- [x] theme.css redesign, vercel.json chuẩn hóa, PWA
-- [x] Memory files (PROJECT_MEMORY, context_hub, continuity_skill, project_context, them-cau-hoi)
+## Những gì đã hoàn thành (tính đến 15/12/2026)
+- [x] Tái cấu trúc app thành cổng đa môn (10 môn) + phân loại 4 kỳ học (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`)
+- [x] Migrate hoàn toàn Supabase → Firebase Firestore Offline-First + Gemini 2.0 Flash chẩn đoán câu sai
+- [x] Nạp đầy đủ dữ liệu **10/10 môn (962 câu local + Giữa HK1 Tiếng Anh trên Firestore)**:
+  - **Toán (`toan`)**: **246 câu / 14 đề / 2 kỳ** (102 câu Giữa HK1 / 6 đề tại `toan7.js` + 144 câu Cuối HK1 / 8 đề [96 TN + 48 TL] tại `toan7_cuoi_hk1.json`, chuẩn ký hiệu Unicode sạch, 41 hình SVG tại `public/images/math7_ck1/`).
+  - **Ngữ văn (`ngu_van`)**: **131 câu / 16 đề / 2 kỳ** (53 câu Giữa HK1 / 6 đề tại `nguvan7.json` + 78 câu Cuối HK1 / 10 đề [68 Đọc hiểu + 10 Viết] tại `nguvan7_cuoi_hk1.json`, tóm tắt ngữ liệu tôn trọng bản quyền kèm trang PDF).
+  - **Khoa học Tự nhiên (`khoa_hoc_tu_nhien`)**: **125 câu / 2 kỳ** (64 câu Giữa HK1 + 61 câu Cuối HK1 [40 TN + 6 Đ/S + 15 TL] tại `khtn7_cuoi_hk1.json`, 4 hình SVG tại `public/images/khtn7/`).
+  - **Tiếng Anh (`tieng_anh`)**: **113 câu Cuối HK1 local** (73 TN + 3 Đ/S + 37 TL tại `tienganh7_cuoi_hk1.json`, 6 hình SVG tại `public/images/english7_ck1/`) + ghép song song Giữa HK1 từ Firestore `tienganh7_gki` không ghi đè dữ liệu local; bổ sung `formatText.jsx` hiển thị gạch chân `__text__`.
+  - **Công nghệ (`cong_nghe`)**: **106 câu / 2 kỳ** (46 câu Giữa HK1 + 60 câu Cuối HK1 [50 TN + 5 Đ/S + 5 TL] tại `congnghe7_cuoi_hk1.json`).
+  - **GDCD (`gdcd`)**: **76 câu / 2 kỳ** (46 câu Giữa HK1 + 30 câu Cuối HK1 / 2 đề qua `GdcdExam`).
+  - **Tin học (`tin_hoc`)**: **70 câu** trắc nghiệm.
+  - **Lịch sử & Địa lí (`lich_su_dia_li`)**: **49 câu Cuối HK1** (44 TN + 1 Đ/S + 4 TL tại `ls_dl7_cuoi_hk1.json`).
+  - **GD địa phương (`gd_dia_phuong`)**: **26 câu Cuối HK1** (2 chuyên đề TP.HCM tại `gd_dia_phuong7_cuoi_hk1.json`).
+  - **PET B1 (`pet_b1`)**: **20 câu** mẫu theo kỹ năng.
+- [x] Nâng cấp `ToanExam.jsx`, `NguVanExam.jsx`, `GdcdExam.jsx` lọc danh sách đề theo kỳ (`term`) đang chọn; sửa UX `App.jsx` không hiển thị tab rỗng `(0)` với môn chỉ có 1 dạng câu hỏi.
+- [x] Nâng cấp toàn diện dạng bài Đúng / Sai (`TrueFalseQuestion.jsx` hỗ trợ `context` + `question.image`, chấm thang Bộ GD&ĐT qua `lib/trueFalse.js`).
+- [x] **Mở rộng PWA thành 3 Tab chính** (`📝 Luyện tập & Thi thử`, `📖 Bài giảng`, `🧠 Động não`) dùng chung 10 thẻ môn học và tách chunk `React.lazy()`:
+  - **Tab 📖 Bài giảng** (`src/components/lessons/`): TipTap v3 + KaTeX, Reader Mode mặc định + nút `✏️ Chỉnh sửa`, H1–H3, màu chữ, highlight, checklist, bảng, 4 Callout boxes, công thức Toán/KHTN, ảnh WebP 2 tầng (căn cỡ 50%/75%/100% + chú thích), nhúng video YouTube/Vimeo/MP4.
+  - **Tab 🧠 Động não** (`src/components/brainstorm/`): Sơ đồ tư duy (`@xyflow/react` + nhập dàn ý nhanh), Bảng trắng & Sticky Notes (`@excalidraw/excalidraw` `vi-VN`), Ghi chú nhanh Outline (`QuickOutlineEditor.jsx`), hỗ trợ Auto-save + Toàn màn hình.
+  - **Xử lý ảnh thông minh & Offline-First**: `src/lib/imageProcessor.js` (timeout Firebase Storage 3.5s + ghi nhớ fallback phiên sang WebP DataURL + kiểm tra `< 850 KB`), mở rộng `firebase.js` (`lessons`, `brainstorms`) và `public/sw.js` (`sotay-v4`).
 
 ## Việc còn lại (TODO)
-- [ ] Tiếp tục nạp các đề thi **Ôn tập cuối HK1** cho các môn còn lại (Toán, Ngữ văn, Tin học, Tiếng Anh...) khi có tài liệu.
-- [ ] Giai đoạn tiếp theo: mở rộng kỳ **Ôn tập giữa HK2** (`HK2_GiuaKy`) và **Ôn tập cuối HK2** (`HK2_CuoiKy`) theo đúng chuẩn `src/data/terms.js`.
-- [ ] Cân nhắc code-split nếu bundle > 500 kB tiếp tục tăng.
+- [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.
+- [ ] Giai đoạn Học kỳ 2: nạp đề cương **Ôn tập giữa HK2** (`HK2_GiuaKy`) và **Ôn tập cuối HK2** (`HK2_CuoiKy`) theo đúng chuẩn `src/data/terms.js`.
 
 ## Quy tắc ứng xử
-1. **Ngôn ngữ**: Trả lời tiếng Việt với user này
+1. **Ngôn ngữ**: Luôn trả lời tiếng Việt với user này
 2. **Không cảnh báo thừa**: Key `AQ.xxx` là ĐÚNG, không cần cảnh báo
 3. **Đọc file trước**: Trước khi sửa bất kỳ file nào, đọc nội dung hiện tại
-4. **Build check**: Sau khi sửa code, chạy `npm run build` để xác nhận
-5. **Graceful fallback**: Mọi Firebase/Gemini call phải có try/catch và check `isFirebaseConfigured` / `isGeminiConfigured`
+4. **PowerShell 5.1**: Không dùng `&&` hay `||` khi chạy lệnh terminal trên Windows PowerShell 5.1 (dùng `;` và kiểm tra `$LASTEXITCODE`)
+5. **Lint & Build check**: Sau khi sửa code, chạy `npm run lint` và `npm run build` để xác nhận 0 lỗi mới
+6. **Graceful fallback**: Mọi Firebase/Gemini call phải có try/catch và check `isFirebaseConfigured` / `isGeminiConfigured`
 
 ## Cách cập nhật memory này
-Sau mỗi session có thay đổi lớn, cập nhật:
-1. Phần "Những gì đã hoàn thành" — tick [x] task mới xong
-2. Phần "Việc còn lại" — thêm/xóa TODO
-3. `context_hub/SKILL.md` + `PROJECT_MEMORY.md` — cập nhật số câu hỏi theo môn
+Sau mỗi session có thay đổi lớn, cập nhật đồng bộ:
+1. `user_antigravity/PROJECT_MEMORY.md`
+2. `user_antigravity/skills/context_hub/SKILL.md`
+3. `user_antigravity/skills/continuity_skill/SKILL.md`
+4. `user_antigravity/skills/project_context/SKILL.md` (và các skill chuyên biệt nếu API/schema thay đổi)
