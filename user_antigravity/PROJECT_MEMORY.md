@@ -32,9 +32,14 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Chuẩn hóa `nguVanQuestions.js` theo `terms.js`, nâng cấp `NguVanExam.jsx` lọc đề theo kỳ, và sửa logic chia dạng câu hỏi ở `App.jsx` để môn thuần tự luận (`mcqCount === 0`) mở thẳng câu tự luận không bị kẹt ở tab Trắc nghiệm (0) rỗng.
 - Nạp trọn bộ **Tiếng Anh 7 – Ôn tập cuối HK1** tại `src/data/subjects/tienganh7_cuoi_hk1.json` + loader `src/data/tiengAnhQuestions.js` (**113 câu / 8 phần**: `73` TN + `3` Đúng/Sai [12 ý] + `37` Tự luận, ID `ta7_ck1_p1_01..p8_17`, đối chiếu SGK Global Success) và tạo **6 hình SVG** trong `public/images/english7_ck1/` (4 biển báo câu 42–45 + 2 khung từ điển *lifestyle*, *community*).
 - Bổ sung helper nhẹ `src/lib/formatText.jsx` (`renderFormattedText`) hỗ trợ gạch chân `<u>` cho `__text__` (phát âm/cụm gạch chân) và `<strong>` cho `**text**` trên `Quiz.jsx`, `Exam.jsx`, `Review.jsx`, `QuestionRenderer.jsx`; nâng cấp `syncSubjectData('tieng_anh')` trong `questionBank.js` sang ghép song song `HK1_GiuaKy` (Firestore `tienganh7_gki`, chuẩn hóa chống trùng ID) + `HK1_CuoiKy` (local offline-first) — tuyệt đối không ghi đè mất dữ liệu local. Toàn app 10 môn đạt **962 câu local** (cộng thêm Giữa HK1 Tiếng Anh từ Firestore khi đồng bộ).
+**Cập nhật 2026-12-15**:
+- Mở rộng PWA thành **3 Tab chính** ngay dưới Header (`App.jsx` + `SubjectPicker.jsx` tái sử dụng 10 ô thẻ môn học cho cả 3 phân hệ): **📝 Luyện tập & Thi thử** (mặc định, giữ nguyên 100% 962 câu / 10 môn), **📖 Bài giảng**, và **🧠 Động não**. Toàn bộ thư viện nặng được tách chunk qua `React.lazy()` + `Suspense`.
+- Xây dựng phân hệ **📖 Bài giảng (`src/components/lessons/`)** dùng **TipTap v3 (`@tiptap/react`) + KaTeX**: mặc định mở ở **Reader Mode** sạch đẹp kèm nút **✏️ Chỉnh sửa** trên thanh đầu; hỗ trợ H1–H3, màu chữ, tô sáng, checklist, bảng biểu, 4 kiểu Callout Box (`💡 Ghi nhớ`, `⚠️ Lưu ý`, `📌 Ví dụ`, `🎯 Mẹo`), công thức Toán/KHTN (KaTeX live preview), chèn ảnh nén WebP 2 tầng (`imageProcessor.js`: Storage timeout 3.5s → fallback WebP DataURL < 850 KB) có căn cỡ 50%/75%/100% + chú thích, và nhúng video YouTube/Vimeo/MP4 trực tiếp.
+- Xây dựng phân hệ **🧠 Động não (`src/components/brainstorm/`)** với 3 công cụ tư duy theo từng môn: **🌿 Sơ đồ tư duy** (`@xyflow/react` + dựng cây nhanh từ dàn ý + thu gọn/mở rộng/đổi màu nhánh), **🎨 Bảng trắng & Sticky Notes** (`@excalidraw/excalidraw` giao diện `vi-VN`, thanh dán nhanh Sticky Notes, nén ảnh đính kèm & kiểm tra `< 850 KB`), và **📝 Ghi chú nhanh (Outline)** phân cấp cảm ứng iPad, hỗ trợ Auto-save + nút Lưu + chế độ Toàn màn hình.
+- Mở rộng `firebase.js` thêm realtime listener Offline-First (`onSnapshot` từ IndexedDB) và CRUD cho 2 collection mới `lessons` và `brainstorms`; nâng cấp `public/sw.js` (`sotay-v4`) cache ảnh bài giảng từ Firebase Storage để xem offline.
 
 ## Tech Stack
-- **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận)
+- **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
 - **AI**: Gemini 2.0 Flash (`VITE_GEMINI_API_KEY` — dạng `AQ.xxx`)
 - **DB**: Firebase Firestore — project `sotayontap-4c27e` — IndexedDB persistent cache, offline-first
 - **Deploy**: Vercel (auto-deploy từ GitHub push) → repo `dinh-np/lop7_tin_hoc`
@@ -56,7 +61,9 @@ src/
 │   ├── QuestionRenderer.jsx  ← multiple_choice / calculation / short_essay (+ hiện keyPoints)
 │   ├── TrueFalseQuestion.jsx ← dạng câu Đúng/Sai độc lập (2 cột responsive; hỗ trợ hiển thị `question.image`)
 │   ├── SplitView.jsx         ← bọc nội dung làm bài; nếu có `passage` → 2 cột (≥768px)
-│   └── PassagePanel.jsx/.css ← khung văn bản đọc hiểu (sticky, thu gọn/mở rộng trên mobile)
+│   ├── PassagePanel.jsx/.css ← khung văn bản đọc hiểu (sticky, thu gọn/mở rộng trên mobile)
+│   ├── lessons/              ← Phân hệ Bài giảng (lazy-loaded): LessonsHub, LessonViewerEditor, LessonToolbar, lessonExtensions, LessonNodeViews, Lessons.css
+│   └── brainstorm/           ← Phân hệ Động não (lazy-loaded): BrainstormHub, MindMapEditor, WhiteboardCanvas, QuickOutlineEditor, Brainstorm.css
 ├── data/
 │   ├── subjects.js           ← SUBJECTS array (10 môn + PET B1)
 │   ├── terms.js              ← Chuẩn 4 kỳ học: HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy
@@ -74,8 +81,9 @@ src/
 │   └── subjects/             ← file JSON/JS nguồn (gdcd7, gdcd7_cuoi_hk1, khtn7, khtn7_cuoi_hk1, ls_dl7_cuoi_hk1, gd_dia_phuong7_cuoi_hk1, nguvan7, nguvan7_cuoi_hk1, toan7, toan7_cuoi_hk1, tienganh7_cuoi_hk1, congnghe7, congnghe7_cuoi_hk1)
 ├── lib/
 │   ├── formatText.jsx        ← renderFormattedText(): render `__...__` -> `<u>` và `**...**` -> `<strong>`
+│   ├── imageProcessor.js     ← nén ảnh WebP Canvas + lưu 2 tầng (Storage timeout 3.5s / WebP DataURL) + guard < 850 KB
 │   ├── gemini.js             ← diagnoseWrongAnswer(), batchDiagnose()
-│   └── firebase.js           ← saveSubmission(), saveWrongAnswers(), fetchSubmissions()
+│   └── firebase.js           ← submissions, wrong_answers, lessons & brainstorms (Offline-First CRUD + onSnapshot)
 └── styles/
     └── theme.css             ← design system + responsive + touch optimization
 public/
@@ -172,6 +180,16 @@ wrong_answers/
   submission_id, question_id, question_text, question_topic,
   student_answer, correct_answer, explanation,
   error_reason_type (null), ai_diagnostic (null), submitted_at
+
+lessons/
+  subject, chapter, title, summary, content_json (TipTap JSON string),
+  content_text, is_pinned, size_bytes (< 850 KB),
+  created_at, updated_at, updated_at_ms
+
+brainstorms/
+  subject, type ('mindmap'|'canvas'|'outline'), topic, title,
+  data_serialized (JSON string), meta_label, is_pinned, size_bytes (< 850 KB),
+  created_at, updated_at, updated_at_ms
 ```
 
 ## .env.local (KHÔNG commit lên GitHub)

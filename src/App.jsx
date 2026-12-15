@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback, lazy, Suspense } from 'react';
 import SubjectPicker from './components/SubjectPicker';
 import Quiz from './components/Quiz';
 import Exam from './components/Exam';
@@ -15,18 +15,34 @@ import {
 import { gdcdTestMeta } from './data/gdcdQuestions';
 import { toanTestMeta } from './data/toanQuestions';
 import { nguVanTestMeta } from './data/nguVanQuestions';
+import { subscribeLessons, subscribeBrainstorms } from './lib/firebase';
 import { enablePersistentStorage } from './lib/storagePersist';
 import './styles/theme.css';
 
+const LessonsHub = lazy(() => import('./components/lessons/LessonsHub'));
+const BrainstormHub = lazy(() => import('./components/brainstorm/BrainstormHub'));
+
 function App() {
+  const [topTab, setTopTab] = useState('practice'); // practice | lessons | brainstorm
   const [selectedSubject, setSelectedSubject] = useState(null);
+  const [lessonSubject, setLessonSubject] = useState(null);
+  const [brainstormSubject, setBrainstormSubject] = useState(null);
+  const [lessonCounts, setLessonCounts] = useState({});
+  const [brainstormCounts, setBrainstormCounts] = useState({});
   const [selectedTerm, setSelectedTerm] = useState('all');
   const [mode, setMode] = useState('practice'); // practice | exam | review
   const [partChoice, setPartChoice] = useState('mcq'); // mcq | tf | essay
   const [installPrompt, setInstallPrompt] = useState(null);
   const [syncing, setSyncing] = useState(false);
   const [refreshKey, setRefreshKey] = useState(0);
-  const [toastMsg, setToastMsg] = useState('');
+  const [toast, setToast] = useState({ msg: '', type: 'info' });
+
+  const showToast = useCallback((msg, type = 'info') => {
+    setToast({ msg, type });
+    setTimeout(() => {
+      setToast((prev) => (prev.msg === msg ? { msg: '', type: 'info' } : prev));
+    }, 3500);
+  }, []);
 
   useEffect(() => {
     enablePersistentStorage();
@@ -35,7 +51,28 @@ function App() {
       setInstallPrompt(e);
     };
     window.addEventListener('beforeinstallprompt', handler);
-    return () => window.removeEventListener('beforeinstallprompt', handler);
+
+    // Lắng nghe tổng số Bài giảng & Ghi chú Động não theo môn (Offline-First từ IndexedDB)
+    const unsubLessons = subscribeLessons(null, (items) => {
+      const counts = {};
+      items.forEach((it) => {
+        if (it.subject) counts[it.subject] = (counts[it.subject] || 0) + 1;
+      });
+      setLessonCounts(counts);
+    });
+    const unsubBrainstorms = subscribeBrainstorms(null, (items) => {
+      const counts = {};
+      items.forEach((it) => {
+        if (it.subject) counts[it.subject] = (counts[it.subject] || 0) + 1;
+      });
+      setBrainstormCounts(counts);
+    });
+
+    return () => {
+      window.removeEventListener('beforeinstallprompt', handler);
+      unsubLessons();
+      unsubBrainstorms();
+    };
   }, []);
 
   // Tự động đồng bộ khi mở môn học
@@ -67,7 +104,13 @@ function App() {
   };
 
   const handleBack = () => {
-    setSelectedSubject(null);
+    if (topTab === 'lessons') {
+      setLessonSubject(null);
+    } else if (topTab === 'brainstorm') {
+      setBrainstormSubject(null);
+    } else {
+      setSelectedSubject(null);
+    }
   };
 
   const handleSyncData = async () => {
@@ -76,15 +119,20 @@ function App() {
     const success = await syncSubjectData(selectedSubject);
     setSyncing(false);
     if (success) {
-      setToastMsg('Đã cập nhật dữ liệu mới nhất thành công');
-      setTimeout(() => setToastMsg(''), 3000);
+      showToast('Đã cập nhật dữ liệu mới nhất thành công', 'success');
       setRefreshKey((k) => k + 1);
     } else {
-      setToastMsg('Môn này hiện đang dùng dữ liệu gốc, chưa có bản cập nhật mới.');
-      setTimeout(() => setToastMsg(''), 3000);
+      showToast('Môn này hiện đang dùng dữ liệu gốc, chưa có bản cập nhật mới.');
     }
   };
 
+  const currentTabSubject =
+    topTab === 'lessons'
+      ? lessonSubject
+      : topTab === 'brainstorm'
+      ? brainstormSubject
+      : selectedSubject;
+  const headerSubjectInfo = currentTabSubject ? getSubject(currentTabSubject) : null;
   const subjectInfo = selectedSubject ? getSubject(selectedSubject) : null;
   const subjectTerms = selectedSubject ? getTermsForSubject(selectedSubject) : [];
   const activeTerm =
@@ -130,13 +178,13 @@ function App() {
           <div className="header-logo">📚</div>
           <div>
             <div className="header-title">Ôn Tập Lớp 7</div>
-            {subjectInfo && (
-              <div className="header-subtitle">{subjectInfo.icon} {subjectInfo.name}</div>
+            {headerSubjectInfo && (
+              <div className="header-subtitle">{headerSubjectInfo.icon} {headerSubjectInfo.name}</div>
             )}
           </div>
         </div>
         <div className="header-actions">
-          {selectedSubject && (
+          {topTab === 'practice' && selectedSubject && (
             <button className="btn-outline" onClick={handleSyncData} disabled={syncing} style={{ padding: '6px 12px', fontSize: '0.85rem', marginRight: 8 }}>
               {syncing ? '⏳ Đang tải...' : '🔄 Đồng bộ đề mới'}
             </button>
@@ -149,9 +197,88 @@ function App() {
         </div>
       </header>
 
+      {/* ─── TOP-LEVEL 3 TABS ─── */}
+      <div className="top-tabs-wrap">
+        <nav className="top-tabs-bar" aria-label="Phân hệ chính">
+          <button
+            type="button"
+            id="top-tab-practice"
+            className={`top-tab-btn no-select ${topTab === 'practice' ? 'active' : ''}`}
+            onClick={() => setTopTab('practice')}
+          >
+            <span>📝</span>
+            <span>Luyện tập & Thi thử</span>
+          </button>
+          <button
+            type="button"
+            id="top-tab-lessons"
+            className={`top-tab-btn no-select ${topTab === 'lessons' ? 'active' : ''}`}
+            onClick={() => setTopTab('lessons')}
+          >
+            <span>📖</span>
+            <span>Bài giảng</span>
+          </button>
+          <button
+            type="button"
+            id="top-tab-brainstorm"
+            className={`top-tab-btn no-select ${topTab === 'brainstorm' ? 'active' : ''}`}
+            onClick={() => setTopTab('brainstorm')}
+          >
+            <span>🧠</span>
+            <span>Động não</span>
+          </button>
+        </nav>
+      </div>
+
       {/* ─── CONTENT ─── */}
-      <div className="container">
-        {!selectedSubject ? (
+      <div className={`container ${topTab !== 'practice' && currentTabSubject ? 'wide-workspace' : ''}`}>
+        {topTab === 'lessons' ? (
+          !lessonSubject ? (
+            <SubjectPicker
+              section="lessons"
+              countsBySubject={lessonCounts}
+              onSelect={(id) => setLessonSubject(id)}
+            />
+          ) : (
+            <Suspense
+              fallback={
+                <div className="card lazy-loading-card">
+                  <span className="spinner" /> Đang mở không gian Bài giảng...
+                </div>
+              }
+            >
+              <LessonsHub
+                key={`lessons-${lessonSubject}`}
+                subjectId={lessonSubject}
+                onBack={() => setLessonSubject(null)}
+                onToast={showToast}
+              />
+            </Suspense>
+          )
+        ) : topTab === 'brainstorm' ? (
+          !brainstormSubject ? (
+            <SubjectPicker
+              section="brainstorm"
+              countsBySubject={brainstormCounts}
+              onSelect={(id) => setBrainstormSubject(id)}
+            />
+          ) : (
+            <Suspense
+              fallback={
+                <div className="card lazy-loading-card">
+                  <span className="spinner" /> Đang mở không gian Động não...
+                </div>
+              }
+            >
+              <BrainstormHub
+                key={`brainstorm-${brainstormSubject}`}
+                subjectId={brainstormSubject}
+                onBack={() => setBrainstormSubject(null)}
+                onToast={showToast}
+              />
+            </Suspense>
+          )
+        ) : !selectedSubject ? (
           /* Home: Subject Picker */
           <SubjectPicker onSelect={handleSelectSubject} />
         ) : (
@@ -310,9 +437,9 @@ function App() {
       </div>
 
       {/* Toast Notification */}
-      {toastMsg && (
-        <div className="toast-notification">
-          {toastMsg}
+      {toast.msg && (
+        <div className={`toast-notification ${toast.type === 'error' ? 'error' : toast.type === 'success' ? 'success' : ''}`}>
+          {toast.msg}
         </div>
       )}
     </div>

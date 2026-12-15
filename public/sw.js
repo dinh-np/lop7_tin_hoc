@@ -1,8 +1,9 @@
 // Service Worker — CacheFirst + StaleWhileRevalidate strategy
 // Đảm bảo app load 100% khi offline
-const CACHE_VERSION = 'sotay-v3';
+const CACHE_VERSION = 'sotay-v4';
 const STATIC_CACHE  = `${CACHE_VERSION}-static`;
 const FONT_CACHE    = `${CACHE_VERSION}-fonts`;
+const MEDIA_CACHE   = `${CACHE_VERSION}-media`;
 
 // Assets tĩnh cần cache ngay khi install
 const PRECACHE_URLS = [
@@ -32,7 +33,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((k) => k !== STATIC_CACHE && k !== FONT_CACHE)
+          .filter((k) => k !== STATIC_CACHE && k !== FONT_CACHE && k !== MEDIA_CACHE)
           .map((k) => caches.delete(k))
       )
     ).then(() => self.clients.claim())
@@ -48,6 +49,11 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   // Bỏ qua extension chrome
   if (url.protocol === 'chrome-extension:') return;
+  // Cho phép cache ảnh bài giảng tải từ Firebase Storage để xem Offline
+  if (request.destination === 'image' && url.hostname.includes('firebasestorage.googleapis.com')) {
+    event.respondWith(cacheFirst(request, MEDIA_CACHE));
+    return;
+  }
   // Bỏ qua Firebase/Google API requests — để Firestore SDK tự xử lý offline
   if (url.hostname.includes('googleapis.com') ||
       url.hostname.includes('firebaseio.com') ||
