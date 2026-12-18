@@ -142,7 +142,7 @@ export default function BrainstormHub({ subjectId, onBack, onToast }) {
   return (
     <div>
       {/* Header môn học */}
-      <div className="lessons-topbar">
+      <div className="bs-topbar">
         <div className="subject-header" style={{ marginBottom: 0 }}>
           <button type="button" className="subject-back-btn" onClick={onBack}>
             ← Chọn môn khác
@@ -210,17 +210,17 @@ export default function BrainstormHub({ subjectId, onBack, onToast }) {
       {/* Bộ lọc & Tìm kiếm */}
       {notes.length > 0 && (
         <>
-          <div className="lessons-filter-bar">
+          <div className="bs-filter-bar">
             <input
               type="search"
-              className="lessons-search-input"
+              className="bs-search-input"
               placeholder={`🔍 Tìm sơ đồ, bảng trắng hoặc ghi chú môn ${subjectInfo?.name || ''}...`}
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />
           </div>
 
-          <div className="chapter-pills">
+          <div className="bs-filter-pills">
             {[
               { id: 'all', label: `Tất cả (${notes.length})` },
               { id: 'mindmap', label: '🌿 Sơ đồ tư duy' },
@@ -230,7 +230,7 @@ export default function BrainstormHub({ subjectId, onBack, onToast }) {
               <button
                 key={tab.id}
                 type="button"
-                className={`chapter-pill no-select ${typeFilter === tab.id ? 'active' : ''}`}
+                className={`bs-filter-pill no-select ${typeFilter === tab.id ? 'active' : ''}`}
                 onClick={() => setTypeFilter(tab.id)}
               >
                 {tab.label}
@@ -260,17 +260,27 @@ export default function BrainstormHub({ subjectId, onBack, onToast }) {
           Không có ghi chú nào khớp với bộ lọc hiện tại.
         </div>
       ) : (
-        <div className="lessons-grid">
+        <div className="bs-notes-grid">
           {filteredNotes.map((item) => {
             const tInfo = TYPE_INFO[item.type] || TYPE_INFO.outline;
+            const openItem = () =>
+              setActiveEditor({ type: item.type || 'outline', note: item });
             return (
               <div
                 key={item.id}
-                className={`lesson-card ${item.is_pinned ? 'pinned' : ''}`}
-                onClick={() => setActiveEditor({ type: item.type || 'outline', note: item })}
+                role="button"
+                tabIndex={0}
+                className={`bs-note-card ${item.is_pinned ? 'pinned' : ''}`}
+                onClick={openItem}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openItem();
+                  }
+                }}
               >
                 <div>
-                  <div className="lesson-card-meta">
+                  <div className="bs-note-meta">
                     <span
                       className="tag"
                       style={{ background: tInfo.badgeBg, color: tInfo.badgeColor }}
@@ -280,15 +290,15 @@ export default function BrainstormHub({ subjectId, onBack, onToast }) {
                     {item.topic && <span className="tag topic">{item.topic}</span>}
                     {item.is_pinned && <span className="tag type-calc">📌 Ghim</span>}
                   </div>
-                  <div className="lesson-card-title">{item.title}</div>
+                  <div className="bs-note-title">{item.title}</div>
                   {item.meta_label && (
-                    <div className="lesson-card-summary">{item.meta_label}</div>
+                    <div className="bs-note-summary">{item.meta_label}</div>
                   )}
                 </div>
 
-                <div className="lesson-card-footer">
+                <div className="bs-note-footer">
                   <span>🕒 {formatShortDate(item.updated_at_ms)}</span>
-                  <div className="lesson-card-actions" onClick={(e) => e.stopPropagation()}>
+                  <div className="bs-note-actions" onClick={(e) => e.stopPropagation()}>
                     <button
                       type="button"
                       className="icon-action-btn"
