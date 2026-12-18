@@ -106,6 +106,7 @@ function buildFlowFromTree(tree, handlers) {
       data: {
         ...node,
         isRoot: !node.parentId,
+        isSelected: handlers.selectedNodeId === node.id,
         hasChildren: kids.length > 0,
         hiddenCount,
         ...handlers,
@@ -192,7 +193,7 @@ function MindMapNodeComponent({ data }) {
 
   return (
     <div
-      className={`mm-node ${data.isRoot ? 'is-root' : ''}`}
+      className={`mm-node ${data.isRoot ? 'is-root' : ''} ${data.isSelected ? 'is-selected' : ''}`}
       style={
         data.isRoot
           ? undefined
@@ -298,6 +299,51 @@ function cloneTree(tree) {
   }));
 }
 
+/**
+ * Xuất cây sơ đồ tư duy thành văn bản dàn ý thụt đầu dòng (Unicode NFC).
+ */
+function serializeTreeToOutlineText(tree) {
+  const byParent = new Map();
+  tree.forEach((n) => {
+    const pid = n.parentId || '__ROOT__';
+    if (!byParent.has(pid)) byParent.set(pid, []);
+    byParent.get(pid).push(n);
+  });
+
+  const roots = byParent.get('__ROOT__') || (tree[0] ? [tree[0]] : []);
+  const lines = [];
+
+  function walk(node, depth) {
+    const label = String(node.label || '').normalize('NFC').trim();
+    if (depth === 0) {
+      lines.push(label);
+    } else {
+      const indent = '  '.repeat(depth - 1);
+      lines.push(`${indent}- ${label}`);
+    }
+    const kids = byParent.get(node.id) || [];
+    kids.forEach((k) => walk(k, depth + 1));
+  }
+
+  roots.forEach((r) => walk(r, 0));
+  return lines.join('\n').normalize('NFC');
+}
+
+function collectSubtreeIds(tree, rootId) {
+  const ids = new Set([rootId]);
+  let added = true;
+  while (added) {
+    added = false;
+    tree.forEach((n) => {
+      if (n.parentId && ids.has(n.parentId) && !ids.has(n.id)) {
+        ids.add(n.id);
+        added = true;
+      }
+    });
+  }
+  return ids;
+}
+
 function MindMapInner({
   subjectId,
   initialNote,
@@ -307,15 +353,26 @@ function MindMapInner({
 }) {
   const { fitView } = useReactFlow();
   const [noteId, setNoteId] = useState(initialNote?.id || null);
+  const [initialSnapshot] = useState(() => ({
+    tree: parseInitialTree(initialNote?.data_serialized, initialNote?.title),
+    title: initialNote?.title || 'Sơ đồ tư duy mới',
+    topic: initialNote?.topic || '',
+  }));
+  const [lastSavedSnapshot, setLastSavedSnapshot] = useState(() => ({
+    tree: cloneTree(initialSnapshot.tree),
+    title: initialSnapshot.title,
+    topic: initialSnapshot.topic,
+  }));
   const [history, setHistory] = useState(() => ({
     past: [],
     present: {
-      tree: parseInitialTree(initialNote?.data_serialized, initialNote?.title),
-      title: initialNote?.title || 'Sơ đồ tư duy mới',
-      topic: initialNote?.topic || '',
+      tree: cloneTree(initialSnapshot.tree),
+      title: initialSnapshot.title,
+      topic: initialSnapshot.topic,
     },
     future: [],
   }));
+  const [selectedNodeId, setSelectedNodeId] = useState(null);
   const [isPinned, setIsPinned] = useState(Boolean(initialNote?.is_pinned));
   const [fullscreen, setFullscreen] = useState(false);
   const [saveState, setSaveState] = useState(initialNote?.id ? 'saved' : 'unsaved');
@@ -327,6 +384,11 @@ function MindMapInner({
   const { tree, title, topic } = history.present;
   const canUndo = history.past.length > 0;
   const canRedo = history.future.length > 0;
+  const selectedNode = useMemo(
+    () => (selectedNodeId ? tree.find((n) => n.id === selectedNodeId) || null : null),
+    [selectedNodeId, tree]
+  );
+  const canColorSelected = Boolean(selectedNode && selectedNode.parentId !== null);
 
   const firstMountRef = useRef(true);
   const lastCoalesceRef = useRef({ key: null, ts: 0 });
@@ -518,15 +580,124 @@ function MindMapInner({
     [commitPresent]
   );
 
+  const handleSetBranchColor = useCallback(
+    (targetId, colorIdx) => {
+      commitPresent((cur) => {
+        const affected = collectSubtreeIds(cur.tree, targetId);
+        return {
+          ...cur,
+          tree: cur.tree.map((n) => (affected.has(n.id) ? { ...n, colorIdx } : n)),
+        };
+      });
+    },
+    [commitPresent]
+  );
+
+  const handleExpandAll = () => {
+    commitPresent((cur) => ({
+      ...cur,
+      tree: cur.tree.map((n) => ({ ...n, collapsed: false, customPos: undefined })),
+    }));
+    setTimeout(() => fitView({ padding: 0.18, duration: 250 }), 60);
+  };
+
+  const handleCollapseBranches = () => {
+    commitPresent((cur) => {
+      const parentSet = new Set(cur.tree.map((n) => n.parentId).filter(Boolean));
+      const byId = new Map(cur.tree.map((n) => [n.id, n]));
+      const getDepth = (node) => {
+        let d = 0;
+        let curNode = node;
+        while (curNode?.parentId && d < 20) {
+          d += 1;
+          curNode = byId.get(curNode.parentId);
+        }
+        return d;
+      };
+      return {
+        ...cur,
+        tree: cur.tree.map((n) => {
+          const depth = getDepth(n);
+          const hasKids = parentSet.has(n.id);
+          return {
+            ...n,
+            collapsed: depth >= 2 && hasKids,
+            customPos: undefined,
+          };
+        }),
+      };
+    });
+    setTimeout(() => fitView({ padding: 0.22, duration: 250 }), 60);
+  };
+
+  const handleRevertToSaved = () => {
+    if (saveState === 'unsaved') {
+      const ok = window.confirm(
+        'Bỏ các thay đổi chưa lưu và khôi phục về bản đã lưu gần nhất?'
+      );
+      if (!ok) return;
+    }
+    lastCoalesceRef.current = { key: null, ts: 0 };
+    setHistory((prev) => {
+      const currentSnap = {
+        tree: cloneTree(prev.present.tree),
+        title: prev.present.title,
+        topic: prev.present.topic,
+      };
+      const restored = {
+        tree: cloneTree(lastSavedSnapshot.tree),
+        title: lastSavedSnapshot.title,
+        topic: lastSavedSnapshot.topic,
+      };
+      return {
+        past: [...prev.past, currentSnap].slice(-MAX_HISTORY),
+        present: restored,
+        future: [],
+      };
+    });
+    setSaveState('saved');
+    setTimeout(() => fitView({ padding: 0.22, duration: 250 }), 60);
+    if (onToast) onToast('↺ Đã khôi phục về bản lưu gần nhất.', 'info');
+  };
+
+  const handleCopyOutline = async () => {
+    const text = serializeTreeToOutlineText(tree);
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      if (onToast) onToast('📋 Đã sao chép dàn ý sơ đồ tư duy (Unicode)!', 'success');
+    } catch {
+      if (onToast) onToast('Không thể sao chép tự động. Vui lòng thử lại.', 'error');
+    }
+  };
+
   const handlers = useMemo(
     () => ({
+      selectedNodeId,
       onRename: handleRename,
       onAddChild: handleAddChild,
       onCycleColor: handleCycleColor,
       onToggleCollapse: handleToggleCollapse,
       onDeleteBranch: handleDeleteBranch,
     }),
-    [handleRename, handleAddChild, handleCycleColor, handleToggleCollapse, handleDeleteBranch]
+    [
+      selectedNodeId,
+      handleRename,
+      handleAddChild,
+      handleCycleColor,
+      handleToggleCollapse,
+      handleDeleteBranch,
+    ]
   );
 
   const { nodes, edges } = useMemo(
@@ -584,6 +755,11 @@ function MindMapInner({
           is_pinned: isPinned,
         });
         setNoteId(saved.id);
+        setLastSavedSnapshot({
+          tree: cloneTree(tree),
+          title: title.trim(),
+          topic: topic.trim(),
+        });
         setSaveState('saved');
         if (!silent && onToast) {
           onToast(`Đã lưu sơ đồ tư duy (${formatBytes(saved.sizeBytes)})!`, 'success');
@@ -753,12 +929,63 @@ function MindMapInner({
         <button
           type="button"
           className="tb-btn"
+          onClick={handleExpandAll}
+          title="Mở rộng toàn bộ các nhánh con"
+        >
+          📂 Mở hết
+        </button>
+        <button
+          type="button"
+          className="tb-btn"
+          onClick={handleCollapseBranches}
+          title="Thu gọn các nhánh chi tiết (giữ mở gốc, cấp 1 và cấp 2)"
+        >
+          📁 Thu gọn
+        </button>
+        <button
+          type="button"
+          className="tb-btn"
+          onClick={handleCopyOutline}
+          title="Sao chép sơ đồ thành dàn ý văn bản thụt đầu dòng"
+        >
+          📋 Sao chép dàn ý
+        </button>
+        <button
+          type="button"
+          className="tb-btn"
+          onClick={handleRevertToSaved}
+          disabled={saveState === 'saved'}
+          title="Bỏ thay đổi chưa lưu và tải lại bản đã lưu gần nhất"
+        >
+          ↺ Tải lại bản lưu
+        </button>
+        <button
+          type="button"
+          className="tb-btn"
           onClick={() => setOutlineModal(true)}
         >
           ⚡ Nhập nhanh từ dàn ý
         </button>
-        <span style={{ fontSize: '0.78rem', color: 'var(--text-3)', marginLeft: 'auto' }}>
-          💡 Mẹo: Chạm đúp hoặc bấm ✏️ trên nhánh để sửa chữ · Kéo để di chuyển
+
+        {canColorSelected && (
+          <div className="mm-color-picker-strip" title="Đổi màu nhanh cho nhánh đang chọn và các nhánh con">
+            <span className="mm-color-picker-label">🎨 Màu nhánh:</span>
+            {BRANCH_COLORS.map((c, idx) => (
+              <button
+                key={c.name}
+                type="button"
+                className={`mm-color-swatch ${selectedNode.colorIdx === idx ? 'active' : ''}`}
+                style={{ backgroundColor: c.border }}
+                onClick={() => handleSetBranchColor(selectedNode.id, idx)}
+                title={`Đổi sang màu ${c.name}`}
+                aria-label={`Màu ${c.name}`}
+              />
+            ))}
+          </div>
+        )}
+
+        <span className="mm-subbar-tip">
+          💡 Chạm nhánh để đổi màu · Chạm đúp hoặc bấm ✏️ để sửa chữ
         </span>
       </div>
 
@@ -767,6 +994,8 @@ function MindMapInner({
           nodes={nodes}
           edges={edges}
           nodeTypes={NODE_TYPES}
+          onNodeClick={(_, node) => setSelectedNodeId(node.id)}
+          onPaneClick={() => setSelectedNodeId(null)}
           onNodeDragStop={handleNodeDragStop}
           fitView
           fitViewOptions={{ padding: 0.22 }}

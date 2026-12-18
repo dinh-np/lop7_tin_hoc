@@ -259,6 +259,54 @@
   pointer-events: none;
 }
 
+.mm-color-picker-strip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  min-height: 38px;
+}
+
+.mm-color-picker-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.mm-color-swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1.5px rgba(15, 23, 42, 0.22);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.mm-color-swatch:hover {
+  transform: scale(1.15);
+}
+.mm-color-swatch.active {
+  box-shadow: 0 0 0 2.5px #0f172a;
+  transform: scale(1.15);
+}
+
+.mm-subbar-tip {
+  font-size: 0.78rem;
+  color: var(--text-3);
+  margin-left: auto;
+}
+@media (max-width: 900px) {
+  .mm-subbar-tip {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
 .bs-workspace .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -416,6 +464,10 @@
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
   font-family: 'Be Vietnam Pro', sans-serif;
   position: relative;
+}
+
+.mm-node.is-selected {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.35), 0 8px 18px rgba(15, 23, 42, 0.14);
 }
 
 .mm-node.is-root {
