@@ -46,10 +46,39 @@ function parseInitialTree(rawSerialized, fallbackTitle) {
   return DEFAULT_TREE;
 }
 
+const NODE_GAP_Y = 24;
+const RANK_GAP_X = 68;
+const MAX_NODE_WIDTH = 280;
+
 /**
- * Tính toán tọa độ cây phân cấp từ trái sang phải, bỏ qua các nhánh con đang bị thu gọn.
+ * Ước lượng chiều rộng & chiều cao thực tế của 1 node dựa trên độ dài chữ,
+ * số dòng và cụm nút hành động (dùng làm fallback trước khi React Flow đo DOM).
  */
-function buildFlowFromTree(tree, handlers) {
+function estimateNodeSize(node) {
+  const label = String(node.label || '').trim();
+  const isRoot = !node.parentId;
+  const minWidth = isRoot ? 200 : 170;
+  // ~8.5px mỗi ký tự đậm 0.94rem + 28px padding ngang
+  const rawWidth = Math.max(minWidth, Math.min(MAX_NODE_WIDTH, label.length * 8.6 + 38));
+  const innerWidth = Math.max(120, rawWidth - 32);
+  const charsPerLine = Math.max(14, Math.floor(innerWidth / 8.8));
+
+  const lines = label
+    ? label
+        .split('\n')
+        .reduce((sum, seg) => sum + Math.max(1, Math.ceil(seg.length / charsPerLine)), 0)
+    : 1;
+
+  // padding (20) + border (5) + action bar (46) + buffer (12) = 83px
+  const height = Math.max(96, 83 + lines * 22);
+  return { width: Math.round(rawWidth), height: Math.round(height) };
+}
+
+/**
+ * Tính toán tọa độ cây phân cấp từ trái sang phải theo chiều cao đệ quy thực tế
+ * của từng nhánh (subtreeHeight + NODE_GAP_Y), chống chồng lấn tuyệt đối.
+ */
+function buildFlowFromTree(tree, handlers, measuredDims = {}, dragPositions = {}) {
   const byParent = new Map();
   tree.forEach((n) => {
     const pid = n.parentId || '__ROOT__';
@@ -57,13 +86,30 @@ function buildFlowFromTree(tree, handlers) {
     byParent.get(pid).push(n);
   });
 
-  const roots = byParent.get('__ROOT__') || [tree[0]];
+  const roots = byParent.get('__ROOT__') || (tree[0] ? [tree[0]] : []);
   const visibleNodes = [];
   const visibleEdges = [];
 
-  const X_GAP = 270;
-  const Y_GAP = 108;
-  let leafCursor = 0;
+  const sizeCache = new Map();
+  const depthMaxWidth = new Map();
+  const subtreeHeightMap = new Map();
+
+  function getNodeSize(node) {
+    if (sizeCache.has(node.id)) return sizeCache.get(node.id);
+    const est = estimateNodeSize(node);
+    const measured = measuredDims[node.id];
+    const width =
+      measured?.width && measured.width >= 120
+        ? Math.min(MAX_NODE_WIDTH + 16, Math.ceil(measured.width))
+        : est.width;
+    const height =
+      measured?.height && measured.height >= 72
+        ? Math.ceil(measured.height)
+        : est.height;
+    const res = { width, height };
+    sizeCache.set(node.id, res);
+    return res;
+  }
 
   function countDescendants(nodeId) {
     const kids = byParent.get(nodeId) || [];
@@ -74,20 +120,66 @@ function buildFlowFromTree(tree, handlers) {
     return total;
   }
 
-  function layoutSubtree(node, depth) {
+  // Pass 1: đo chiều cao đệ quy từng nhánh và chiều rộng tối đa của mỗi cột (depth)
+  function measureSubtree(node, depth) {
+    const { width, height } = getNodeSize(node);
+    depthMaxWidth.set(depth, Math.max(depthMaxWidth.get(depth) || 0, width));
+
+    const kids = byParent.get(node.id) || [];
+    if (node.collapsed || kids.length === 0) {
+      subtreeHeightMap.set(node.id, height);
+      return height;
+    }
+
+    let childrenTotalH = 0;
+    kids.forEach((child, idx) => {
+      childrenTotalH += measureSubtree(child, depth + 1);
+      if (idx > 0) childrenTotalH += NODE_GAP_Y;
+    });
+
+    const totalH = Math.max(height, childrenTotalH);
+    subtreeHeightMap.set(node.id, totalH);
+    return totalH;
+  }
+
+  roots.forEach((r) => measureSubtree(r, 0));
+
+  // Tính tọa độ X cho từng cấp depth dựa theo chiều rộng thực tế cột trước + RANK_GAP_X
+  const colX = new Map();
+  const maxDepth = depthMaxWidth.size > 0 ? Math.max(...depthMaxWidth.keys()) : 0;
+  let runningX = 0;
+  for (let d = 0; d <= maxDepth; d += 1) {
+    colX.set(d, runningX);
+    runningX += (depthMaxWidth.get(d) || 220) + RANK_GAP_X;
+  }
+
+  // Pass 2: gán tọa độ (x, y) chính xác, căn giữa nút cha theo tâm nhóm con
+  function assignPositions(node, depth, topY) {
     const kids = byParent.get(node.id) || [];
     const hiddenCount = node.collapsed ? countDescendants(node.id) : 0;
-    let yPos;
+    const { height: ownH } = getNodeSize(node);
+    const subH = subtreeHeightMap.get(node.id) || ownH;
 
+    let nodeY;
     if (node.collapsed || kids.length === 0) {
-      yPos = leafCursor * Y_GAP;
-      leafCursor += 1;
+      nodeY = topY + (subH - ownH) / 2;
     } else {
-      const childYs = kids.map((child) => layoutSubtree(child, depth + 1));
-      yPos = (childYs[0] + childYs[childYs.length - 1]) / 2;
+      let childrenTotalH = 0;
+      kids.forEach((child, idx) => {
+        childrenTotalH += subtreeHeightMap.get(child.id) || getNodeSize(child).height;
+        if (idx > 0) childrenTotalH += NODE_GAP_Y;
+      });
+
+      let cursorY = topY + (subH - childrenTotalH) / 2;
+      const childCenters = [];
 
       kids.forEach((child) => {
-        const cPalette = BRANCH_COLORS[child.colorIdx % BRANCH_COLORS.length];
+        const childSubH = subtreeHeightMap.get(child.id) || getNodeSize(child).height;
+        const childCenterY = assignPositions(child, depth + 1, cursorY);
+        childCenters.push(childCenterY);
+        cursorY += childSubH + NODE_GAP_Y;
+
+        const cPalette = BRANCH_COLORS[(child.colorIdx || 0) % BRANCH_COLORS.length];
         visibleEdges.push({
           id: `e_${node.id}_${child.id}`,
           source: node.id,
@@ -96,9 +188,13 @@ function buildFlowFromTree(tree, handlers) {
           style: { stroke: cPalette.border, strokeWidth: 2.4 },
         });
       });
+
+      const midCenter = (childCenters[0] + childCenters[childCenters.length - 1]) / 2;
+      nodeY = Math.max(topY, midCenter - ownH / 2);
     }
 
-    const position = node.customPos || { x: depth * X_GAP, y: yPos };
+    const position =
+      dragPositions[node.id] || node.customPos || { x: colX.get(depth) || 0, y: Math.round(nodeY) };
     visibleNodes.push({
       id: node.id,
       type: 'mindNode',
@@ -113,10 +209,15 @@ function buildFlowFromTree(tree, handlers) {
       },
     });
 
-    return yPos;
+    return position.y + ownH / 2;
   }
 
-  roots.forEach((r) => layoutSubtree(r, 0));
+  let rootCursorY = 0;
+  roots.forEach((r) => {
+    assignPositions(r, 0, rootCursorY);
+    rootCursorY += (subtreeHeightMap.get(r.id) || getNodeSize(r).height) + NODE_GAP_Y * 2;
+  });
+
   return { nodes: visibleNodes, edges: visibleEdges };
 }
 
@@ -373,6 +474,8 @@ function MindMapInner({
     future: [],
   }));
   const [selectedNodeId, setSelectedNodeId] = useState(null);
+  const [measuredDims, setMeasuredDims] = useState({});
+  const [dragPositions, setDragPositions] = useState({});
   const [isPinned, setIsPinned] = useState(Boolean(initialNote?.is_pinned));
   const [fullscreen, setFullscreen] = useState(false);
   const [saveState, setSaveState] = useState(initialNote?.id ? 'saved' : 'unsaved');
@@ -496,7 +599,9 @@ function MindMapInner({
     (id, newLabel) => {
       commitPresent((cur) => ({
         ...cur,
-        tree: cur.tree.map((n) => (n.id === id ? { ...n, label: newLabel } : n)),
+        tree: cur.tree.map((n) =>
+          n.id === id ? { ...n, label: newLabel, customPos: undefined } : { ...n, customPos: undefined }
+        ),
       }));
     },
     [commitPresent]
@@ -700,9 +805,56 @@ function MindMapInner({
     ]
   );
 
+  const handleNodesChange = useCallback((changes) => {
+    const dimChanges = [];
+    const posChanges = [];
+
+    changes.forEach((c) => {
+      if (c.type === 'dimensions' && c.dimensions?.height > 0 && c.dimensions?.width > 0) {
+        dimChanges.push(c);
+      } else if (c.type === 'position') {
+        posChanges.push(c);
+      }
+    });
+
+    if (dimChanges.length > 0) {
+      setMeasuredDims((prev) => {
+        let changed = false;
+        const next = { ...prev };
+        dimChanges.forEach((c) => {
+          const w = Math.ceil(c.dimensions.width);
+          const h = Math.ceil(c.dimensions.height);
+          const old = prev[c.id];
+          if (!old || Math.abs(old.width - w) > 2 || Math.abs(old.height - h) > 2) {
+            next[c.id] = { width: w, height: h };
+            changed = true;
+          }
+        });
+        return changed ? next : prev;
+      });
+    }
+
+    if (posChanges.length > 0) {
+      setDragPositions((prev) => {
+        let changed = false;
+        const next = { ...prev };
+        posChanges.forEach((c) => {
+          if (c.dragging && c.position) {
+            next[c.id] = c.position;
+            changed = true;
+          } else if (!c.dragging && next[c.id]) {
+            delete next[c.id];
+            changed = true;
+          }
+        });
+        return changed ? next : prev;
+      });
+    }
+  }, []);
+
   const { nodes, edges } = useMemo(
-    () => buildFlowFromTree(tree, handlers),
-    [tree, handlers]
+    () => buildFlowFromTree(tree, handlers, measuredDims, dragPositions),
+    [tree, handlers, measuredDims, dragPositions]
   );
 
   const handleNodeDragStop = useCallback(
@@ -994,6 +1146,7 @@ function MindMapInner({
           nodes={nodes}
           edges={edges}
           nodeTypes={NODE_TYPES}
+          onNodesChange={handleNodesChange}
           onNodeClick={(_, node) => setSelectedNodeId(node.id)}
           onPaneClick={() => setSelectedNodeId(null)}
           onNodeDragStop={handleNodeDragStop}
