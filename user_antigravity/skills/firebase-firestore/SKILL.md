@@ -65,18 +65,23 @@ submitted_at       Timestamp
 
 ### 3. `lessons` — Phân hệ 📖 Bài giảng
 ```
-subject            string   — khớp id trong subjects.js
-chapter            string   — tên chương / chuyên đề
+subject            string   — khớp id trong subjects.js (VD: 'ngu_van')
+chapter            string   — tên chương / chuyên đề (VD: 'Ngữ văn 7 – Ôn tập HK1')
 title              string   — tiêu đề bài giảng
 summary            string   — tóm tắt ngắn hiển thị ở thẻ danh sách
 content_json       string   — JSON.stringify(tiptapDoc) (tránh lỗi nested arrays Firestore)
-content_text       string   — văn bản thuần phục vụ tìm kiếm nhanh
+content_text       string   — văn bản thuần phục vụ tìm kiếm nhanh (≤ 8.000 ký tự)
 is_pinned          boolean
 size_bytes         number   — kiểm tra an toàn < 850 KB trước khi ghi
 created_at         Timestamp
 updated_at         Timestamp
+created_at_ms      number   — mốc tạo (giữ nguyên khi upsert lại)
 updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đang offline
 ```
+- **Bài giảng đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`) cho `ngu_van`**:
+  - `nguvan7_hk1_pho_tu` — *Phó từ* (`is_pinned: true`)
+  - `nguvan7_hk1_dau_cau` — *Dấu câu* (`is_pinned: false`)
+  - `nguvan7_hk1_bien_phap_tu_tu` — *Biện pháp tu từ* (`is_pinned: false`)
 
 ### 4. `brainstorms` — Phân hệ 🧠 Động não
 ```

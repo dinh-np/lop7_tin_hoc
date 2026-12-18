@@ -10,7 +10,7 @@ description: >-
 
 ## Dự án là gì?
 PWA tự học & ôn thi **đa môn cho học sinh lớp 7** (con của user) gồm **3 phân hệ chính**:
-1. **📝 Luyện tập & Thi thử** (10 môn / **962 câu local** + đề Giữa HK1 Tiếng Anh đồng bộ từ Firestore).
+1. **📝 Luyện tập & Thi thử** (10 môn / **1.022 câu local** + đề Giữa HK1 Tiếng Anh đồng bộ từ Firestore).
 2. **📖 Bài giảng** (Trình đọc & soạn bài giảng tương tác đa phương tiện với TipTap v3 + KaTeX).
 3. **🧠 Động não** (Sơ đồ tư duy React Flow, Bảng trắng & Sticky Notes Excalidraw, Ghi chú nhanh Outline).
 
@@ -43,7 +43,7 @@ User là **phụ huynh** — cùng con soạn bài/ghi chú trên Laptop & iPad,
 | `src/data/subjects/tienganh7_cuoi_hk1.json` | Tiếng Anh 7: **113 câu** Cuối HK1 (73 TN + 3 Đ/S + 37 TL, 6 SVG `public/images/english7_ck1/`) + merge Giữa HK1 từ Firestore |
 | `src/data/subjects/khtn7.json`, `khtn7_cuoi_hk1.json` | KHTN 7: 64 câu Giữa HK1 + 61 câu Cuối HK1 (40 TN + 6 Đ/S + 15 TL, 4 SVG `public/images/khtn7/`) = **125 câu** |
 | `src/data/subjects/congnghe7.json`, `congnghe7_cuoi_hk1.json` | Công nghệ 7: 46 câu Giữa HK1 + 60 câu Cuối HK1 (50 TN + 5 Đ/S + 5 TL) = **106 câu** |
-| `src/data/subjects/gdcd7.json`, `gdcd7_cuoi_hk1.json` | GDCD 7: 46 câu Giữa HK1 + 30 câu Cuối HK1 (2 đề) = **76 câu** |
+| `src/data/subjects/gdcd7.json`, `gdcd7_cuoi_hk1.json` | GDCD 7: 46 câu Giữa HK1 + 90 câu Cuối HK1 (6 đề: Đề 01 → Đề 06) = **136 câu** |
 | `src/data/subjects/ls_dl7_cuoi_hk1.json` | Lịch sử & Địa lí 7: **49 câu** Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | `src/data/subjects/gd_dia_phuong7_cuoi_hk1.json` | GD địa phương 7: **26 câu** Cuối HK1 (2 chuyên đề TP.HCM) |
 | `src/components/lessons/*` | Phân hệ **📖 Bài giảng** (`LessonsHub`, `LessonViewerEditor`, `LessonToolbar`, `lessonExtensions`, `LessonNodeViews`) |
@@ -61,16 +61,16 @@ User là **phụ huynh** — cùng con soạn bài/ghi chú trên Laptop & iPad,
 Chứa `VITE_GEMINI_API_KEY` (dạng `AQ.xxx`) và 6 biến `VITE_FIREBASE_*`. Không ghi giá trị thật vào tài liệu; không commit file này.
 > Key `AQ.xxx` là format MỚI của Google AI Studio — hợp lệ.
 
-## Môn học & trạng thái câu hỏi (Tổng local: 962 câu / 10 môn)
+## Môn học & trạng thái câu hỏi (Tổng local: 1.022 câu / 10 môn)
 | id | Môn | Câu hỏi |
 |----|-----|---------|
 | `tin_hoc` | Tin học 💻 | ✅ 70 câu |
 | `toan` | Toán 📐 | ✅ 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
 | `khoa_hoc_tu_nhien` | KHTN 🔬 | ✅ 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
-| `ngu_van` | Ngữ văn 📖 | ✅ 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề: 68 Đọc hiểu + 10 Viết) |
+| `ngu_van` | Ngữ văn 7 📖 | ✅ 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + **3 bài giảng** Firestore (`Phó từ`, `Dấu câu`, `Biện pháp tu từ`) |
 | `tieng_anh` | Tiếng Anh 🇬🇧 | ✅ 113 câu Cuối HK1 local (73 TN + 3 Đ/S + 37 TL) + ghép song song Giữa HK1 từ Firestore (`tienganh7_gki`) |
 | `cong_nghe` | Công nghệ ⚙️ | ✅ 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
-| `gdcd` | GDCD 🏛️ | ✅ 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
+| `gdcd` | GDCD 🏛️ | ✅ 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
 | `lich_su_dia_li` | Lịch sử & Địa lí 🗺️ | ✅ 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | `gd_dia_phuong` | GD địa phương 🏠 | ✅ 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |
 | `pet_b1` | PET B1 English 🎓 | ✅ 20 câu mẫu |

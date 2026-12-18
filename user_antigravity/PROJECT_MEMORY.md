@@ -37,6 +37,13 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Xây dựng phân hệ **📖 Bài giảng (`src/components/lessons/`)** dùng **TipTap v3 (`@tiptap/react`) + KaTeX**: mặc định mở ở **Reader Mode** sạch đẹp kèm nút **✏️ Chỉnh sửa** trên thanh đầu; hỗ trợ H1–H3, màu chữ, tô sáng, checklist, bảng biểu, 4 kiểu Callout Box (`💡 Ghi nhớ`, `⚠️ Lưu ý`, `📌 Ví dụ`, `🎯 Mẹo`), công thức Toán/KHTN (KaTeX live preview), chèn ảnh nén WebP 2 tầng (`imageProcessor.js`: Storage timeout 3.5s → fallback WebP DataURL < 850 KB) có căn cỡ 50%/75%/100% + chú thích, và nhúng video YouTube/Vimeo/MP4 trực tiếp.
 - Xây dựng phân hệ **🧠 Động não (`src/components/brainstorm/`)** với 3 công cụ tư duy theo từng môn: **🌿 Sơ đồ tư duy** (`@xyflow/react` + dựng cây nhanh từ dàn ý + thu gọn/mở rộng/đổi màu nhánh), **🎨 Bảng trắng & Sticky Notes** (`@excalidraw/excalidraw` giao diện `vi-VN`, thanh dán nhanh Sticky Notes, nén ảnh đính kèm & kiểm tra `< 850 KB`), và **📝 Ghi chú nhanh (Outline)** phân cấp cảm ứng iPad, hỗ trợ Auto-save + nút Lưu + chế độ Toàn màn hình.
 - Mở rộng `firebase.js` thêm realtime listener Offline-First (`onSnapshot` từ IndexedDB) và CRUD cho 2 collection mới `lessons` và `brainstorms`; nâng cấp `public/sw.js` (`sotay-v4`) cache ảnh bài giảng từ Firebase Storage để xem offline.
+**Cập nhật 2026-12-18**:
+- Nạp thêm **Đề 03, Đề 04, Đề 05, Đề 06** môn **GDCD 7 – Ôn tập cuối HK1** vào `src/data/subjects/gdcd7_cuoi_hk1.json` (commit `c78103c`, +60 câu = 48 TN + 12 TL, mỗi đề 45 phút) → môn GDCD đạt **136 câu** (`46` Giữa HK1 + `90` Cuối HK1 / **6 đề**), tổng toàn ứng dụng đạt **1.022 câu local** (+ Giữa HK1 Tiếng Anh ghép song song từ Firestore).
+- Đồng bộ nhãn hiển thị môn Ngữ văn trong `src/data/subjects.js` thành **"Ngữ văn 7"** (giữ nguyên khóa nội bộ `id: 'ngu_van'`, commit `1342aee`) để phân biệt rõ với lớp 8, 9 sau này.
+- Nạp **3 bài giảng Ngữ văn 7** (chỉ nội dung bài giảng Phần A, chuẩn hóa Unicode NFC sang TipTap JSON) trực tiếp lên Firestore `lessons` bằng upsert idempotent (`setDoc(..., { merge: true })`), đồng bộ `chapter: "Ngữ văn 7 – Ôn tập HK1"`:
+  + `lessons/nguvan7_hk1_pho_tu` (*Phó từ*, `is_pinned: true`)
+  + `lessons/nguvan7_hk1_dau_cau` (*Dấu câu*, `is_pinned: false`)
+  + `lessons/nguvan7_hk1_bien_phap_tu_tu` (*Biện pháp tu từ*, `is_pinned: false`)
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
@@ -72,7 +79,7 @@ src/
 │   ├── petB1Questions.js     ← 20 câu mẫu
 │   ├── khoaHocTuNhienQuestions.js ← từ subjects/khtn7.json (64 Giữa HK1) + khtn7_cuoi_hk1.json (61 Cuối HK1) = 125 câu
 │   ├── lichSuDiaLiQuestions.js    ← từ subjects/ls_dl7_cuoi_hk1.json (49 câu Cuối HK1: 44 TN + 1 Đ/S + 4 TL)
-│   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (30 Cuối HK1 / 2 đề) = 76 câu
+│   ├── gdcdQuestions.js           ← từ subjects/gdcd7.json (46 Giữa HK1) + gdcd7_cuoi_hk1.json (90 Cuối HK1 / 6 đề) = 136 câu
 │   ├── nguVanQuestions.js         ← từ subjects/nguvan7.json (53 Giữa HK1 / 6 đề) + nguvan7_cuoi_hk1.json (78 Cuối HK1 / 10 đề) = 131 câu
 │   ├── toanQuestions.js           ← từ subjects/toan7.js (102 Giữa HK1 / 6 đề) + toan7_cuoi_hk1.json (144 Cuối HK1 / 8 đề) = 246 câu
 │   ├── tiengAnhQuestions.js       ← từ subjects/tienganh7_cuoi_hk1.json (113 Cuối HK1: 73 TN + 3 Đ/S + 37 TL) + merge song song Giữa HK1 từ Firestore
@@ -106,8 +113,8 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | pet_b1 | PET B1 English | 🎓 | 20 câu mẫu |
 | khoa_hoc_tu_nhien | KHTN | 🔬 | 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
 | lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
-| gdcd | GDCD | 🏛️ | 76 câu (46 Giữa HK1 + 30 Cuối HK1 / 2 đề: Đề 01, Đề 02) |
-| ngu_van | Ngữ văn | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề: 68 Đọc hiểu + 10 Viết) |
+| gdcd | GDCD | 🏛️ | 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
+| ngu_van | Ngữ văn 7 | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề: 68 Đọc hiểu + 10 Viết) + 3 bài giảng Firestore |
 | toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
 | tieng_anh | Tiếng Anh | 🇬🇧 | 113 câu Cuối HK1 local (73 TN + 3 Đ/S [12 ý] + 37 TL) + ghép song song Giữa HK1 từ Firestore |
 | cong_nghe | Công nghệ | ⚙️ | 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
@@ -147,7 +154,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 ### Ngữ văn, Toán & GDCD (thi theo đề chuẩn)
 - **Ngữ văn (`ngu_van`)**: `nguvan7.json` (Giữa HK1: 6 đề / 53 câu, 90') + `nguvan7_cuoi_hk1.json` (Cuối HK1: 10 đề / 78 câu = 68 Đọc hiểu + 10 Viết, 90') → tổng **131 câu / 16 đề**. `nguVanQuestions.js` flatten và gắn `term`, `category`, `examGroupId`, `examId`, `examTitle`, `examShortTitle`, `passage = reading_passage`.
 - **Toán (`toan`)**: `toan7.js` (Giữa HK1: 6 đề / 102 câu, 60') + `toan7_cuoi_hk1.json` (Cuối HK1: 8 đề / 144 câu = 96 TN + 48 TL, 90', kèm 41 hình SVG `public/images/math7_ck1/`) → tổng **246 câu / 14 đề**.
-- **GDCD (`gdcd`)**: `gdcd7.json` (Giữa HK1: 46 câu) + `gdcd7_cuoi_hk1.json` (Cuối HK1: 2 đề / 30 câu, 45') → tổng **76 câu**.
+- **GDCD (`gdcd`)**: `gdcd7.json` (Giữa HK1: 46 câu) + `gdcd7_cuoi_hk1.json` (Cuối HK1: 6 đề / 90 câu, 45') → tổng **136 câu**.
 
 ## Phân loại theo kỳ học (Term) — Đa môn
 - Danh mục chuẩn tại `src/data/terms.js`: `HK1_GiuaKy` (*Ôn tập giữa HK1*), `HK1_CuoiKy` (*Ôn tập cuối HK1*), `HK2_GiuaKy` (*Ôn tập giữa HK2*), `HK2_CuoiKy` (*Ôn tập cuối HK2*).

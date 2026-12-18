@@ -39,16 +39,16 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 | Deploy | `git push` lên nhánh `main` → Vercel tự deploy (`https://lop7-tin-hoc.vercel.app/`) |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 15/12/2026)
+## Những gì đã hoàn thành (tính đến 18/12/2026)
 - [x] Tái cấu trúc app thành cổng đa môn (10 môn) + phân loại 4 kỳ học (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`)
 - [x] Migrate hoàn toàn Supabase → Firebase Firestore Offline-First + Gemini 2.0 Flash chẩn đoán câu sai
-- [x] Nạp đầy đủ dữ liệu **10/10 môn (962 câu local + Giữa HK1 Tiếng Anh trên Firestore)**:
+- [x] Nạp đầy đủ dữ liệu **10/10 môn (1.022 câu local + Giữa HK1 Tiếng Anh trên Firestore)**:
   - **Toán (`toan`)**: **246 câu / 14 đề / 2 kỳ** (102 câu Giữa HK1 / 6 đề tại `toan7.js` + 144 câu Cuối HK1 / 8 đề [96 TN + 48 TL] tại `toan7_cuoi_hk1.json`, chuẩn ký hiệu Unicode sạch, 41 hình SVG tại `public/images/math7_ck1/`).
-  - **Ngữ văn (`ngu_van`)**: **131 câu / 16 đề / 2 kỳ** (53 câu Giữa HK1 / 6 đề tại `nguvan7.json` + 78 câu Cuối HK1 / 10 đề [68 Đọc hiểu + 10 Viết] tại `nguvan7_cuoi_hk1.json`, tóm tắt ngữ liệu tôn trọng bản quyền kèm trang PDF).
+  - **GDCD (`gdcd`)**: **136 câu / 2 kỳ** (46 câu Giữa HK1 + 90 câu Cuối HK1 / **6 đề** Đề 01 → Đề 06 qua `GdcdExam`, commit `c78103c`).
+  - **Ngữ văn 7 (`ngu_van`)**: **131 câu / 16 đề / 2 kỳ** (53 câu Giữa HK1 / 6 đề tại `nguvan7.json` + 78 câu Cuối HK1 / 10 đề [68 Đọc hiểu + 10 Viết] tại `nguvan7_cuoi_hk1.json`, đồng bộ nhãn hiển thị `"Ngữ văn 7"` tại `subjects.js` [commit `1342aee`]).
   - **Khoa học Tự nhiên (`khoa_hoc_tu_nhien`)**: **125 câu / 2 kỳ** (64 câu Giữa HK1 + 61 câu Cuối HK1 [40 TN + 6 Đ/S + 15 TL] tại `khtn7_cuoi_hk1.json`, 4 hình SVG tại `public/images/khtn7/`).
   - **Tiếng Anh (`tieng_anh`)**: **113 câu Cuối HK1 local** (73 TN + 3 Đ/S + 37 TL tại `tienganh7_cuoi_hk1.json`, 6 hình SVG tại `public/images/english7_ck1/`) + ghép song song Giữa HK1 từ Firestore `tienganh7_gki` không ghi đè dữ liệu local; bổ sung `formatText.jsx` hiển thị gạch chân `__text__`.
   - **Công nghệ (`cong_nghe`)**: **106 câu / 2 kỳ** (46 câu Giữa HK1 + 60 câu Cuối HK1 [50 TN + 5 Đ/S + 5 TL] tại `congnghe7_cuoi_hk1.json`).
-  - **GDCD (`gdcd`)**: **76 câu / 2 kỳ** (46 câu Giữa HK1 + 30 câu Cuối HK1 / 2 đề qua `GdcdExam`).
   - **Tin học (`tin_hoc`)**: **70 câu** trắc nghiệm.
   - **Lịch sử & Địa lí (`lich_su_dia_li`)**: **49 câu Cuối HK1** (44 TN + 1 Đ/S + 4 TL tại `ls_dl7_cuoi_hk1.json`).
   - **GD địa phương (`gd_dia_phuong`)**: **26 câu Cuối HK1** (2 chuyên đề TP.HCM tại `gd_dia_phuong7_cuoi_hk1.json`).
@@ -59,6 +59,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
   - **Tab 📖 Bài giảng** (`src/components/lessons/`): TipTap v3 + KaTeX, Reader Mode mặc định + nút `✏️ Chỉnh sửa`, H1–H3, màu chữ, highlight, checklist, bảng, 4 Callout boxes, công thức Toán/KHTN, ảnh WebP 2 tầng (căn cỡ 50%/75%/100% + chú thích), nhúng video YouTube/Vimeo/MP4.
   - **Tab 🧠 Động não** (`src/components/brainstorm/`): Sơ đồ tư duy (`@xyflow/react` + nhập dàn ý nhanh), Bảng trắng & Sticky Notes (`@excalidraw/excalidraw` `vi-VN`), Ghi chú nhanh Outline (`QuickOutlineEditor.jsx`), hỗ trợ Auto-save + Toàn màn hình.
   - **Xử lý ảnh thông minh & Offline-First**: `src/lib/imageProcessor.js` (timeout Firebase Storage 3.5s + ghi nhớ fallback phiên sang WebP DataURL + kiểm tra `< 850 KB`), mở rộng `firebase.js` (`lessons`, `brainstorms`) và `public/sw.js` (`sotay-v4`).
+- [x] **Nạp 3 bài giảng Ngữ văn 7 lên Firestore `lessons`** (upsert idempotent `setDoc(..., { merge: true })`, đồng bộ `chapter: "Ngữ văn 7 – Ôn tập HK1"`, chỉ nội dung bài giảng Phần A, chuẩn Unicode NFC): `nguvan7_hk1_pho_tu` (`is_pinned: true`), `nguvan7_hk1_dau_cau`, `nguvan7_hk1_bien_phap_tu_tu`.
 
 ## Việc còn lại (TODO)
 - [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.

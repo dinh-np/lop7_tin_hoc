@@ -11,7 +11,7 @@ description: >-
 ## Data Flow & Kiến trúc 3 Phân hệ
 
 ```
-questionBank.js (index — 962 câu local / 10 môn)
+questionBank.js (index — 1.022 câu local / 10 môn)
   ├── tinHocQuestions.js         → 'tin_hoc'           (70 câu TN)
   ├── petB1Questions.js          → 'pet_b1'            (20 câu mẫu có field skill)
   ├── toanQuestions.js           → 'toan'              (subjects/toan7.js [102 Giữa HK1 / 6 đề] + toan7_cuoi_hk1.json [144 Cuối HK1 / 8 đề, 41 SVG])
@@ -19,7 +19,7 @@ questionBank.js (index — 962 câu local / 10 môn)
   ├── khoaHocTuNhienQuestions.js → 'khoa_hoc_tu_nhien' (subjects/khtn7.json [64 Giữa HK1] + khtn7_cuoi_hk1.json [61 Cuối HK1, 4 SVG])
   ├── tiengAnhQuestions.js       → 'tieng_anh'         (subjects/tienganh7_cuoi_hk1.json [113 Cuối HK1, 6 SVG] + ghép song song Firestore `tienganh7_gki`)
   ├── congNgheQuestions.js       → 'cong_nghe'         (subjects/congnghe7.json [46 Giữa HK1] + congnghe7_cuoi_hk1.json [60 Cuối HK1])
-  ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json [46 Giữa HK1] + gdcd7_cuoi_hk1.json [30 Cuối HK1 / 2 đề])
+  ├── gdcdQuestions.js           → 'gdcd'              (subjects/gdcd7.json [46 Giữa HK1] + gdcd7_cuoi_hk1.json [90 Cuối HK1 / 6 đề])
   ├── lichSuDiaLiQuestions.js    → 'lich_su_dia_li'    (subjects/ls_dl7_cuoi_hk1.json [49 Cuối HK1: 44 TN + 1 Đ/S + 4 TL])
   ├── gdDiaPhuongQuestions.js    → 'gd_dia_phuong'     (subjects/gd_dia_phuong7_cuoi_hk1.json [26 Cuối HK1])
   └── terms.js                   → chuẩn 4 kỳ học (HK1_GiuaKy, HK1_CuoiKy, HK2_GiuaKy, HK2_CuoiKy)
@@ -115,7 +115,7 @@ brainstorms/
 
 ### `<NguVanExam />`, `<ToanExam />`, `<GdcdExam />` (nhận `subjectId, term, termLabel`)
 - Lọc danh sách đề chuẩn theo đúng `term` đang chọn (`HK1_CuoiKy` mặc định hoặc `HK1_GiuaKy`).
-- Toán: 8 đề Cuối HK1 (90') + 6 đề Giữa HK1 (60'). Ngữ văn: 10 đề Cuối HK1 (90') + 6 đề Giữa HK1 (90'). GDCD: 2 đề Cuối HK1 (45').
+- Toán: 8 đề Cuối HK1 (90') + 6 đề Giữa HK1 (60'). Ngữ văn 7: 10 đề Cuối HK1 (90') + 6 đề Giữa HK1 (90'). GDCD: 6 đề Cuối HK1 (45').
 
 ### `<TrueFalseQuestion question subjectId mode value onChange onComplete showBookmark />`
 - Xử lý độc lập `type: 'true_false'`, hỗ trợ cả `context`/`passage` và `question.image` (hiển thị sơ đồ/đồ thị rõ nét toàn chiều rộng).
