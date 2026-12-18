@@ -67,7 +67,7 @@ Chứa `VITE_GEMINI_API_KEY` (dạng `AQ.xxx`) và 6 biến `VITE_FIREBASE_*`. K
 | `tin_hoc` | Tin học 💻 | ✅ 70 câu |
 | `toan` | Toán 📐 | ✅ 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
 | `khoa_hoc_tu_nhien` | KHTN 🔬 | ✅ 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
-| `ngu_van` | Ngữ văn 7 📖 | ✅ 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + **3 bài giảng** Firestore (`Phó từ`, `Dấu câu`, `Biện pháp tu từ`) |
+| `ngu_van` | Ngữ văn 7 📖 | ✅ 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + **3 bài giảng** (`lessons`) + **3 Mind Map** (`brainstorms`) |
 | `tieng_anh` | Tiếng Anh 🇬🇧 | ✅ 113 câu Cuối HK1 local (73 TN + 3 Đ/S + 37 TL) + ghép song song Giữa HK1 từ Firestore (`tienganh7_gki`) |
 | `cong_nghe` | Công nghệ ⚙️ | ✅ 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | `gdcd` | GDCD 🏛️ | ✅ 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |

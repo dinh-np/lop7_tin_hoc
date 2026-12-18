@@ -127,8 +127,11 @@ brainstorms/
 - `lessonExtensions.jsx` + `LessonNodeViews.jsx`: Custom extensions TipTap cho `CalloutExtension` (4 kiểu hộp ghi chú), `MathInlineExtension` (KaTeX), `LessonImageExtension` (width `50%|75%|100%` + caption), `VideoEmbedExtension` (YouTube/Vimeo/MP4).
 
 ### Phân hệ `🧠 Động não` (`src/components/brainstorm/`)
-- `BrainstormHub.jsx`: Quản lý ghi chú theo môn (`subscribeBrainstorms`), chọn tạo mới 1 trong 3 công cụ, lọc theo loại, Auto-save (debounce 2.5s) + nút Lưu thủ công + chế độ Toàn màn hình.
-- `MindMapEditor.jsx`: Sơ đồ tư duy `@xyflow/react` hỗ trợ thêm nhánh con, sửa nhãn trực tiếp, thu gọn/mở rộng nhánh, đổi 6 màu nhánh và nhập nhanh từ văn bản thụt dòng.
+- `BrainstormHub.jsx`: Quản lý ghi chú theo môn (`subscribeBrainstorms`), bộ CSS độc lập `.bs-note-card` (`cursor: pointer`, hover mượt không phụ thuộc `Lessons.css`), chọn tạo mới 1 trong 3 công cụ, lọc theo loại, ghim/xóa có `stopPropagation`.
+- `MindMapEditor.jsx`: Sơ đồ tư duy `@xyflow/react` hỗ trợ:
+  - Undo/Redo (`MAX_HISTORY = 40` snapshot, phím tắt `Ctrl+Z` / `Ctrl+Y` / `Cmd+Shift+Z`).
+  - Auto-layout 2 pha theo kích thước thực tế (`measuredDims` + fallback `estimateNodeSize`, `NODE_GAP_Y = 24px`, `RANK_GAP_X = 68px`) chống chồng lấn node nhiều dòng; kéo tự do `root` và giữ `customPos` với Pass 3 chống xung đột cục bộ.
+  - Công cụ nhanh: Thêm nhánh, **✨ Căn đều nhánh**, **🎯 Vừa khung hình**, **📂 Mở hết / 📁 Thu gọn**, **🎨 Đổi màu nhanh 6 màu** cho nhánh đang chọn + nhánh con, **↺ Tải lại bản lưu**, **📋 Sao chép dàn ý** (Unicode NFC), và **⚡ Nhập nhanh từ dàn ý**.
 - `WhiteboardCanvas.jsx`: Bảng trắng `@excalidraw/excalidraw` (`langCode="vi-VN"`), thanh dán nhanh Sticky Notes 5 màu, tự nén ảnh dán vào bảng và kiểm tra `< 850 KB`.
 - `QuickOutlineEditor.jsx`: Dàn ý phân cấp nhanh thân thiện bàn phím & cảm ứng iPad (`Tab`/`Shift+Tab` hoặc nút `⬅️`/`➡️`, tích hoàn thành, tô nổi bật).
 

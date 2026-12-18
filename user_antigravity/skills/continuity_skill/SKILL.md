@@ -60,6 +60,9 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
   - **Tab 🧠 Động não** (`src/components/brainstorm/`): Sơ đồ tư duy (`@xyflow/react` + nhập dàn ý nhanh), Bảng trắng & Sticky Notes (`@excalidraw/excalidraw` `vi-VN`), Ghi chú nhanh Outline (`QuickOutlineEditor.jsx`), hỗ trợ Auto-save + Toàn màn hình.
   - **Xử lý ảnh thông minh & Offline-First**: `src/lib/imageProcessor.js` (timeout Firebase Storage 3.5s + ghi nhớ fallback phiên sang WebP DataURL + kiểm tra `< 850 KB`), mở rộng `firebase.js` (`lessons`, `brainstorms`) và `public/sw.js` (`sotay-v4`).
 - [x] **Nạp 3 bài giảng Ngữ văn 7 lên Firestore `lessons`** (upsert idempotent `setDoc(..., { merge: true })`, đồng bộ `chapter: "Ngữ văn 7 – Ôn tập HK1"`, chỉ nội dung bài giảng Phần A, chuẩn Unicode NFC): `nguvan7_hk1_pho_tu` (`is_pinned: true`), `nguvan7_hk1_dau_cau`, `nguvan7_hk1_bien_phap_tu_tu`.
+- [x] **Nạp 3 Sơ đồ tư duy (Mind Map) Ngữ văn 7 lên Firestore `brainstorms`** (Cách A: thu gọn sẵn cấp 3–4 tại cấp 2): `nguvan7_hk1_mindmap_bieu_cam` (`is_pinned: true`), `nguvan7_hk1_mindmap_dan_y_me` (51 nhánh), `nguvan7_hk1_mindmap_me_ca_dao` (49 nhánh).
+- [x] **Nâng cấp UI/UX Động não & MindMapEditor** (commits `4f8724b` → `caf1b60`): tách CSS độc lập `.bs-note-card`, Undo/Redo (`MAX_HISTORY = 40` + `Ctrl+Z`/`Ctrl+Y`), Mở hết/Thu gọn, Đổi màu nhanh 6 màu theo nhánh chọn, Tải lại bản lưu, Sao chép dàn ý Unicode NFC, auto-layout theo kích thước thực tế chống chồng lấn, kéo tự do `root` & giữ `customPos` chống xung đột cục bộ.
+- [x] Dọn sạch 2 file nháp cũ (`extract_toan7.py`, `temp.txt`, commit `3e80a52`).
 
 ## Việc còn lại (TODO)
 - [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.

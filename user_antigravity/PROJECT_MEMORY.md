@@ -44,6 +44,16 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
   + `lessons/nguvan7_hk1_pho_tu` (*Phó từ*, `is_pinned: true`)
   + `lessons/nguvan7_hk1_dau_cau` (*Dấu câu*, `is_pinned: false`)
   + `lessons/nguvan7_hk1_bien_phap_tu_tu` (*Biện pháp tu từ*, `is_pinned: false`)
+- Nạp **3 Sơ đồ tư duy (Mind Map) Ngữ văn 7** trực tiếp lên Firestore `brainstorms` bằng upsert idempotent (`setDoc(..., { merge: true })`, Cách A: mở gốc + cấp 1 + cấp 2, thu gọn sẵn cấp 3–4):
+  + `brainstorms/nguvan7_hk1_mindmap_bieu_cam` (*Viết bài văn biểu cảm về con người hoặc sự việc*, `is_pinned: true`)
+  + `brainstorms/nguvan7_hk1_mindmap_dan_y_me` (*Dàn ý: Biểu cảm về người mẹ*, 51 nhánh, `is_pinned: false`)
+  + `brainstorms/nguvan7_hk1_mindmap_me_ca_dao` (*Dàn ý: Biểu cảm về người mẹ — mạch ca dao*, 49 nhánh, `is_pinned: false`)
+- Nâng cấp toàn diện UI/UX phân hệ **🧠 Động não** (`BrainstormHub.jsx`, `MindMapEditor.jsx`, `Brainstorm.css`):
+  + Tách CSS độc lập `.bs-note-card` có `cursor: pointer`, viền sáng và hiệu ứng hover (commit `4f8724b`).
+  + Bổ sung Undo/Redo (`MAX_HISTORY = 40`, phím tắt `Ctrl+Z` / `Ctrl+Y` / `Cmd+Shift+Z`, commit `2660f24`).
+  + Thêm 4 công cụ nhanh: **📂 Mở hết / 📁 Thu gọn**, **🎨 Đổi màu nhanh 6 màu** cho nhánh đang chọn & nhánh con, **↺ Tải lại bản lưu**, **📋 Sao chép dàn ý** Unicode NFC (commit `4d84522`).
+  + Nâng cấp auto-layout đệ quy 2 pha theo kích thước thực tế (`measuredDims` + `NODE_GAP_Y = 24px`, `RANK_GAP_X = 68px`) chống chồng lấn node nhiều dòng (commit `94f34b0`), cho phép kéo tự do node gốc `root`, bảo toàn `customPos` và chống xung đột cục bộ (commit `caf1b60`).
+- Dọn dẹp repo: xóa 2 file nháp cũ `extract_toan7.py` và `temp.txt` (commit `3e80a52`).
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
@@ -114,7 +124,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | khoa_hoc_tu_nhien | KHTN | 🔬 | 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
 | lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | gdcd | GDCD | 🏛️ | 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
-| ngu_van | Ngữ văn 7 | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề: 68 Đọc hiểu + 10 Viết) + 3 bài giảng Firestore |
+| ngu_van | Ngữ văn 7 | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + 3 bài giảng (`lessons`) + 3 Mind Map (`brainstorms`) |
 | toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
 | tieng_anh | Tiếng Anh | 🇬🇧 | 113 câu Cuối HK1 local (73 TN + 3 Đ/S [12 ý] + 37 TL) + ghép song song Giữa HK1 từ Firestore |
 | cong_nghe | Công nghệ | ⚙️ | 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |

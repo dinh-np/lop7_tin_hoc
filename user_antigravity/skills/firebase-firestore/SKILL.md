@@ -85,18 +85,23 @@ updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đ
 
 ### 4. `brainstorms` — Phân hệ 🧠 Động não
 ```
-subject            string   — khớp id trong subjects.js
+subject            string   — khớp id trong subjects.js (VD: 'ngu_van')
 type               string   — 'mindmap' | 'canvas' | 'outline'
-topic              string   — chủ đề / bài học
+topic              string   — chủ đề / bài học (VD: 'Ngữ văn 7 – Ôn tập Cuối HK1')
 title              string   — tiêu đề ghi chú
 data_serialized    string   — JSON.stringify(payload) của React Flow / Excalidraw / Outline
-meta_label         string   — thông tin tóm tắt ('12 nhánh', '6 đối tượng', '10 mục'...)
+meta_label         string   — thông tin tóm tắt ('49 nhánh', '51 nhánh', '6 đối tượng'...)
 is_pinned          boolean
 size_bytes         number   — kiểm tra an toàn < 850 KB trước khi ghi
 created_at         Timestamp
 updated_at         Timestamp
-updated_at_ms      number
+created_at_ms      number   — mốc tạo (giữ nguyên khi upsert lại)
+updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đang offline
 ```
+- **Sơ đồ tư duy đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`) cho `ngu_van`**:
+  - `nguvan7_hk1_mindmap_bieu_cam` — *Viết bài văn biểu cảm về con người hoặc sự việc* (`is_pinned: true`)
+  - `nguvan7_hk1_mindmap_dan_y_me` — *Dàn ý: Biểu cảm về người mẹ* (51 nhánh, `is_pinned: false`)
+  - `nguvan7_hk1_mindmap_me_ca_dao` — *Dàn ý: Biểu cảm về người mẹ (mạch ca dao)* (49 nhánh, `is_pinned: false`)
 
 ## API xuất ra từ `src/lib/firebase.js`
 
