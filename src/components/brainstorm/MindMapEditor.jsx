@@ -289,6 +289,15 @@ function MindMapNodeComponent({ data }) {
 
 const NODE_TYPES = { mindNode: MindMapNodeComponent };
 
+const MAX_HISTORY = 40;
+
+function cloneTree(tree) {
+  return tree.map((n) => ({
+    ...n,
+    customPos: n.customPos ? { ...n.customPos } : undefined,
+  }));
+}
+
 function MindMapInner({
   subjectId,
   initialNote,
@@ -298,91 +307,216 @@ function MindMapInner({
 }) {
   const { fitView } = useReactFlow();
   const [noteId, setNoteId] = useState(initialNote?.id || null);
-  const [title, setTitle] = useState(initialNote?.title || 'Sơ đồ tư duy mới');
-  const [topic, setTopic] = useState(initialNote?.topic || '');
+  const [history, setHistory] = useState(() => ({
+    past: [],
+    present: {
+      tree: parseInitialTree(initialNote?.data_serialized, initialNote?.title),
+      title: initialNote?.title || 'Sơ đồ tư duy mới',
+      topic: initialNote?.topic || '',
+    },
+    future: [],
+  }));
   const [isPinned, setIsPinned] = useState(Boolean(initialNote?.is_pinned));
   const [fullscreen, setFullscreen] = useState(false);
-  const [tree, setTree] = useState(() =>
-    parseInitialTree(initialNote?.data_serialized, initialNote?.title)
-  );
   const [saveState, setSaveState] = useState(initialNote?.id ? 'saved' : 'unsaved');
   const [outlineModal, setOutlineModal] = useState(false);
   const [outlineDraft, setOutlineDraft] = useState(
     '- Ý chính 1\n  - Chi tiết 1.1\n  - Chi tiết 1.2\n- Ý chính 2\n  - Chi tiết 2.1'
   );
 
+  const { tree, title, topic } = history.present;
+  const canUndo = history.past.length > 0;
+  const canRedo = history.future.length > 0;
+
   const firstMountRef = useRef(true);
+  const lastCoalesceRef = useRef({ key: null, ts: 0 });
 
   const markUnsaved = () => setSaveState('unsaved');
 
-  const handleRename = useCallback((id, newLabel) => {
-    setTree((prev) =>
-      prev.map((n) => (n.id === id ? { ...n, label: newLabel } : n))
-    );
-    markUnsaved();
-  }, []);
+  const commitPresent = useCallback((updater, coalesceKey = null) => {
+    const now = Date.now();
+    const shouldCoalesce =
+      Boolean(coalesceKey) &&
+      lastCoalesceRef.current.key === coalesceKey &&
+      now - lastCoalesceRef.current.ts < 1200;
 
-  const handleAddChild = useCallback((parentId, parentColorIdx = 0) => {
-    const newId = `n_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
-    setTree((prev) => {
-      const siblingCount = prev.filter((x) => x.parentId === parentId).length;
-      const colorIdx =
-        parentId === 'root'
-          ? (siblingCount + 1) % BRANCH_COLORS.length
-          : parentColorIdx;
-      return [
-        ...prev.map((n) =>
-          n.id === parentId ? { ...n, collapsed: false } : { ...n, customPos: undefined }
-        ),
-        {
-          id: newId,
-          parentId,
-          label: 'Nhánh mới',
-          colorIdx,
-          collapsed: false,
-        },
-      ];
-    });
-    markUnsaved();
-  }, []);
-
-  const handleCycleColor = useCallback((id) => {
-    setTree((prev) =>
-      prev.map((n) =>
-        n.id === id ? { ...n, colorIdx: ((n.colorIdx || 0) + 1) % BRANCH_COLORS.length } : n
-      )
-    );
-    markUnsaved();
-  }, []);
-
-  const handleToggleCollapse = useCallback((id) => {
-    setTree((prev) =>
-      prev.map((n) =>
-        n.id === id ? { ...n, collapsed: !n.collapsed } : { ...n, customPos: undefined }
-      )
-    );
-    markUnsaved();
-  }, []);
-
-  const handleDeleteBranch = useCallback((targetId) => {
-    setTree((prev) => {
-      const toRemove = new Set([targetId]);
-      let added = true;
-      while (added) {
-        added = false;
-        prev.forEach((n) => {
-          if (n.parentId && toRemove.has(n.parentId) && !toRemove.has(n.id)) {
-            toRemove.add(n.id);
-            added = true;
-          }
-        });
+    setHistory((prev) => {
+      const next = updater(prev.present);
+      if (!next || next === prev.present) return prev;
+      if (shouldCoalesce) {
+        return {
+          ...prev,
+          present: next,
+          future: [],
+        };
       }
-      return prev
-        .filter((n) => !toRemove.has(n.id))
-        .map((n) => ({ ...n, customPos: undefined }));
+      const snapshot = {
+        tree: cloneTree(prev.present.tree),
+        title: prev.present.title,
+        topic: prev.present.topic,
+      };
+      const nextPast =
+        prev.past.length >= MAX_HISTORY
+          ? [...prev.past.slice(prev.past.length - MAX_HISTORY + 1), snapshot]
+          : [...prev.past, snapshot];
+      return {
+        past: nextPast,
+        present: next,
+        future: [],
+      };
     });
-    markUnsaved();
+
+    lastCoalesceRef.current = { key: coalesceKey, ts: now };
+    setSaveState('unsaved');
   }, []);
+
+  const handleUndo = useCallback(() => {
+    lastCoalesceRef.current = { key: null, ts: 0 };
+    setHistory((prev) => {
+      if (prev.past.length === 0) return prev;
+      const previous = prev.past[prev.past.length - 1];
+      const currentSnap = {
+        tree: cloneTree(prev.present.tree),
+        title: prev.present.title,
+        topic: prev.present.topic,
+      };
+      return {
+        past: prev.past.slice(0, -1),
+        present: previous,
+        future: [currentSnap, ...prev.future].slice(0, MAX_HISTORY),
+      };
+    });
+    setSaveState('unsaved');
+  }, []);
+
+  const handleRedo = useCallback(() => {
+    lastCoalesceRef.current = { key: null, ts: 0 };
+    setHistory((prev) => {
+      if (prev.future.length === 0) return prev;
+      const next = prev.future[0];
+      const currentSnap = {
+        tree: cloneTree(prev.present.tree),
+        title: prev.present.title,
+        topic: prev.present.topic,
+      };
+      return {
+        past: [...prev.past, currentSnap].slice(-MAX_HISTORY),
+        present: next,
+        future: prev.future.slice(1),
+      };
+    });
+    setSaveState('unsaved');
+  }, []);
+
+  // Phím tắt Ctrl+Z / Cmd+Z (Undo) và Ctrl+Y / Cmd+Shift+Z (Redo), bỏ qua khi đang gõ input/textarea
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      const target = e.target;
+      const tag = target?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable) {
+        return;
+      }
+      if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+      const key = e.key.toLowerCase();
+      if (key === 'z' && !e.shiftKey) {
+        e.preventDefault();
+        handleUndo();
+      } else if (key === 'y' || (key === 'z' && e.shiftKey)) {
+        e.preventDefault();
+        handleRedo();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [handleUndo, handleRedo]);
+
+  const handleRename = useCallback(
+    (id, newLabel) => {
+      commitPresent((cur) => ({
+        ...cur,
+        tree: cur.tree.map((n) => (n.id === id ? { ...n, label: newLabel } : n)),
+      }));
+    },
+    [commitPresent]
+  );
+
+  const handleAddChild = useCallback(
+    (parentId, parentColorIdx = 0) => {
+      const newId = `n_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+      commitPresent((cur) => {
+        const siblingCount = cur.tree.filter((x) => x.parentId === parentId).length;
+        const colorIdx =
+          parentId === 'root'
+            ? (siblingCount + 1) % BRANCH_COLORS.length
+            : parentColorIdx;
+        return {
+          ...cur,
+          tree: [
+            ...cur.tree.map((n) =>
+              n.id === parentId ? { ...n, collapsed: false } : { ...n, customPos: undefined }
+            ),
+            {
+              id: newId,
+              parentId,
+              label: 'Nhánh mới',
+              colorIdx,
+              collapsed: false,
+            },
+          ],
+        };
+      });
+    },
+    [commitPresent]
+  );
+
+  const handleCycleColor = useCallback(
+    (id) => {
+      commitPresent((cur) => ({
+        ...cur,
+        tree: cur.tree.map((n) =>
+          n.id === id ? { ...n, colorIdx: ((n.colorIdx || 0) + 1) % BRANCH_COLORS.length } : n
+        ),
+      }));
+    },
+    [commitPresent]
+  );
+
+  const handleToggleCollapse = useCallback(
+    (id) => {
+      commitPresent((cur) => ({
+        ...cur,
+        tree: cur.tree.map((n) =>
+          n.id === id ? { ...n, collapsed: !n.collapsed } : { ...n, customPos: undefined }
+        ),
+      }));
+    },
+    [commitPresent]
+  );
+
+  const handleDeleteBranch = useCallback(
+    (targetId) => {
+      commitPresent((cur) => {
+        const toRemove = new Set([targetId]);
+        let added = true;
+        while (added) {
+          added = false;
+          cur.tree.forEach((n) => {
+            if (n.parentId && toRemove.has(n.parentId) && !toRemove.has(n.id)) {
+              toRemove.add(n.id);
+              added = true;
+            }
+          });
+        }
+        return {
+          ...cur,
+          tree: cur.tree
+            .filter((n) => !toRemove.has(n.id))
+            .map((n) => ({ ...n, customPos: undefined })),
+        };
+      });
+    },
+    [commitPresent]
+  );
 
   const handlers = useMemo(
     () => ({
@@ -400,19 +534,34 @@ function MindMapInner({
     [tree, handlers]
   );
 
-  const handleNodeDragStop = useCallback((_, draggedNode) => {
-    setTree((prev) =>
-      prev.map((n) =>
-        n.id === draggedNode.id ? { ...n, customPos: draggedNode.position } : n
-      )
-    );
-    markUnsaved();
-  }, []);
+  const handleNodeDragStop = useCallback(
+    (_, draggedNode) => {
+      commitPresent((cur) => {
+        const target = cur.tree.find((n) => n.id === draggedNode.id);
+        if (
+          target?.customPos &&
+          Math.abs(target.customPos.x - draggedNode.position.x) < 1 &&
+          Math.abs(target.customPos.y - draggedNode.position.y) < 1
+        ) {
+          return cur;
+        }
+        return {
+          ...cur,
+          tree: cur.tree.map((n) =>
+            n.id === draggedNode.id ? { ...n, customPos: { ...draggedNode.position } } : n
+          ),
+        };
+      });
+    },
+    [commitPresent]
+  );
 
   const handleAutoLayout = () => {
-    setTree((prev) => prev.map((n) => ({ ...n, customPos: undefined })));
+    commitPresent((cur) => ({
+      ...cur,
+      tree: cur.tree.map((n) => ({ ...n, customPos: undefined })),
+    }));
     setTimeout(() => fitView({ padding: 0.2, duration: 250 }), 60);
-    markUnsaved();
   };
 
   const performSave = useCallback(
@@ -478,9 +627,8 @@ function MindMapInner({
 
   const handleApplyOutline = () => {
     const nextTree = parseOutlineTextToTree(title, outlineDraft);
-    setTree(nextTree);
+    commitPresent((cur) => ({ ...cur, tree: nextTree }));
     setOutlineModal(false);
-    setSaveState('unsaved');
     setTimeout(() => fitView({ padding: 0.22, duration: 300 }), 80);
   };
 
@@ -498,8 +646,8 @@ function MindMapInner({
             className="bs-inline-input"
             value={title}
             onChange={(e) => {
-              setTitle(e.target.value);
-              markUnsaved();
+              const val = e.target.value;
+              commitPresent((cur) => ({ ...cur, title: val }), 'title');
             }}
             placeholder="Tên sơ đồ tư duy..."
           />
@@ -508,8 +656,8 @@ function MindMapInner({
             className="bs-topic-input"
             value={topic}
             onChange={(e) => {
-              setTopic(e.target.value);
-              markUnsaved();
+              const val = e.target.value;
+              commitPresent((cur) => ({ ...cur, topic: val }), 'topic');
             }}
             placeholder="Chủ đề / Chương..."
           />
@@ -583,6 +731,24 @@ function MindMapInner({
           onClick={() => fitView({ padding: 0.2, duration: 250 })}
         >
           🎯 Vừa khung hình
+        </button>
+        <button
+          type="button"
+          className="tb-btn"
+          onClick={handleUndo}
+          disabled={!canUndo}
+          title="Hoàn tác (Ctrl+Z / Cmd+Z)"
+        >
+          ↶ Hoàn tác
+        </button>
+        <button
+          type="button"
+          className="tb-btn"
+          onClick={handleRedo}
+          disabled={!canRedo}
+          title="Làm lại (Ctrl+Y / Cmd+Shift+Z)"
+        >
+          ↷ Làm lại
         </button>
         <button
           type="button"

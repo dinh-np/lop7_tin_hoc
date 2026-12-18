@@ -253,6 +253,11 @@
   color: var(--primary);
   background: var(--primary-light);
 }
+.mindmap-subbar .tb-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+}
 
 .bs-workspace .modal-backdrop {
   position: fixed;
