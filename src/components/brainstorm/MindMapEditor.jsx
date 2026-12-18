@@ -198,6 +198,7 @@ function buildFlowFromTree(tree, handlers, measuredDims = {}, dragPositions = {}
     visibleNodes.push({
       id: node.id,
       type: 'mindNode',
+      draggable: true,
       position,
       data: {
         ...node,
@@ -217,6 +218,37 @@ function buildFlowFromTree(tree, handlers, measuredDims = {}, dragPositions = {}
     assignPositions(r, 0, rootCursorY);
     rootCursorY += (subtreeHeightMap.get(r.id) || getNodeSize(r).height) + NODE_GAP_Y * 2;
   });
+
+  // Pass 3: chống xung đột cục bộ theo trục Y — giữ nguyên vị trí của root & các node đã kéo tay (customPos),
+  // chỉ đẩy các node auto-layout bị giao nhau theo cả trục X và Y đủ khoảng đệm NODE_GAP_Y.
+  const pinnedIds = new Set(
+    tree.filter((n) => Boolean(n.customPos) || Boolean(dragPositions[n.id])).map((n) => n.id)
+  );
+  const byY = [...visibleNodes].sort((a, b) => a.position.y - b.position.y);
+  for (let i = 0; i < byY.length; i += 1) {
+    const upper = byY[i];
+    const upperSize = getNodeSize(upper.data);
+    for (let j = i + 1; j < byY.length; j += 1) {
+      const lower = byY[j];
+      const lowerSize = getNodeSize(lower.data);
+      const xOverlap =
+        upper.position.x < lower.position.x + lowerSize.width + 18 &&
+        lower.position.x < upper.position.x + upperSize.width + 18;
+      if (!xOverlap) continue;
+
+      const minLowerY = upper.position.y + upperSize.height + NODE_GAP_Y;
+      if (lower.position.y < minLowerY) {
+        const upperPinned = pinnedIds.has(upper.id);
+        const lowerPinned = pinnedIds.has(lower.id);
+        if (!lowerPinned) {
+          lower.position = { x: lower.position.x, y: Math.round(minLowerY) };
+        } else if (!upperPinned) {
+          const maxUpperY = lower.position.y - upperSize.height - NODE_GAP_Y;
+          upper.position = { x: upper.position.x, y: Math.round(maxUpperY) };
+        }
+      }
+    }
+  }
 
   return { nodes: visibleNodes, edges: visibleEdges };
 }
@@ -599,9 +631,7 @@ function MindMapInner({
     (id, newLabel) => {
       commitPresent((cur) => ({
         ...cur,
-        tree: cur.tree.map((n) =>
-          n.id === id ? { ...n, label: newLabel, customPos: undefined } : { ...n, customPos: undefined }
-        ),
+        tree: cur.tree.map((n) => (n.id === id ? { ...n, label: newLabel } : n)),
       }));
     },
     [commitPresent]
@@ -619,9 +649,7 @@ function MindMapInner({
         return {
           ...cur,
           tree: [
-            ...cur.tree.map((n) =>
-              n.id === parentId ? { ...n, collapsed: false } : { ...n, customPos: undefined }
-            ),
+            ...cur.tree.map((n) => (n.id === parentId ? { ...n, collapsed: false } : n)),
             {
               id: newId,
               parentId,
@@ -652,9 +680,7 @@ function MindMapInner({
     (id) => {
       commitPresent((cur) => ({
         ...cur,
-        tree: cur.tree.map((n) =>
-          n.id === id ? { ...n, collapsed: !n.collapsed } : { ...n, customPos: undefined }
-        ),
+        tree: cur.tree.map((n) => (n.id === id ? { ...n, collapsed: !n.collapsed } : n)),
       }));
     },
     [commitPresent]
@@ -676,9 +702,7 @@ function MindMapInner({
         }
         return {
           ...cur,
-          tree: cur.tree
-            .filter((n) => !toRemove.has(n.id))
-            .map((n) => ({ ...n, customPos: undefined })),
+          tree: cur.tree.filter((n) => !toRemove.has(n.id)),
         };
       });
     },
@@ -701,7 +725,7 @@ function MindMapInner({
   const handleExpandAll = () => {
     commitPresent((cur) => ({
       ...cur,
-      tree: cur.tree.map((n) => ({ ...n, collapsed: false, customPos: undefined })),
+      tree: cur.tree.map((n) => ({ ...n, collapsed: false })),
     }));
     setTimeout(() => fitView({ padding: 0.18, duration: 250 }), 60);
   };
@@ -727,7 +751,6 @@ function MindMapInner({
           return {
             ...n,
             collapsed: depth >= 2 && hasKids,
-            customPos: undefined,
           };
         }),
       };
@@ -839,11 +862,8 @@ function MindMapInner({
         let changed = false;
         const next = { ...prev };
         posChanges.forEach((c) => {
-          if (c.dragging && c.position) {
-            next[c.id] = c.position;
-            changed = true;
-          } else if (!c.dragging && next[c.id]) {
-            delete next[c.id];
+          if (c.position) {
+            next[c.id] = { x: Math.round(c.position.x), y: Math.round(c.position.y) };
             changed = true;
           }
         });
@@ -859,27 +879,38 @@ function MindMapInner({
 
   const handleNodeDragStop = useCallback(
     (_, draggedNode) => {
+      const finalPos = {
+        x: Math.round(draggedNode.position.x),
+        y: Math.round(draggedNode.position.y),
+      };
       commitPresent((cur) => {
         const target = cur.tree.find((n) => n.id === draggedNode.id);
         if (
           target?.customPos &&
-          Math.abs(target.customPos.x - draggedNode.position.x) < 1 &&
-          Math.abs(target.customPos.y - draggedNode.position.y) < 1
+          Math.abs(target.customPos.x - finalPos.x) < 1 &&
+          Math.abs(target.customPos.y - finalPos.y) < 1
         ) {
           return cur;
         }
         return {
           ...cur,
           tree: cur.tree.map((n) =>
-            n.id === draggedNode.id ? { ...n, customPos: { ...draggedNode.position } } : n
+            n.id === draggedNode.id ? { ...n, customPos: finalPos } : n
           ),
         };
+      });
+      setDragPositions((prev) => {
+        if (!prev[draggedNode.id]) return prev;
+        const next = { ...prev };
+        delete next[draggedNode.id];
+        return next;
       });
     },
     [commitPresent]
   );
 
   const handleAutoLayout = () => {
+    setDragPositions({});
     commitPresent((cur) => ({
       ...cur,
       tree: cur.tree.map((n) => ({ ...n, customPos: undefined })),

@@ -468,6 +468,10 @@
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
   font-family: 'Be Vietnam Pro', sans-serif;
   position: relative;
+  cursor: grab;
+}
+.mm-node:active {
+  cursor: grabbing;
 }
 
 .mm-node.is-selected {
@@ -487,7 +491,7 @@
   font-weight: 700;
   line-height: 1.4;
   word-break: break-word;
-  cursor: text;
+  cursor: grab;
 }
 
 .mm-node-edit-input {
