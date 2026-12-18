@@ -26,7 +26,7 @@ export const SUBJECTS = [
   },
   {
     id: 'ngu_van',
-    name: 'Ngữ văn',
+    name: 'Ngữ văn 7',
     icon: '📖',
     color: '#d97706',
     gradient: 'linear-gradient(135deg, #d97706, #f59e0b)',
