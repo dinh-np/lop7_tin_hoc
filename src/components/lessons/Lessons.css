@@ -487,6 +487,117 @@
   border: 1px solid var(--border);
 }
 
+.figure-img-clickable {
+  cursor: zoom-in;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.figure-img-clickable:hover {
+  box-shadow: var(--shadow);
+}
+
+.figure-reader-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.figure-action-btn {
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: var(--transition);
+}
+.figure-action-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.figure-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  background: rgba(15, 23, 42, 0.9);
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+}
+
+.figure-lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.figure-lightbox-btn {
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(30, 41, 59, 0.88);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.figure-lightbox-btn:hover {
+  background: rgba(37, 99, 235, 0.9);
+  border-color: #60a5fa;
+}
+.figure-lightbox-btn.close:hover {
+  background: #dc2626;
+  border-color: #f87171;
+}
+
+.figure-lightbox-stage {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.figure-lightbox-stage img {
+  max-width: 100%;
+  max-height: calc(100dvh - 84px);
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+  cursor: zoom-in;
+}
+.figure-lightbox-stage.zoomed {
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.figure-lightbox-stage.zoomed img {
+  max-width: none;
+  max-height: none;
+  width: 160%;
+  cursor: zoom-out;
+}
+
 /* Video Embed Node */
 .video-node {
   margin: 18px 0;

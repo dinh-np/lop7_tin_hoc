@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react';
 import katex from 'katex';
 import { NodeViewWrapper, NodeViewContent } from '@tiptap/react';
 
@@ -66,11 +67,57 @@ export function CalloutNodeView({ node, updateAttributes, deleteNode, editor }) 
 export function FigureImageView({ node, updateAttributes, deleteNode, editor }) {
   const { src, alt, caption, width } = node.attrs;
   const isEditable = editor?.isEditable;
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
+
+  useEffect(() => {
+    if (!lightboxOpen) return;
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setLightboxOpen(false);
+        setZoomed(false);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [lightboxOpen]);
+
+  const handlePrintImage = () => {
+    const win = window.open('', '_blank', 'width=1100,height=760');
+    if (!win) {
+      window.print();
+      return;
+    }
+    const safeTitle = (alt || caption || 'Tài liệu ôn tập').replace(/[<>&"]/g, '');
+    win.document.write(
+      `<!doctype html><html><head><meta charset="utf-8"><title>${safeTitle}</title>` +
+        `<style>@page{size:landscape;margin:8mm;}body{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;font-family:sans-serif;background:#fff;}` +
+        `img{max-width:100%;max-height:92vh;object-fit:contain;}p{margin:8px 0 0;font-size:13px;color:#334155;}</style>` +
+        `</head><body><img src="${src}" alt="${safeTitle}" onload="window.focus();window.print();" />` +
+        `${caption ? `<p>${safeTitle}</p>` : ''}</body></html>`
+    );
+    win.document.close();
+  };
+
+  const downloadName = (() => {
+    try {
+      const last = String(src || '').split('/').pop()?.split('?')[0];
+      return last && last.includes('.') ? last : 'hinh-bai-giang.jpg';
+    } catch {
+      return 'hinh-bai-giang.jpg';
+    }
+  })();
 
   return (
     <NodeViewWrapper className="figure-node" contentEditable={false}>
       <div style={{ width: width || '100%', maxWidth: '100%', margin: '0 auto' }}>
-        <img src={src} alt={alt || caption || 'Hình minh họa bài giảng'} />
+        <img
+          src={src}
+          alt={alt || caption || 'Hình minh họa bài giảng'}
+          className={!isEditable ? 'figure-img-clickable' : undefined}
+          onClick={!isEditable ? () => setLightboxOpen(true) : undefined}
+          title={!isEditable ? 'Bấm để xem toàn màn hình / phóng to' : undefined}
+        />
       </div>
 
       {isEditable ? (
@@ -114,7 +161,86 @@ export function FigureImageView({ node, updateAttributes, deleteNode, editor }) 
           </div>
         </div>
       ) : (
-        caption && <figcaption className="figure-caption">{caption}</figcaption>
+        <>
+          {caption && <figcaption className="figure-caption">{caption}</figcaption>}
+          <div className="figure-reader-actions no-select">
+            <button
+              type="button"
+              className="figure-action-btn"
+              onClick={() => setLightboxOpen(true)}
+            >
+              🔍 Xem toàn màn hình
+            </button>
+            <a
+              href={src}
+              download={downloadName}
+              className="figure-action-btn"
+            >
+              ⬇️ Tải ảnh chất lượng cao
+            </a>
+            <button
+              type="button"
+              className="figure-action-btn"
+              onClick={handlePrintImage}
+            >
+              🖨️ In tài liệu
+            </button>
+          </div>
+        </>
+      )}
+
+      {lightboxOpen && (
+        <div
+          className="figure-lightbox-backdrop"
+          onClick={() => {
+            setLightboxOpen(false);
+            setZoomed(false);
+          }}
+        >
+          <div className="figure-lightbox-bar" onClick={(e) => e.stopPropagation()}>
+            <button
+              type="button"
+              className="figure-lightbox-btn"
+              onClick={() => setZoomed((z) => !z)}
+            >
+              {zoomed ? '➖ Thu vừa khung' : '➕ Phóng to 160%'}
+            </button>
+            <a
+              href={src}
+              download={downloadName}
+              className="figure-lightbox-btn"
+            >
+              ⬇️ Tải ảnh
+            </a>
+            <button
+              type="button"
+              className="figure-lightbox-btn"
+              onClick={handlePrintImage}
+            >
+              🖨️ In
+            </button>
+            <button
+              type="button"
+              className="figure-lightbox-btn close"
+              onClick={() => {
+                setLightboxOpen(false);
+                setZoomed(false);
+              }}
+            >
+              ✕ Đóng
+            </button>
+          </div>
+          <div
+            className={`figure-lightbox-stage ${zoomed ? 'zoomed' : ''}`}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src={src}
+              alt={alt || caption || 'Hình minh họa bài giảng'}
+              onClick={() => setZoomed((z) => !z)}
+            />
+          </div>
+        </div>
       )}
     </NodeViewWrapper>
   );
