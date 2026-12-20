@@ -124,7 +124,7 @@ brainstorms/
 ### Phân hệ `📖 Bài giảng` (`src/components/lessons/`)
 - `LessonsHub.jsx`: Danh sách bài giảng realtime theo môn (`subscribeLessons`), tìm kiếm theo tiêu đề/nội dung, lọc theo chương, ghim bài quan trọng, xóa có hộp thoại xác nhận.
 - `LessonViewerEditor.jsx`: Mặc định mở **Reader Mode** thoáng mắt; bấm **"✏️ Chỉnh sửa"** trên thanh đầu để bật TipTap Editor, thanh đo dung lượng (`% / 850 KB`) và nút Lưu.
-- `lessonExtensions.jsx` + `LessonNodeViews.jsx`: Custom extensions TipTap cho `CalloutExtension` (4 kiểu hộp ghi chú), `MathInlineExtension` (KaTeX), `LessonImageExtension` (width `50%|75%|100%` + caption), `VideoEmbedExtension` (YouTube/Vimeo/MP4).
+- `lessonExtensions.jsx` + `LessonNodeViews.jsx`: Custom extensions TipTap cho `CalloutExtension` (4 kiểu hộp ghi chú), `MathInlineExtension` (KaTeX), `FigureImageExtension` (cỡ `50%|75%|100%`, chú thích, hỗ trợ **Xem toàn màn hình / Phóng to 160% / Tải ảnh chất lượng cao / In tài liệu** ở Reader Mode), `VideoEmbedExtension` (YouTube/Vimeo/MP4).
 
 ### Phân hệ `🧠 Động não` (`src/components/brainstorm/`)
 - `BrainstormHub.jsx`: Quản lý ghi chú theo môn (`subscribeBrainstorms`), bộ CSS độc lập `.bs-note-card` (`cursor: pointer`, hover mượt không phụ thuộc `Lessons.css`), chọn tạo mới 1 trong 3 công cụ, lọc theo loại, ghim/xóa có `stopPropagation`.

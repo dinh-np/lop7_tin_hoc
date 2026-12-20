@@ -61,6 +61,8 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Nạp **2 Bài giảng Tiếng Anh 7 – Ôn tập HK1** trực tiếp lên Firestore `lessons` (TipTap JSON đầy đủ bảng biểu, Callout boxes, IPA, `subject: 'tieng_anh'`, `chapter: 'Tiếng Anh 7 – Ôn tập HK1'`, `is_pinned: true`):
   + `lessons/lec_ta7_hk1_pronunciation_stress` (*Quy tắc Ngữ âm & Trọng âm*, 33 blocks, 1 bảng 8 bẫy, ~43,7 KB)
   + `lessons/lec_ta7_hk1_stress` (*Quy tắc Trọng âm từ Stress*, 31 blocks, 2 bảng 6 cặp bẫy & Đáp án Câu II.1–II.6, ~39,2 KB)
+- Nạp **Bài giảng Hình học Toán 7 – Ôn tập HK1** (`lessons/lec_toan7_hk1_hinh_hoc_infographic`, `subject: 'toan'`, `is_pinned: true`, ~15,3 KB) gồm ảnh infographic tĩnh `public/images/math7/so-tay-hinh-hoc-lop7-hk1.jpg` (181 KB) + trọn bộ lý thuyết chi tiết 6 nhóm kiến thức (Câu Tự luận số 5) + hộp mẹo trình bày mục 7.
+- Nâng cấp `FigureImageView` (`LessonNodeViews.jsx` + `Lessons.css`, commit `3ec32c9`): thêm chế độ **🔍 Xem toàn màn hình (➕ Phóng to 160%)**, **⬇️ Tải ảnh chất lượng cao** và **🖨️ In tài liệu** (khổ ngang landscape) cho mọi ảnh bài giảng ở Reader Mode.
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
@@ -132,7 +134,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) |
 | gdcd | GDCD | 🏛️ | 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
 | ngu_van | Ngữ văn 7 | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + 3 bài giảng (`lessons`) + 3 Mind Map (`brainstorms`) |
-| toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
+| toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) + 1 bài giảng Hình học (`lessons`) |
 | tieng_anh | Tiếng Anh | 🇬🇧 | 113 câu Cuối HK1 local (73 TN + 3 Đ/S [12 ý] + 37 TL) + merge Giữa HK1 Firestore + 2 bài giảng (`lessons`) + 2 Mind Map (`brainstorms`) |
 | cong_nghe | Công nghệ | ⚙️ | 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | gd_dia_phuong | GD địa phương | 🏠 | 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |

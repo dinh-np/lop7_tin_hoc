@@ -66,6 +66,9 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] **Nạp 2 Mind Map & 2 Bài giảng Tiếng Anh 7 – Ôn tập HK1 lên Firestore** (`is_pinned: true`, chuẩn Unicode NFC + IPA):
   - `brainstorms`: `mm_ta7_hk1_pronunciation_stress` (100 nhánh), `mm_ta7_hk1_stress` (72 nhánh).
   - `lessons`: `lec_ta7_hk1_pronunciation_stress` (33 blocks, 1 bảng 8 bẫy), `lec_ta7_hk1_stress` (31 blocks, 2 bảng 6 cặp bẫy & Đáp án Câu II.1–II.6).
+- [x] **Nạp Bài giảng Hình học Toán 7 – Ôn tập HK1 & Nâng cấp xem ảnh bài giảng** (commit `3ec32c9`):
+  - Lưu ảnh `public/images/math7/so-tay-hinh-hoc-lop7-hk1.jpg` (181 KB) và upsert `lessons/lec_toan7_hk1_hinh_hoc_infographic` (`is_pinned: true`, kèm trọn bộ lý thuyết chi tiết 6 nhóm Hình học HK1 & mẹo trình bày).
+  - Nâng cấp `FigureImageView` (`LessonNodeViews.jsx` + `Lessons.css`): hỗ trợ **🔍 Xem toàn màn hình (➕ Phóng to 160%)**, **⬇️ Tải ảnh chất lượng cao** và **🖨️ In tài liệu** ở Reader Mode.
 
 ## Việc còn lại (TODO)
 - [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.
