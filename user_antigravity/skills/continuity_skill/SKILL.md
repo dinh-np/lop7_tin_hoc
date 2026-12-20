@@ -39,7 +39,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 | Deploy | `git push` lên nhánh `main` → Vercel tự deploy (`https://lop7-tin-hoc.vercel.app/`) |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 18/12/2026)
+## Những gì đã hoàn thành (tính đến 20/12/2026)
 - [x] Tái cấu trúc app thành cổng đa môn (10 môn) + phân loại 4 kỳ học (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`)
 - [x] Migrate hoàn toàn Supabase → Firebase Firestore Offline-First + Gemini 2.0 Flash chẩn đoán câu sai
 - [x] Nạp đầy đủ dữ liệu **10/10 môn (1.022 câu local + Giữa HK1 Tiếng Anh trên Firestore)**:
@@ -63,6 +63,9 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] **Nạp 3 Sơ đồ tư duy (Mind Map) Ngữ văn 7 lên Firestore `brainstorms`** (Cách A: thu gọn sẵn cấp 3–4 tại cấp 2): `nguvan7_hk1_mindmap_bieu_cam` (`is_pinned: true`), `nguvan7_hk1_mindmap_dan_y_me` (51 nhánh), `nguvan7_hk1_mindmap_me_ca_dao` (49 nhánh).
 - [x] **Nâng cấp UI/UX Động não & MindMapEditor** (commits `4f8724b` → `caf1b60`): tách CSS độc lập `.bs-note-card`, Undo/Redo (`MAX_HISTORY = 40` + `Ctrl+Z`/`Ctrl+Y`), Mở hết/Thu gọn, Đổi màu nhanh 6 màu theo nhánh chọn, Tải lại bản lưu, Sao chép dàn ý Unicode NFC, auto-layout theo kích thước thực tế chống chồng lấn, kéo tự do `root` & giữ `customPos` chống xung đột cục bộ.
 - [x] Dọn sạch 2 file nháp cũ (`extract_toan7.py`, `temp.txt`, commit `3e80a52`).
+- [x] **Nạp 2 Mind Map & 2 Bài giảng Tiếng Anh 7 – Ôn tập HK1 lên Firestore** (`is_pinned: true`, chuẩn Unicode NFC + IPA):
+  - `brainstorms`: `mm_ta7_hk1_pronunciation_stress` (100 nhánh), `mm_ta7_hk1_stress` (72 nhánh).
+  - `lessons`: `lec_ta7_hk1_pronunciation_stress` (33 blocks, 1 bảng 8 bẫy), `lec_ta7_hk1_stress` (31 blocks, 2 bảng 6 cặp bẫy & Đáp án Câu II.1–II.6).
 
 ## Việc còn lại (TODO)
 - [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.

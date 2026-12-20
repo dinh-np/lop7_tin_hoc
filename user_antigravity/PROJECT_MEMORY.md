@@ -54,6 +54,13 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
   + Thêm 4 công cụ nhanh: **📂 Mở hết / 📁 Thu gọn**, **🎨 Đổi màu nhanh 6 màu** cho nhánh đang chọn & nhánh con, **↺ Tải lại bản lưu**, **📋 Sao chép dàn ý** Unicode NFC (commit `4d84522`).
   + Nâng cấp auto-layout đệ quy 2 pha theo kích thước thực tế (`measuredDims` + `NODE_GAP_Y = 24px`, `RANK_GAP_X = 68px`) chống chồng lấn node nhiều dòng (commit `94f34b0`), cho phép kéo tự do node gốc `root`, bảo toàn `customPos` và chống xung đột cục bộ (commit `caf1b60`).
 - Dọn dẹp repo: xóa 2 file nháp cũ `extract_toan7.py` và `temp.txt` (commit `3e80a52`).
+**Cập nhật 2026-12-20**:
+- Nạp **2 Sơ đồ tư duy (Mind Map) Tiếng Anh 7 – Ôn tập HK1** trực tiếp lên Firestore `brainstorms` bằng upsert idempotent (`setDoc(..., { merge: true })`, `subject: 'tieng_anh'`, `is_pinned: true`, chuẩn Unicode NFC giữ nguyên ký hiệu IPA):
+  + `brainstorms/mm_ta7_hk1_pronunciation_stress` (*Quy tắc Ngữ âm & Trọng âm – Ôn tập HK1*, 100 nhánh, ~20,3 KB)
+  + `brainstorms/mm_ta7_hk1_stress` (*Quy tắc Trọng âm từ Tiếng Anh (Stress) – Ôn tập HK1*, 72 nhánh, ~16 KB)
+- Nạp **2 Bài giảng Tiếng Anh 7 – Ôn tập HK1** trực tiếp lên Firestore `lessons` (TipTap JSON đầy đủ bảng biểu, Callout boxes, IPA, `subject: 'tieng_anh'`, `chapter: 'Tiếng Anh 7 – Ôn tập HK1'`, `is_pinned: true`):
+  + `lessons/lec_ta7_hk1_pronunciation_stress` (*Quy tắc Ngữ âm & Trọng âm*, 33 blocks, 1 bảng 8 bẫy, ~43,7 KB)
+  + `lessons/lec_ta7_hk1_stress` (*Quy tắc Trọng âm từ Stress*, 31 blocks, 2 bảng 6 cặp bẫy & Đáp án Câu II.1–II.6, ~39,2 KB)
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
@@ -126,7 +133,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | gdcd | GDCD | 🏛️ | 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
 | ngu_van | Ngữ văn 7 | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + 3 bài giảng (`lessons`) + 3 Mind Map (`brainstorms`) |
 | toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) |
-| tieng_anh | Tiếng Anh | 🇬🇧 | 113 câu Cuối HK1 local (73 TN + 3 Đ/S [12 ý] + 37 TL) + ghép song song Giữa HK1 từ Firestore |
+| tieng_anh | Tiếng Anh | 🇬🇧 | 113 câu Cuối HK1 local (73 TN + 3 Đ/S [12 ý] + 37 TL) + merge Giữa HK1 Firestore + 2 bài giảng (`lessons`) + 2 Mind Map (`brainstorms`) |
 | cong_nghe | Công nghệ | ⚙️ | 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | gd_dia_phuong | GD địa phương | 🏠 | 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |
 

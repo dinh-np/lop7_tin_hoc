@@ -78,10 +78,9 @@ updated_at         Timestamp
 created_at_ms      number   — mốc tạo (giữ nguyên khi upsert lại)
 updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đang offline
 ```
-- **Bài giảng đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`) cho `ngu_van`**:
-  - `nguvan7_hk1_pho_tu` — *Phó từ* (`is_pinned: true`)
-  - `nguvan7_hk1_dau_cau` — *Dấu câu* (`is_pinned: false`)
-  - `nguvan7_hk1_bien_phap_tu_tu` — *Biện pháp tu từ* (`is_pinned: false`)
+- **Bài giảng đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`)**:
+  - `ngu_van`: `nguvan7_hk1_pho_tu` (*Phó từ*, `is_pinned: true`), `nguvan7_hk1_dau_cau` (*Dấu câu*), `nguvan7_hk1_bien_phap_tu_tu` (*Biện pháp tu từ*).
+  - `tieng_anh`: `lec_ta7_hk1_pronunciation_stress` (*Ngữ âm & Trọng âm HK1*, `is_pinned: true`), `lec_ta7_hk1_stress` (*Quy tắc Trọng âm Stress HK1*, `is_pinned: true`).
 
 ### 4. `brainstorms` — Phân hệ 🧠 Động não
 ```
@@ -98,10 +97,9 @@ updated_at         Timestamp
 created_at_ms      number   — mốc tạo (giữ nguyên khi upsert lại)
 updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đang offline
 ```
-- **Sơ đồ tư duy đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`) cho `ngu_van`**:
-  - `nguvan7_hk1_mindmap_bieu_cam` — *Viết bài văn biểu cảm về con người hoặc sự việc* (`is_pinned: true`)
-  - `nguvan7_hk1_mindmap_dan_y_me` — *Dàn ý: Biểu cảm về người mẹ* (51 nhánh, `is_pinned: false`)
-  - `nguvan7_hk1_mindmap_me_ca_dao` — *Dàn ý: Biểu cảm về người mẹ (mạch ca dao)* (49 nhánh, `is_pinned: false`)
+- **Sơ đồ tư duy đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`)**:
+  - `ngu_van`: `nguvan7_hk1_mindmap_bieu_cam` (`is_pinned: true`), `nguvan7_hk1_mindmap_dan_y_me` (51 nhánh), `nguvan7_hk1_mindmap_me_ca_dao` (49 nhánh).
+  - `tieng_anh`: `mm_ta7_hk1_pronunciation_stress` (100 nhánh, `is_pinned: true`), `mm_ta7_hk1_stress` (72 nhánh, `is_pinned: true`).
 
 ## API xuất ra từ `src/lib/firebase.js`
 
