@@ -39,7 +39,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 | Deploy | `git push` lên nhánh `main` → Vercel tự deploy (`https://lop7-tin-hoc.vercel.app/`) |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 20/12/2026)
+## Những gì đã hoàn thành (tính đến 21/12/2026)
 - [x] Tái cấu trúc app thành cổng đa môn (10 môn) + phân loại 4 kỳ học (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`)
 - [x] Migrate hoàn toàn Supabase → Firebase Firestore Offline-First + Gemini 2.0 Flash chẩn đoán câu sai
 - [x] Nạp đầy đủ dữ liệu **10/10 môn (1.022 câu local + Giữa HK1 Tiếng Anh trên Firestore)**:
@@ -69,6 +69,9 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] **Nạp Bài giảng Hình học Toán 7 – Ôn tập HK1 & Nâng cấp xem ảnh bài giảng** (commit `3ec32c9`):
   - Lưu ảnh `public/images/math7/so-tay-hinh-hoc-lop7-hk1.jpg` (181 KB) và upsert `lessons/lec_toan7_hk1_hinh_hoc_infographic` (`is_pinned: true`, kèm trọn bộ lý thuyết chi tiết 6 nhóm Hình học HK1 & mẹo trình bày).
   - Nâng cấp `FigureImageView` (`LessonNodeViews.jsx` + `Lessons.css`): hỗ trợ **🔍 Xem toàn màn hình (➕ Phóng to 160%)**, **⬇️ Tải ảnh chất lượng cao** và **🖨️ In tài liệu** ở Reader Mode.
+- [x] **Nạp thêm 2 Bài giảng Hình học Toán 7 lên Firestore `lessons` + ảnh infographic tĩnh** (tổng **3 bài giảng Toán 7**):
+  - `lessons/lec_toan7_chuong4_tam_giac_bang_nhau` (*Tổng Hợp Kiến Thức Chương IV: Tam Giác Bằng Nhau*, `public/images/math7/tong-hop-chuong-4-tam-giac-bang-nhau.jpg`, commit `27520ce`).
+  - `lessons/lec_toan7_khai_niem_hinh_hoc_cot_loi` (*Tóm Tắt Khái Niệm Hình Học Cốt Lõi*, `public/images/math7/tom-tat-hinh-hoc-co-ban-toan-7.jpg`, đầy đủ 5 mục + Bảng Tra Cứu Nhanh 9 dòng, commit `942beae`).
 
 ## Việc còn lại (TODO)
 - [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.

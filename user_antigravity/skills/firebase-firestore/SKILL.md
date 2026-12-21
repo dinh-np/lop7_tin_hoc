@@ -81,7 +81,7 @@ updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đ
 - **Bài giảng đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`)**:
   - `ngu_van`: `nguvan7_hk1_pho_tu` (*Phó từ*, `is_pinned: true`), `nguvan7_hk1_dau_cau` (*Dấu câu*), `nguvan7_hk1_bien_phap_tu_tu` (*Biện pháp tu từ*).
   - `tieng_anh`: `lec_ta7_hk1_pronunciation_stress` (*Ngữ âm & Trọng âm HK1*, `is_pinned: true`), `lec_ta7_hk1_stress` (*Quy tắc Trọng âm Stress HK1*, `is_pinned: true`).
-  - `toan`: `lec_toan7_hk1_hinh_hoc_infographic` (*Bí quyết cùng con chinh phục Hình học Lớp 7 HK1*, infographic + 6 nhóm lý thuyết chi tiết, `is_pinned: true`).
+  - `toan`: `lec_toan7_hk1_hinh_hoc_infographic` (*Bí quyết cùng con chinh phục Hình học Lớp 7 HK1*, infographic + 6 nhóm lý thuyết chi tiết, `is_pinned: true`), `lec_toan7_chuong4_tam_giac_bang_nhau` (*Tổng Hợp Kiến Thức Chương IV: Tam Giác Bằng Nhau*), `lec_toan7_khai_niem_hinh_hoc_cot_loi` (*Tóm Tắt Khái Niệm Hình Học Cốt Lõi*, 5 mục + Bảng Tra Cứu Nhanh 9 dòng).
 
 ### 4. `brainstorms` — Phân hệ 🧠 Động não
 ```
