@@ -80,6 +80,7 @@ brainstorms/
   subject, type ('mindmap' | 'canvas' | 'outline'), topic, title,
   data_serialized (JSON.stringify của nodes/edges, Excalidraw elements/files hoặc items),
   meta_label (VD: '12 nhánh', '8 đối tượng', '15 mục'),
+  infographicUrl (tùy chọn, VD: '/infographics/mm_lsdl7_lichsu_01_lao.jpg' — ảnh tĩnh độ nét gốc, không lưu base64),
   is_pinned, size_bytes (< 850 KB), created_at, updated_at, updated_at_ms
 ```
 
@@ -127,8 +128,9 @@ brainstorms/
 - `lessonExtensions.jsx` + `LessonNodeViews.jsx`: Custom extensions TipTap cho `CalloutExtension` (4 kiểu hộp ghi chú), `MathInlineExtension` (KaTeX), `FigureImageExtension` (cỡ `50%|75%|100%`, chú thích, hỗ trợ **Xem toàn màn hình / Phóng to 160% / Tải ảnh chất lượng cao / In tài liệu** ở Reader Mode), `VideoEmbedExtension` (YouTube/Vimeo/MP4).
 
 ### Phân hệ `🧠 Động não` (`src/components/brainstorm/`)
-- `BrainstormHub.jsx`: Quản lý ghi chú theo môn (`subscribeBrainstorms`), bộ CSS độc lập `.bs-note-card` (`cursor: pointer`, hover mượt không phụ thuộc `Lessons.css`), chọn tạo mới 1 trong 3 công cụ, lọc theo loại, ghim/xóa có `stopPropagation`.
+- `BrainstormHub.jsx`: Quản lý ghi chú theo môn (`subscribeBrainstorms`), bộ CSS độc lập `.bs-note-card` (`cursor: pointer`, hover mượt không phụ thuộc `Lessons.css`), hiển thị badge `🖼️ Infographic` khi có `infographicUrl`, chọn tạo mới 1 trong 3 công cụ, lọc theo loại, ghim/xóa có `stopPropagation`.
 - `MindMapEditor.jsx`: Sơ đồ tư duy `@xyflow/react` hỗ trợ:
+  - **Infographic tổng quan** (`infographicUrl`, ảnh tĩnh trong `public/infographics/`): chỉ hiện nút `🖼️ Infographic tổng quan` khi sơ đồ có ảnh, mở Lightbox toàn màn hình (phóng to 160%, pinch-zoom iPad/Mobile, tải ảnh, in khổ ngang, phím `Esc`), tự động bảo toàn `infographicUrl` khi auto-save.
   - Undo/Redo (`MAX_HISTORY = 40` snapshot, phím tắt `Ctrl+Z` / `Ctrl+Y` / `Cmd+Shift+Z`).
   - Auto-layout 2 pha theo kích thước thực tế (`measuredDims` + fallback `estimateNodeSize`, `NODE_GAP_Y = 24px`, `RANK_GAP_X = 68px`) chống chồng lấn node nhiều dòng; kéo tự do `root` và giữ `customPos` với Pass 3 chống xung đột cục bộ.
   - Công cụ nhanh: Thêm nhánh, **✨ Căn đều nhánh**, **🎯 Vừa khung hình**, **📂 Mở hết / 📁 Thu gọn**, **🎨 Đổi màu nhanh 6 màu** cho nhánh đang chọn + nhánh con, **↺ Tải lại bản lưu**, **📋 Sao chép dàn ý** (Unicode NFC), và **⚡ Nhập nhanh từ dàn ý**.

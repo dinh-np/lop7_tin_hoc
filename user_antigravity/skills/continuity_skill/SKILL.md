@@ -75,8 +75,9 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] **Nạp trọn bộ 4 Sơ đồ tư duy Lịch sử & Địa lí 7 lên Firestore `brainstorms`** (upsert idempotent, mở sẵn tổng quan):
   - `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Đặc điểm khu vực Bắc Á*, 21 nhánh, `2.315 bytes`).
   - `mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Đặc điểm khu vực Tây Á*, 17 nhánh, `1.963 bytes`).
-  - `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào*, 12 nhánh, `1.474 bytes`).
+  - `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào*, 12 nhánh, `1.474 bytes`, đã gắn `infographicUrl: "/infographics/mm_lsdl7_lichsu_01_lao.jpg"`, commit `fc0393d`).
   - `mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Thành tựu văn hóa của Vương quốc Cam-pu-chia*, 14 nhánh, `1.692 bytes`).
+- [x] **Tính năng Infographic tổng quan cho Mind Map** (commit `99fb7bc`): hỗ trợ trường tùy chọn `infographicUrl` ở cấp root `brainstorms/{id}`, lưu ảnh tĩnh độ nét gốc tại `public/infographics/`, hiển thị badge `🖼️ Infographic` trong `BrainstormHub.jsx` và nút `🖼️ Infographic tổng quan` mở Lightbox toàn màn hình (phóng to 160%, pinch-zoom, tải ảnh, in khổ ngang, `Esc`) trong `MindMapEditor.jsx`.
 
 ## Việc còn lại (TODO)
 - [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.

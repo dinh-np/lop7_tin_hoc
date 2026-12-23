@@ -71,8 +71,9 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Nạp trọn bộ **4 Sơ đồ tư duy (Mind Map) Lịch sử & Địa lí 7** lên Firestore `brainstorms` (`subject: 'lich_su_dia_li'`, `type: 'mindmap'`, upsert idempotent `{ merge: true }`, mở sẵn tổng quan, chuẩn Unicode NFC):
   + `brainstorms/mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Đặc điểm khu vực Bắc Á — Bài 7, Mục 2a tr.119*, 21 nhánh, `2.315 bytes`)
   + `brainstorms/mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Đặc điểm khu vực Tây Á — Bài 7, Mục 2c tr.121*, 17 nhánh, `1.963 bytes`)
-  + `brainstorms/mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào — Bài 7 tr.41*, 12 nhánh, `1.474 bytes`)
+  + `brainstorms/mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào — Bài 7 tr.41*, 12 nhánh, `1.474 bytes`, gắn `infographicUrl: "/infographics/mm_lsdl7_lichsu_01_lao.jpg"`, commit `fc0393d`)
   + `brainstorms/mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Thành tựu văn hóa của Vương quốc Cam-pu-chia — Bài 8 tr.43*, 14 nhánh, `1.692 bytes`)
+- Nâng cấp tính năng gắn **Infographic tổng quan** cho Mind Map (`firebase.js`, `BrainstormHub.jsx`, `MindMapEditor.jsx`, `Brainstorm.css`, `public/infographics/`, commit `99fb7bc`): hỗ trợ trường tùy chọn `infographicUrl` ở cấp root `brainstorms/{id}` (tương thích ngược 100%, không lưu base64), hiện badge `🖼️ Infographic` trên thẻ danh sách và nút `🖼️ Infographic tổng quan` mở Lightbox toàn màn hình (phóng to 160%, pinch-zoom iPad/Mobile, tải ảnh, in khổ ngang, `Esc`).
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
@@ -217,6 +218,7 @@ lessons/
 brainstorms/
   subject, type ('mindmap'|'canvas'|'outline'), topic, title,
   data_serialized (JSON string), meta_label, is_pinned, size_bytes (< 850 KB),
+  infographicUrl (tùy chọn, VD: '/infographics/mm_lsdl7_lichsu_01_lao.jpg'),
   created_at, updated_at, updated_at_ms
 ```
 

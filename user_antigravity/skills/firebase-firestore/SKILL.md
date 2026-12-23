@@ -91,6 +91,7 @@ topic              string   — chủ đề / bài học (VD: 'Ngữ văn 7 – 
 title              string   — tiêu đề ghi chú
 data_serialized    string   — JSON.stringify(payload) của React Flow / Excalidraw / Outline
 meta_label         string   — thông tin tóm tắt ('49 nhánh', '51 nhánh', '6 đối tượng'...)
+infographicUrl     string?  — tùy chọn, đường dẫn ảnh tĩnh tổng quan ('/infographics/<docId>.jpg'), KHÔNG lưu base64
 is_pinned          boolean
 size_bytes         number   — kiểm tra an toàn < 850 KB trước khi ghi
 created_at         Timestamp
@@ -101,7 +102,7 @@ updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đ
 - **Sơ đồ tư duy đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`)**:
   - `ngu_van`: `nguvan7_hk1_mindmap_bieu_cam` (`is_pinned: true`), `nguvan7_hk1_mindmap_dan_y_me` (51 nhánh), `nguvan7_hk1_mindmap_me_ca_dao` (49 nhánh).
   - `tieng_anh`: `mm_ta7_hk1_pronunciation_stress` (100 nhánh, `is_pinned: true`), `mm_ta7_hk1_stress` (72 nhánh, `is_pinned: true`).
-  - `lich_su_dia_li`: `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Bắc Á*, 21 nhánh), `mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Tây Á*, 17 nhánh), `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Vương quốc Lào*, 12 nhánh), `mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Vương quốc Cam-pu-chia*, 14 nhánh).
+  - `lich_su_dia_li`: `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Bắc Á*, 21 nhánh), `mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Tây Á*, 17 nhánh), `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Vương quốc Lào*, 12 nhánh, có `infographicUrl`), `mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Vương quốc Cam-pu-chia*, 14 nhánh).
 
 ## API xuất ra từ `src/lib/firebase.js`
 
