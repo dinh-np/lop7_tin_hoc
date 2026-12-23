@@ -39,7 +39,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 | Deploy | `git push` lên nhánh `main` → Vercel tự deploy (`https://lop7-tin-hoc.vercel.app/`) |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 21/12/2026)
+## Những gì đã hoàn thành (tính đến 23/12/2026)
 - [x] Tái cấu trúc app thành cổng đa môn (10 môn) + phân loại 4 kỳ học (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`)
 - [x] Migrate hoàn toàn Supabase → Firebase Firestore Offline-First + Gemini 2.0 Flash chẩn đoán câu sai
 - [x] Nạp đầy đủ dữ liệu **10/10 môn (1.022 câu local + Giữa HK1 Tiếng Anh trên Firestore)**:
@@ -72,6 +72,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] **Nạp thêm 2 Bài giảng Hình học Toán 7 lên Firestore `lessons` + ảnh infographic tĩnh** (tổng **3 bài giảng Toán 7**):
   - `lessons/lec_toan7_chuong4_tam_giac_bang_nhau` (*Tổng Hợp Kiến Thức Chương IV: Tam Giác Bằng Nhau*, `public/images/math7/tong-hop-chuong-4-tam-giac-bang-nhau.jpg`, commit `27520ce`).
   - `lessons/lec_toan7_khai_niem_hinh_hoc_cot_loi` (*Tóm Tắt Khái Niệm Hình Học Cốt Lõi*, `public/images/math7/tom-tat-hinh-hoc-co-ban-toan-7.jpg`, đầy đủ 5 mục + Bảng Tra Cứu Nhanh 9 dòng, commit `942beae`).
+- [x] **Nạp Sơ đồ tư duy Lịch sử & Địa lí 7 lên Firestore `brainstorms`**: `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Đặc điểm khu vực Bắc Á (Bài 7, Mục 2a – tr.119 SGK)*, 21 nhánh, `2.315 bytes`, upsert idempotent).
 
 ## Việc còn lại (TODO)
 - [ ] Nạp bổ sung đề cương **Ôn tập cuối HK1** môn **Tin học 7** hoặc thêm câu hỏi **PET B1** nếu phụ huynh gửi thêm tài liệu.
