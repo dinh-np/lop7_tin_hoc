@@ -71,7 +71,7 @@ Chứa `VITE_GEMINI_API_KEY` (dạng `AQ.xxx`) và 6 biến `VITE_FIREBASE_*`. K
 | `tieng_anh` | Tiếng Anh 🇬🇧 | ✅ 113 câu Cuối HK1 local (73 TN + 3 Đ/S + 37 TL) + merge Giữa HK1 Firestore + **2 bài giảng** (`lessons`) + **2 Mind Map** (`brainstorms`) |
 | `cong_nghe` | Công nghệ ⚙️ | ✅ 106 câu (46 Giữa HK1 + 60 Cuối HK1: 50 TN + 5 Đ/S + 5 TL) |
 | `gdcd` | GDCD 🏛️ | ✅ 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
-| `lich_su_dia_li` | Lịch sử & Địa lí 🗺️ | ✅ 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) + **1 Mind Map** (`brainstorms`) |
+| `lich_su_dia_li` | Lịch sử & Địa lí 🗺️ | ✅ 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) + **4 Mind Map** (`brainstorms`) |
 | `gd_dia_phuong` | GD địa phương 🏠 | ✅ 26 câu Cuối HK1 (2 chuyên đề TP.HCM) |
 | `pet_b1` | PET B1 English 🎓 | ✅ 20 câu mẫu |
 

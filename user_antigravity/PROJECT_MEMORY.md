@@ -68,7 +68,11 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
 - Nạp **Bài giảng Tóm Tắt Khái Niệm Hình Học Cốt Lõi (Toán 7)** (`lessons/lec_toan7_khai_niem_hinh_hoc_cot_loi`, `subject: 'toan'`, `chapter: 'Toán 7 – Khái niệm cốt lõi'`, `is_pinned: false`, ~13,0 KB) gồm ảnh infographic tĩnh `public/images/math7/tom-tat-hinh-hoc-co-ban-toan-7.jpg` (163,1 KB, commit `942beae`) + đầy đủ 5 mục kiến thức (Điểm, Đoạn thẳng, Tia, Đường, 3 điểm thẳng hàng) & Bảng Tra Cứu Nhanh 9 dòng bằng Unicode toán học sạch.
 - Xác minh toàn bộ **3 bài giảng Toán 7** trên Firestore và cả 3 ảnh tĩnh trên Vercel CDN đều trả **HTTP 200**.
 **Cập nhật 2026-12-23**:
-- Nạp **Sơ đồ tư duy Lịch sử & Địa lí 7** (`brainstorms/mm_lsdl7_diali_01_bac_a`, `subject: 'lich_su_dia_li'`, `type: 'mindmap'`, upsert idempotent `{ merge: true }`): *"Địa lí – 1: Đặc điểm khu vực Bắc Á (Bài 7, Mục 2a – tr.119 SGK)"* (**21 nhánh**, 5 nhánh chính màu hài hòa, `2.315 bytes`, chuẩn Unicode NFC).
+- Nạp trọn bộ **4 Sơ đồ tư duy (Mind Map) Lịch sử & Địa lí 7** lên Firestore `brainstorms` (`subject: 'lich_su_dia_li'`, `type: 'mindmap'`, upsert idempotent `{ merge: true }`, mở sẵn tổng quan, chuẩn Unicode NFC):
+  + `brainstorms/mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Đặc điểm khu vực Bắc Á — Bài 7, Mục 2a tr.119*, 21 nhánh, `2.315 bytes`)
+  + `brainstorms/mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Đặc điểm khu vực Tây Á — Bài 7, Mục 2c tr.121*, 17 nhánh, `1.963 bytes`)
+  + `brainstorms/mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào — Bài 7 tr.41*, 12 nhánh, `1.474 bytes`)
+  + `brainstorms/mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Thành tựu văn hóa của Vương quốc Cam-pu-chia — Bài 8 tr.43*, 14 nhánh, `1.692 bytes`)
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
@@ -137,7 +141,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | tin_hoc | Tin học | 💻 | 70 câu |
 | pet_b1 | PET B1 English | 🎓 | 20 câu mẫu |
 | khoa_hoc_tu_nhien | KHTN | 🔬 | 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
-| lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) + 1 Mind Map (`brainstorms`) |
+| lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) + 4 Mind Map (`brainstorms`) |
 | gdcd | GDCD | 🏛️ | 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
 | ngu_van | Ngữ văn 7 | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + 3 bài giảng (`lessons`) + 3 Mind Map (`brainstorms`) |
 | toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) + 3 bài giảng Hình học (`lessons`) |
