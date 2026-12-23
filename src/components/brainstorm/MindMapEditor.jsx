@@ -511,7 +511,10 @@ function MindMapInner({
   const [isPinned, setIsPinned] = useState(Boolean(initialNote?.is_pinned));
   const [fullscreen, setFullscreen] = useState(false);
   const [saveState, setSaveState] = useState(initialNote?.id ? 'saved' : 'unsaved');
+  const [infographicOpen, setInfographicOpen] = useState(false);
+  const [infographicZoomed, setInfographicZoomed] = useState(false);
   const [outlineModal, setOutlineModal] = useState(false);
+  const infographicUrl = (initialNote?.infographicUrl || '').trim();
   const [outlineDraft, setOutlineDraft] = useState(
     '- Ý chính 1\n  - Chi tiết 1.1\n  - Chi tiết 1.2\n- Ý chính 2\n  - Chi tiết 2.1'
   );
@@ -918,6 +921,46 @@ function MindMapInner({
     setTimeout(() => fitView({ padding: 0.2, duration: 250 }), 60);
   };
 
+  // Đóng Lightbox Infographic bằng phím Escape
+  useEffect(() => {
+    if (!infographicOpen) return;
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setInfographicOpen(false);
+        setInfographicZoomed(false);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [infographicOpen]);
+
+  const infographicDownloadName = useMemo(() => {
+    try {
+      const last = infographicUrl.split('/').pop()?.split('?')[0];
+      return last && last.includes('.') ? last : 'infographic-mindmap.jpg';
+    } catch {
+      return 'infographic-mindmap.jpg';
+    }
+  }, [infographicUrl]);
+
+  const handlePrintInfographic = useCallback(() => {
+    if (!infographicUrl) return;
+    const win = window.open('', '_blank', 'width=1100,height=760');
+    if (!win) {
+      window.print();
+      return;
+    }
+    const safeTitle = String(title || 'Infographic tổng quan').replace(/[<>&"]/g, '');
+    win.document.write(
+      `<!doctype html><html><head><meta charset="utf-8"><title>${safeTitle}</title>` +
+        `<style>@page{size:landscape;margin:8mm;}body{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;font-family:sans-serif;background:#fff;}` +
+        `img{max-width:100%;max-height:92vh;object-fit:contain;}p{margin:8px 0 0;font-size:13px;color:#334155;}</style>` +
+        `</head><body><img src="${infographicUrl}" alt="${safeTitle}" onload="window.focus();window.print();" />` +
+        `<p>${safeTitle}</p></body></html>`
+    );
+    win.document.close();
+  }, [infographicUrl, title]);
+
   const performSave = useCallback(
     async (silent = false) => {
       if (!title.trim()) {
@@ -936,6 +979,7 @@ function MindMapInner({
           data_serialized: serialized,
           meta_label: `${tree.length} nhánh`,
           is_pinned: isPinned,
+          ...(infographicUrl ? { infographicUrl } : {}),
         });
         setNoteId(saved.id);
         setLastSavedSnapshot({
@@ -953,7 +997,7 @@ function MindMapInner({
         if (onToast) onToast(err?.message || 'Lỗi khi lưu sơ đồ tư duy.', 'error');
       }
     },
-    [noteId, subjectId, topic, title, tree, isPinned, onToast, onSaved]
+    [noteId, subjectId, topic, title, tree, isPinned, infographicUrl, onToast, onSaved]
   );
 
   // Auto-save debounced 2.2s khi đã có thay đổi
@@ -1074,6 +1118,19 @@ function MindMapInner({
 
       {/* Thanh công cụ hỗ trợ nhanh cho Mind Map */}
       <div className="mindmap-subbar no-select">
+        {infographicUrl && (
+          <button
+            type="button"
+            className="tb-btn mm-infographic-btn"
+            onClick={() => {
+              setInfographicZoomed(false);
+              setInfographicOpen(true);
+            }}
+            title="Xem hình Infographic tổng quan toàn màn hình"
+          >
+            🖼️ Infographic tổng quan
+          </button>
+        )}
         <button
           type="button"
           className="tb-btn"
@@ -1192,6 +1249,70 @@ function MindMapInner({
           <Controls showInteractive={false} />
         </ReactFlow>
       </div>
+
+      {/* Lightbox xem Infographic tổng quan toàn màn hình */}
+      {infographicOpen && infographicUrl && (
+        <div
+          className="mm-lightbox-overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Infographic tổng quan: ${title}`}
+          onClick={() => {
+            setInfographicOpen(false);
+            setInfographicZoomed(false);
+          }}
+        >
+          <div className="mm-lightbox-topbar" onClick={(e) => e.stopPropagation()}>
+            <div className="mm-lightbox-title">🖼️ {title}</div>
+            <div className="mm-lightbox-actions">
+              <button
+                type="button"
+                className="mm-lightbox-btn"
+                onClick={() => setInfographicZoomed((z) => !z)}
+                title={infographicZoomed ? 'Thu nhỏ về 100%' : 'Phóng to 160%'}
+              >
+                {infographicZoomed ? '➖ Thu nhỏ (100%)' : '➕ Phóng to (160%)'}
+              </button>
+              <a
+                href={infographicUrl}
+                download={infographicDownloadName}
+                className="mm-lightbox-btn"
+                title="Tải ảnh chất lượng cao"
+              >
+                ⬇️ Tải ảnh
+              </a>
+              <button
+                type="button"
+                className="mm-lightbox-btn"
+                onClick={handlePrintInfographic}
+                title="In Infographic khổ ngang"
+              >
+                🖨️ In khổ ngang
+              </button>
+              <button
+                type="button"
+                className="mm-lightbox-btn close"
+                onClick={() => {
+                  setInfographicOpen(false);
+                  setInfographicZoomed(false);
+                }}
+                title="Đóng (Esc)"
+              >
+                ✕ Đóng
+              </button>
+            </div>
+          </div>
+          <div className="mm-lightbox-body" onClick={(e) => e.stopPropagation()}>
+            <img
+              src={infographicUrl}
+              alt={`Infographic tổng quan: ${title}`}
+              className={`mm-lightbox-img ${infographicZoomed ? 'zoomed' : ''}`}
+              onClick={() => setInfographicZoomed((z) => !z)}
+              title={infographicZoomed ? 'Bấm để thu nhỏ' : 'Bấm để phóng to 160%'}
+            />
+          </div>
+        </div>
+      )}
 
       {/* Modal nhập nhanh từ dàn ý */}
       {outlineModal && (

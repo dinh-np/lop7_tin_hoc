@@ -446,6 +446,10 @@ export async function saveBrainstormRecord(note) {
     updated_at_ms: now,
   };
 
+  if (typeof note.infographicUrl === 'string') {
+    payload.infographicUrl = note.infographicUrl.trim();
+  }
+
   const sizeBytes = utf8ByteLength(payload);
   payload.size_bytes = sizeBytes;
 

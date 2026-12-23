@@ -288,6 +288,9 @@ export default function BrainstormHub({ subjectId, onBack, onToast }) {
                       {tInfo.icon} {tInfo.label}
                     </span>
                     {item.topic && <span className="tag topic">{item.topic}</span>}
+                    {item.infographicUrl && (
+                      <span className="tag bs-infographic-badge">🖼️ Infographic</span>
+                    )}
                     {item.is_pinned && <span className="tag type-calc">📌 Ghim</span>}
                   </div>
                   <div className="bs-note-title">{item.title}</div>

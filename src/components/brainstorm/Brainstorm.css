@@ -622,3 +622,136 @@
   gap: 4px;
   flex-shrink: 0;
 }
+
+/* ─── INFOGRAPHIC BADGE & LIGHTBOX (MIND MAP) ───────────────────────────── */
+.bs-infographic-badge {
+  background: #fdf2f8;
+  color: #be185d;
+  border: 1px solid #fbcfe8;
+}
+
+.mm-infographic-btn {
+  background: linear-gradient(135deg, #eff6ff, #e0f2fe) !important;
+  border-color: #38bdf8 !important;
+  color: #0369a1 !important;
+  font-weight: 800 !important;
+}
+.mm-infographic-btn:hover {
+  background: linear-gradient(135deg, #dbeafe, #bae6fd) !important;
+  border-color: #0284c7 !important;
+}
+
+.mm-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  background: rgba(15, 23, 42, 0.92);
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(4px);
+}
+
+.mm-lightbox-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 18px;
+  background: rgba(15, 23, 42, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f8fafc;
+}
+
+.mm-lightbox-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #f8fafc;
+  flex: 1;
+  min-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mm-lightbox-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mm-lightbox-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.mm-lightbox-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+.mm-lightbox-btn.close {
+  background: rgba(239, 68, 68, 0.85);
+  border-color: rgba(248, 113, 113, 0.9);
+}
+.mm-lightbox-btn.close:hover {
+  background: #dc2626;
+}
+
+.mm-lightbox-body {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pinch-zoom pan-x pan-y;
+}
+
+.mm-lightbox-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  background: #ffffff;
+  cursor: zoom-in;
+  transition: width 0.2s ease, max-width 0.2s ease;
+  touch-action: pinch-zoom pan-x pan-y;
+}
+
+.mm-lightbox-img.zoomed {
+  max-width: none;
+  max-height: none;
+  width: 160%;
+  cursor: zoom-out;
+  margin: auto;
+}
+
+@media (max-width: 640px) {
+  .mm-lightbox-topbar {
+    padding: 10px 12px;
+  }
+  .mm-lightbox-btn {
+    padding: 8px 10px;
+    font-size: 0.82rem;
+  }
+  .mm-lightbox-body {
+    padding: 10px;
+  }
+}
