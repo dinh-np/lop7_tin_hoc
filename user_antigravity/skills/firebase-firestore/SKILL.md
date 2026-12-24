@@ -102,7 +102,7 @@ updated_at_ms      number   — phục vụ sắp xếp ổn định ngay khi đ
 - **Sơ đồ tư duy đã nạp sẵn bằng upsert idempotent (`setDoc(..., { merge: true })`)**:
   - `ngu_van`: `nguvan7_hk1_mindmap_bieu_cam` (`is_pinned: true`), `nguvan7_hk1_mindmap_dan_y_me` (51 nhánh), `nguvan7_hk1_mindmap_me_ca_dao` (49 nhánh).
   - `tieng_anh`: `mm_ta7_hk1_pronunciation_stress` (100 nhánh, `is_pinned: true`), `mm_ta7_hk1_stress` (72 nhánh, `is_pinned: true`).
-  - `lich_su_dia_li`: `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Bắc Á*, 21 nhánh), `mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Tây Á*, 17 nhánh), `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Vương quốc Lào*, 12 nhánh, có `infographicUrl`), `mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Vương quốc Cam-pu-chia*, 14 nhánh).
+  - `lich_su_dia_li`: đủ 4/4 Mind Map kèm `infographicUrl` (`/infographics/<id>.jpg`) — `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Bắc Á*, 21 nhánh), `mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Tây Á*, 17 nhánh), `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Vương quốc Lào*, 12 nhánh), `mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Vương quốc Cam-pu-chia*, 14 nhánh).
 
 ## API xuất ra từ `src/lib/firebase.js`
 

@@ -39,7 +39,7 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 | Deploy | `git push` lên nhánh `main` → Vercel tự deploy (`https://lop7-tin-hoc.vercel.app/`) |
 | Port dev | 5174 (5173 có thể bị chiếm) |
 
-## Những gì đã hoàn thành (tính đến 23/12/2026)
+## Những gì đã hoàn thành (tính đến 24/12/2026)
 - [x] Tái cấu trúc app thành cổng đa môn (10 môn) + phân loại 4 kỳ học (`src/data/terms.js`: `HK1_GiuaKy`, `HK1_CuoiKy`, `HK2_GiuaKy`, `HK2_CuoiKy`)
 - [x] Migrate hoàn toàn Supabase → Firebase Firestore Offline-First + Gemini 2.0 Flash chẩn đoán câu sai
 - [x] Nạp đầy đủ dữ liệu **10/10 môn (1.022 câu local + Giữa HK1 Tiếng Anh trên Firestore)**:
@@ -72,11 +72,11 @@ Dưới đây là những thông tin ĐÃ BIẾT, không cần hỏi user:
 - [x] **Nạp thêm 2 Bài giảng Hình học Toán 7 lên Firestore `lessons` + ảnh infographic tĩnh** (tổng **3 bài giảng Toán 7**):
   - `lessons/lec_toan7_chuong4_tam_giac_bang_nhau` (*Tổng Hợp Kiến Thức Chương IV: Tam Giác Bằng Nhau*, `public/images/math7/tong-hop-chuong-4-tam-giac-bang-nhau.jpg`, commit `27520ce`).
   - `lessons/lec_toan7_khai_niem_hinh_hoc_cot_loi` (*Tóm Tắt Khái Niệm Hình Học Cốt Lõi*, `public/images/math7/tom-tat-hinh-hoc-co-ban-toan-7.jpg`, đầy đủ 5 mục + Bảng Tra Cứu Nhanh 9 dòng, commit `942beae`).
-- [x] **Nạp trọn bộ 4 Sơ đồ tư duy Lịch sử & Địa lí 7 lên Firestore `brainstorms`** (upsert idempotent, mở sẵn tổng quan):
-  - `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Đặc điểm khu vực Bắc Á*, 21 nhánh, `2.315 bytes`).
-  - `mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Đặc điểm khu vực Tây Á*, 17 nhánh, `1.963 bytes`).
-  - `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào*, 12 nhánh, `1.474 bytes`, đã gắn `infographicUrl: "/infographics/mm_lsdl7_lichsu_01_lao.jpg"`, commit `fc0393d`).
-  - `mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Thành tựu văn hóa của Vương quốc Cam-pu-chia*, 14 nhánh, `1.692 bytes`).
+- [x] **Nạp trọn bộ 4 Sơ đồ tư duy Lịch sử & Địa lí 7 lên Firestore `brainstorms` kèm đủ 4/4 ảnh Infographic** (upsert idempotent, mở sẵn tổng quan):
+  - `mm_lsdl7_diali_01_bac_a` (*Địa lí – 1: Đặc điểm khu vực Bắc Á*, 21 nhánh, `2.315 bytes`, gắn `/infographics/mm_lsdl7_diali_01_bac_a.jpg`, commit `418537d`).
+  - `mm_lsdl7_diali_02_tay_a` (*Địa lí – 2: Đặc điểm khu vực Tây Á*, 17 nhánh, `1.963 bytes`, gắn `/infographics/mm_lsdl7_diali_02_tay_a.jpg`, commit `acc77ad`).
+  - `mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào*, 12 nhánh, `1.474 bytes`, gắn `/infographics/mm_lsdl7_lichsu_01_lao.jpg`, commit `fc0393d`).
+  - `mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Thành tựu văn hóa của Vương quốc Cam-pu-chia*, 14 nhánh, `1.692 bytes`, gắn `/infographics/mm_lsdl7_lichsu_02_campuchia.jpg`, commit `bfcb723`).
 - [x] **Tính năng Infographic tổng quan cho Mind Map** (commit `99fb7bc`): hỗ trợ trường tùy chọn `infographicUrl` ở cấp root `brainstorms/{id}`, lưu ảnh tĩnh độ nét gốc tại `public/infographics/`, hiển thị badge `🖼️ Infographic` trong `BrainstormHub.jsx` và nút `🖼️ Infographic tổng quan` mở Lightbox toàn màn hình (phóng to 160%, pinch-zoom, tải ảnh, in khổ ngang, `Esc`) trong `MindMapEditor.jsx`.
 
 ## Việc còn lại (TODO)

@@ -74,6 +74,12 @@ PWA ôn thi đa môn cho học sinh lớp 7. Stack: React 19 + Vite 8 + Firebase
   + `brainstorms/mm_lsdl7_lichsu_01_lao` (*Lịch sử – 1: Thành tựu văn hóa của Vương quốc Lào — Bài 7 tr.41*, 12 nhánh, `1.474 bytes`, gắn `infographicUrl: "/infographics/mm_lsdl7_lichsu_01_lao.jpg"`, commit `fc0393d`)
   + `brainstorms/mm_lsdl7_lichsu_02_campuchia` (*Lịch sử – 2: Thành tựu văn hóa của Vương quốc Cam-pu-chia — Bài 8 tr.43*, 14 nhánh, `1.692 bytes`)
 - Nâng cấp tính năng gắn **Infographic tổng quan** cho Mind Map (`firebase.js`, `BrainstormHub.jsx`, `MindMapEditor.jsx`, `Brainstorm.css`, `public/infographics/`, commit `99fb7bc`): hỗ trợ trường tùy chọn `infographicUrl` ở cấp root `brainstorms/{id}` (tương thích ngược 100%, không lưu base64), hiện badge `🖼️ Infographic` trên thẻ danh sách và nút `🖼️ Infographic tổng quan` mở Lightbox toàn màn hình (phóng to 160%, pinch-zoom iPad/Mobile, tải ảnh, in khổ ngang, `Esc`).
+**Cập nhật 2026-12-24**:
+- Hoàn thiện trọn bộ **4/4 ảnh Infographic tổng quan** (`public/infographics/`) gắn cho 4 Mind Map Lịch sử & Địa lí 7 trên Firestore `brainstorms`:
+  + `mm_lsdl7_lichsu_02_campuchia.jpg` (180 KB, commit `bfcb723`)
+  + `mm_lsdl7_diali_01_bac_a.jpg` (143,1 KB, commit `418537d`)
+  + `mm_lsdl7_diali_02_tay_a.jpg` (161,8 KB, commit `acc77ad`)
+  + *(cùng `mm_lsdl7_lichsu_01_lao.jpg`, 165,3 KB, commit `fc0393d`)*
 
 ## Tech Stack
 - **Frontend**: React 19, Vite 8, Vanilla CSS (Be Vietnam Pro font), `react-markdown` + `remark-gfm` (đáp án tự luận), `@tiptap/react` v3 + `katex` (Bài giảng), `@xyflow/react` v13 + `@excalidraw/excalidraw` v0.18 (Động não — lazy-loaded)
@@ -142,7 +148,7 @@ user_antigravity/             ← Tài liệu nội bộ cho AI assistant
 | tin_hoc | Tin học | 💻 | 70 câu |
 | pet_b1 | PET B1 English | 🎓 | 20 câu mẫu |
 | khoa_hoc_tu_nhien | KHTN | 🔬 | 125 câu (64 Giữa HK1 + 61 Cuối HK1: 40 TN + 6 Đ/S + 15 TL) |
-| lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) + 4 Mind Map (`brainstorms`) |
+| lich_su_dia_li | Lịch sử & Địa lí | 🗺️ | 49 câu Cuối HK1 (44 TN + 1 Đ/S + 4 TL) + 4 Mind Map kèm 4 Infographic (`brainstorms`) |
 | gdcd | GDCD | 🏛️ | 136 câu (46 Giữa HK1 + 90 Cuối HK1 / 6 đề: Đề 01 → Đề 06) |
 | ngu_van | Ngữ văn 7 | 📖 | 131 câu tự luận / 16 đề (53 Giữa HK1 / 6 đề + 78 Cuối HK1 / 10 đề) + 3 bài giảng (`lessons`) + 3 Mind Map (`brainstorms`) |
 | toan | Toán | 📐 | 246 câu / 14 đề (102 Giữa HK1 / 6 đề + 144 Cuối HK1 / 8 đề: 96 TN + 48 TL) + 3 bài giảng Hình học (`lessons`) |
